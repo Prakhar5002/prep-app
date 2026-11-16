@@ -12,6 +12,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A heap is a structure that always keeps the <strong>smallest or largest item on top</strong>, like an emergency room that always sees the most urgent patient next. Peeking at the top is O of 1, and adding or removing takes O of log n. It's stored in a plain array, and only the top is guaranteed to be in order.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Use it for top-k problems, running medians, merging sorted lists, and any time you keep taking the next smallest or biggest.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can explain how top-k works with a heap of size k, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A <a href="#/topic/dsa-words#w-heap">heap</a> is like an emergency room: whatever order patients arrive in, the <strong>most urgent one is always next</strong>. Looking at the top is <a href="#/topic/dsa-words#w-o-1">O(1)</a> (one step), and adding or removing is <a href="#/topic/dsa-words#w-o-log-n">O(log n)</a> (about 20 steps even for a million items). Reach for it for top-k, a running median, merging k sorted lists, and "keep taking the smallest (or biggest)".</div>

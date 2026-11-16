@@ -11,6 +11,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Backtracking builds an answer <strong>one choice at a time</strong>, and undoes the choice when it leads nowhere. It's like drawing a route through a maze in pencil: you choose a step, explore from there, then erase the step and try the next. You cut off branches early the moment they can't work.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the standard approach for listing all subsets, permutations or combinations, and for puzzles like N-queens and Sudoku.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go through the subsets or permutations template if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><a href="#/topic/dsa-words#w-backtracking">Backtracking</a> builds an answer <strong>one choice at a time</strong>, like drawing a route through a maze in pencil: <strong>choose</strong> (draw a step: <code>path.push(x)</code>), <strong>explore</strong> (call yourself to make the next choice), <strong>un-choose</strong> (rub the step out: <code>path.pop()</code>). Stop a route the moment it can't work (<a href="#/topic/dsa-words#w-pruning">pruning</a>). It is the tool for "list ALL the <a href="#/topic/dsa-words#w-subset">subsets</a> / <a href="#/topic/dsa-words#w-permutation">orderings</a> / <a href="#/topic/dsa-words#w-combination">combinations</a> / splits" and for puzzles like N-queens and Sudoku.</div>

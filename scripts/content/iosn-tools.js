@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The iOS toolchain is <strong>Xcode and the command line tools behind it</strong>. Xcodebuild compiles the app, simctl controls the Simulator, and Instruments profiles it. React Native's run commands are just wrappers around these.</p>
+  <p class="interview-say-why"><span>Why it matters</span> When a build fails, knowing the underlying tools lets you debug instead of guessing.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into DerivedData and clearing build caches if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Xcode is a GUI over a CLI stack — <strong><code>xcode-select</code></strong> picks the toolchain, <strong><code>xcodebuild</code></strong> builds, <strong><code>xcrun simctl</code></strong> drives the Simulator, <strong>LLDB</strong> debugs, <strong>Instruments</strong> profiles, <strong>DerivedData</strong> caches, and a <strong>.dSYM</strong> + <strong>atos</strong> turns a crash back into a stack; RN's <code>run-ios</code> and Expo's <code>run:ios</code> are thin wrappers over exactly these.</div>

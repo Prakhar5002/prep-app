@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">An embedding turns a piece of text or an image into a list of numbers so that <strong>similar meanings land close together</strong>. Vector search stores those lists and finds the nearest ones to a query, so searching for refund policy can find a page titled returns. Special indexes make this fast by accepting a tiny loss in accuracy.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It powers semantic search and is the retrieval step in RAG, usually combined with keyword search for exact matches.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into how approximate indexes like HNSW trade speed for recall, if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Embeddings turn <strong>meaning into geometry</strong>; ANN indexes (HNSW / IVF / PQ) make "nearest" fast by trading a little recall — and production search adds <strong>hybrid keyword + RRF</strong>, <strong>in-query tenant/ACL filters</strong>, and a <strong>versioned re-embedding plan</strong>.</div>

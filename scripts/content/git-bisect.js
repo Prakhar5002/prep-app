@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Git bisect is <strong>binary search over your commit history</strong> to find the commit that introduced a bug. You tell it one commit where things worked and one where they are broken. It checks out the middle, you say good or bad, and it halves the range each time. A thousand commits take about ten steps.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It turns an open-ended hunt for a regression into a short, methodical search.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into automating it with a test script if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>git bisect is binary search over commit history</strong> — give it a good and a bad commit plus a yes/no test, and it finds the first bad commit in O(log N) steps instead of a linear hunt.</div>

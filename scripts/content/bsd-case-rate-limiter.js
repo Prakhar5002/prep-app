@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A distributed rate limiter checks on every request whether a caller is still within its allowance, across many servers. Counters live in a shared store like Redis, updated with <strong>one atomic script per check</strong>, so two servers can't both let through the last request. It must answer in about a millisecond, and fail open if the store is down.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It protects your API from abuse and overload, and it sits on the critical path of every request.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the algorithms, like token bucket, and the failure behaviour, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Enforce limits in layers: coarse per-IP limits at the edge, per-key and per-tenant limits at each region's gateway against that region's Redis Cluster (one atomic script per check), and capacity protection (concurrency limits, load shedding) inside services. Treat the limiter as a dependency on every request: it must answer in ~1-2 ms, stay inside the region, and degrade to per-node local limits instead of taking the API down.</strong></div>

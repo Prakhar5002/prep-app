@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Ride dispatch, like Uber, matches a rider to a nearby driver. Drivers send their location every few seconds, and that goes into an <strong>in-memory geo index</strong> split into map cells, so finding nearby drivers is fast. A dispatcher picks the best driver by pickup time, and a conditional database update makes sure one driver can't get two trips.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's a good example of a write-heavy, real-time system where the live location data is disposable but the trip assignment must be exact.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how the geo index works and how we avoid double-assigning a driver, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Driver pings (~250K/s at peak) go once into Kafka and are folded into a per-region in-memory H3 index that is soft state, rebuildable from the next few pings; one dispatcher per region, holding a lease with an epoch, matches riders to drivers ranked by ETA; and the only thing that can make a driver "yours" is a conditional update in the region's Postgres, backed by a partial unique index so a driver can never hold two active trips.</strong></div>

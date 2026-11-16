@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Runtime performance is how smooth a page feels <strong>after it has loaded</strong>: clicks, scrolling and animations. The browser does JavaScript, layout and painting on one main thread, so any task longer than about 50 milliseconds makes the page feel stuck. The fix is to keep tasks short, move heavy work to a Web Worker, and animate with transform.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It directly drives the INP metric and the feeling that an app is fast or janky.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I'd find and break up a long task using the Performance panel, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Keep tasks small (&lt;50ms), animate on the compositor, batch DOM reads and writes, move heavy work off the main thread, and profile</strong> — every long task in the input-to-paint path inflates INP.</div>

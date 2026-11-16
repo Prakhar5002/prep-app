@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Accessibility means building the app so people with disabilities can use it, for example blind users with a screen reader. In React Native you mostly set a few props like <code>accessibilityLabel</code>, role and state, which <strong>VoiceOver and TalkBack</strong> read aloud. It also covers big enough tap targets, readable contrast and text that scales.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It reaches more users, is increasingly a legal requirement, and is far cheaper to build in early than to add later.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the specific props and how I'd test with a screen reader if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Mobile a11y in RN is a <strong>thin layer of well-named props</strong> (<code>accessibilityLabel</code> / <code>Role</code> / <code>State</code> / <code>Actions</code>) that map to native VoiceOver and TalkBack — cheap to do right, expensive to retrofit, and increasingly a legal requirement.</div>

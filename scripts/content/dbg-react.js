@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">React DevTools is a browser extension that shows what React sees, which is the <strong>tree of components</strong> and not just the HTML. In the Components tab you can inspect and edit props and state. In the Profiler tab you record interactions and see which components re-rendered, how long they took, and why.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's how you find out why a React screen feels slow, which Chrome's own panels can't tell you.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can walk through reading the Profiler's why-did-this-render reasons, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>React DevTools answers two questions Chrome can't — "what does the fiber tree look like?" (Components) and "why did this re-render?" (Profiler)</strong> — because it introspects React's fiber tree, not the DOM.</div>

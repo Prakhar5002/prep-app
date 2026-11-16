@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">These are AWS's own tools for building a delivery pipeline. <strong>CodePipeline</strong> orchestrates the stages, CodeBuild runs your build and tests in a fresh container using a buildspec file, and CodeDeploy rolls out the release with rollback. The code can come from CodeCommit or from GitHub.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It lets a team keep the whole build and release flow inside AWS, using IAM for access.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how a buildspec file works, or how a pipeline is wired together, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>CodePipeline orchestrates</strong> stages of actions, <strong>CodeBuild executes</strong> a buildspec in a fresh container, <strong>CodeDeploy shifts traffic</strong> with rollback, and <strong>CodeCommit or GitHub (via CodeConnections) is the source</strong> — glued by IAM roles and a KMS-encrypted S3 artifact bucket.</div>

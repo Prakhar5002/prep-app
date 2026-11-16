@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Partitioning, or sharding, <strong>splits data across machines</strong> so each one owns only a slice. You pick a key, like user ID, and a rule that maps each key to a slice. It's needed when data or write load no longer fits on one machine. Consistent hashing is the trick that lets you add machines while moving only a small part of the data.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's how you scale writes and storage beyond one database, at the cost of harder queries across slices.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into hot keys and how to handle them, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Partitioning splits data so each node owns a slice: pick the key by your hottest access pattern, map keys to slices with hash (even load), range (ordered scans) or a directory (full control), keep the slice count independent of the node count so you can move slices instead of rehashing keys, and plan for the one key that is hotter than any node.</strong></div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">JavaScript manages memory for you with a <strong>garbage collector</strong>. It frees any object that can no longer be reached from the running program. A memory leak is just a reference you forgot to drop, such as a timer, an event listener or a growing cache.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Leaks make long running apps slow and crash, especially on mobile devices with limited memory.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into the common leak causes and how to find them if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">The GC frees objects <strong>unreachable from any root</strong> — not the ones you're "done with" — so a leak is always a reference you forgot: timers, listeners, detached DOM, closures over big state, or an uncapped cache.</div>

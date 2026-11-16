@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">React Native runs your React code in a JavaScript engine and turns it into <strong>real native views</strong>, not a web view. The old architecture talked to native code through an asynchronous bridge that passed JSON messages. The new architecture uses JSI, which lets JavaScript call native code directly and synchronously.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It explains why React Native feels native and why the new architecture removes the old bridge bottleneck.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into Fabric and TurboModules if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">React Native runs your React tree in a JS engine that drives <strong>real native views</strong> — the old <em>Bridge</em> talks to native over an async JSON queue, while the <em>New Architecture</em> (JSI + Fabric + TurboModules) replaces it with a synchronous C++ binding, no serialization.</div>

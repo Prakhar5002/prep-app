@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Once one action touches <strong>more than one database or service</strong>, you lose the easy all-or-nothing guarantee of a single transaction. You rebuild it with two-phase commit, which is strict but can block, or with sagas, where each step has an undo. You also need unique IDs and event ordering that work without one shared clock.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's how you keep things like payments and bookings correct across services.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how sagas and the outbox pattern work together, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Once one business action touches two machines, you lose the free atomicity, the free ordering and the free unique IDs that one database gave you; you buy them back with 2PC (atomic but blocking), sagas plus outbox (available but not isolated), logical or hybrid clocks (order without trusting wall time), and Snowflake/UUIDv7-style IDs (unique and roughly time-sortable without coordination), and you get "exactly once" only as at-least-once delivery plus idempotent processing.</strong></div>

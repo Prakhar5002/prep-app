@@ -12,6 +12,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">An array is a row of numbered slots, and a string is the same thing for characters, except you can't change it in place in JavaScript. Reading by index is instant, but inserting at the front means shifting everything. Most questions are solved by a few <strong>standard tools</strong> like two pointers, sliding window, prefix sums and a hash map.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Arrays and strings are the most common interview topic, so recognising which tool fits is most of the work.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into two pointers or prefix sums with an example, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">An <a href="#/topic/dsa-words#w-array">array</a> is a row of numbered lockers; a string is the same row, sealed shut. Almost every question about them is solved by <strong>one of eight tools</strong>: two pointers, sliding window, prefix sum, hash map, sort first, cyclic sort, reverse/rotate, Kadane's. Name the tool, write its shape, then test the edge cases.</div>

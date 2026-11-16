@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A JavaScript compiler reads one source file, turns it into a syntax tree, transforms it, and writes new code out. A typical job is turning <strong>TypeScript or JSX into plain JavaScript</strong> that browsers understand. Babel, SWC and esbuild do this, and SWC and esbuild are much faster because they are written in Rust and Go.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It lets us write modern syntax and types, while still shipping code that runs everywhere.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into compiler versus bundler, or why type checking is a separate step, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A JS compiler is a <strong>transformer</strong> (source → AST → transform → output) — <strong>compilers transform one file; bundlers stitch the graph</strong>; for new projects use SWC/esbuild to emit and <code>tsc --noEmit</code> to type-check, in parallel.</div>

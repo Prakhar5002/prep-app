@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Advanced GraphQL is about <strong>making the API safe and fast in production</strong>. Persisted queries lock down which operations are allowed, query cost limits stop expensive requests, and batching or deferring keeps screens quick. Tracing each operation tells you what is slow.</p>
+  <p class="interview-say-why"><span>Why it matters</span> A flexible API lets clients send heavy queries, so you need these guardrails before real traffic arrives.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can go into persisted queries and query cost limits if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Production-grade GraphQL means locking the API surface with persisted queries, bounding query cost, deferring below-the-fold, batching concurrent ops, and tracing every operation.</strong></div>

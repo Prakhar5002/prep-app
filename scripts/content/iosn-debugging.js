@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Debugging native iOS errors means <strong>turning a crash report into a cause</strong>. You get the report, symbolicate it so addresses become readable function names, read the exception type, and find the first frame in your code. Many failures are really build state, like stale pods or caches.</p>
+  <p class="interview-say-why"><span>Why it matters</span> As a React Native developer you will hit native crashes that JavaScript tools can't explain.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can walk through reading a crash report if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Debugging native iOS is a pipeline: <strong>get the report → symbolicate (dSYM + atos, source map for Hermes) → read Exception Type to classify → walk down to your first frame → isolate and fix</strong> — and half of "crashes" are toolchain state (pods, DerivedData, signing), not your code.</div>

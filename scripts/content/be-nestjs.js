@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">NestJS is a <strong>structured Node framework</strong> built around modules and dependency injection. Classes declare what they need, and Nest builds and supplies them. Each request then flows through a fixed pipeline: middleware, guards, interceptors, pipes, your handler, and filters for errors. It runs on Express or Fastify underneath.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It gives large teams a consistent structure, which is why it's popular for bigger TypeScript backends.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into what guards, interceptors and pipes each do, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">NestJS = a <strong>DI container that builds a singleton graph at boot</strong> plus a <strong>fixed request pipeline</strong>: middleware → guards → interceptors → pipes → handler → interceptors (reverse) → filters on error.</div>

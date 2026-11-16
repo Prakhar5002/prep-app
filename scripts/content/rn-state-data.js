@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">On mobile I split state into <strong>server state and client state</strong>. Server data like a feed goes in React Query, which handles caching and refetching. Local app state goes in something small like Zustand, and data that must survive restarts goes in MMKV. Login tokens go in secure storage, never plain storage.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Mobile apps go offline and get killed in the background, so choosing the right place for each kind of data prevents stale screens and lost data.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into why MMKV is preferred over AsyncStorage if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Separate server state from client state and pick storage by data shape</strong> — Zustand + TanStack Query + MMKV as the default, with tokens always in hardware-backed secure storage.</div>

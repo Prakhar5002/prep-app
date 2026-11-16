@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">In Expo, the <strong>app config file</strong> describes your app: its name, icons, bundle identifiers, permissions and plugins. At prebuild time Expo uses it to generate the native android and ios projects. Autolinking then finds the native libraries in your dependencies and wires them in, so you edit config instead of native files.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It keeps native setup reproducible and lets one config file change per environment.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can explain static versus dynamic config files if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">The Expo <strong>app config</strong> (<code>app.json</code> / <code>app.config.js</code> / <code>app.config.ts</code>) plus <strong>config plugins</strong> generate the native projects at <strong>prebuild</strong> (CNG), and <strong>autolinking</strong> turns <code>package.json</code> dependencies into linked native modules — so you edit config, not <code>android/</code>/<code>ios/</code>.</div>

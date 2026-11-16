@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The Single Responsibility Principle says a class should have <strong>one reason to change</strong>, meaning it serves one group of stakeholders. A class that saves to the database, sends emails and formats the UI has three reasons to change. It does not mean one method per class.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It stops changes for one team from breaking another's code, and keeps tests simple.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can show how I'd split a god class into focused pieces, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>A class should have one, and only one, reason to change</strong> — the sharper modern framing: it should be <strong>responsible to one actor</strong> (one stakeholder group that would ask for the same kind of change).</div>

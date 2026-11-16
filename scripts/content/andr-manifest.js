@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The AndroidManifest is the <strong>app's contract with the operating system</strong>. It declares the permissions the app wants, the hardware it needs, and the screens and services it exposes, including deep links. Android reads it at install time, and nothing like a camera permission or launcher icon works unless it's declared there.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It controls what users see at install and how other apps can reach yours, so mistakes cause rejected builds or security gaps.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into permissions and intent filters for deep links, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">The manifest is the app's OS contract — permissions, features, and the four components (activity/service/receiver/provider) made reachable by intent-filters; <code>res/</code> supplies the right asset per device via qualifier folders and the <code>R</code> class; the merger folds in every library's manifest; and on Expo all of it is generated from <code>app.json</code>.</div>

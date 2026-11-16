@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A video platform like YouTube has three jobs: take uploads, process them, and play them back worldwide. Uploads go straight to object storage in resumable chunks. Each video is <strong>transcoded into several qualities</strong> and cut into small segments, and the player picks the quality that fits its connection. Almost all playback is served from a CDN.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Here bandwidth and compute are the real cost, not request counts, which is the point interviewers want you to notice.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the transcoding pipeline or how adaptive streaming works, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Resumable, chunked uploads straight to object storage (~200 Gbps of ingest never touches the API tier), a durable DAG of chunk × rendition encode tasks (~300K cores busy on average) that makes a video playable at low quality first, HLS/DASH segments plus manifests so the player picks its own bitrate, and ~90 Tbps of egress served almost entirely from a tiered CDN with caches inside ISPs. Views flow as events into a stream aggregator, never as row updates.</strong></div>

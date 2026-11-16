@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The Human Interface Guidelines are Apple's rulebook for how iOS apps should look and behave. The advice is to <strong>use system components and familiar patterns</strong>, respect the safe area, and support Dynamic Type for larger text. That way the app behaves the way iPhone users already expect.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Following it makes your app feel native, and you get accessibility support and App Store review goodwill along the way.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the iOS navigation patterns, like tab bars and back swipe, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">The HIG is the <strong>design contract iOS users expect</strong> — lean on system primitives, respect safe area, honor Dynamic Type, and don't reinvent the navigation patterns users already know.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Password attacks are all one loop: <strong>guess and compare</strong>. Passwords are stored as one-way hashes, so nobody decrypts them. An online attack guesses against a live login and gets blocked by lockouts. An offline attack cracks a stolen hash at full speed, and salting makes that much harder.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Weak and reused passwords are still one of the most common ways into real systems.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into hashing, salting and how cracking tools use wordlists if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Password attacks are one big guess-and-compare loop — online guessing against a live login versus offline cracking of a stolen hash — and their whole difficulty hinges on hashing choices, salting, and the quality of your wordlists, rules, and masks.</div>

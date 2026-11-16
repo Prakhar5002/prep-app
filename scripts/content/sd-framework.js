@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A frontend system design interview grades your <strong>process</strong>, not one right answer. I follow ten steps, going broad first: clarify requirements, estimate scale, sketch the architecture, then data model, APIs, components, state, performance, edge cases, and tradeoffs. I say my tradeoffs out loud throughout.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It keeps me organised under a 45-minute clock and shows the interviewer how I think.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the framework. I can go into how I'd spend the time on the clarify step if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A frontend system-design interview grades your <strong>process, not a memorized right answer</strong> — so run the 10 steps broad-then-deep: clarify, estimate, decompose, and name tradeoffs out loud.</div>

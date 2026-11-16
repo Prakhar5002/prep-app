@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Product analytics means recording what users do in the app as <strong>structured events</strong>, tied to a user identity. You then turn those events into funnels, retention and revenue numbers. A simple example is measuring what share of new signups finish onboarding.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It lets a team decide based on real behaviour, not guesses, but it only works if event names and properties are kept consistent.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into how I'd design an event taxonomy if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Analytics = <strong>capture user behavior as a stream of structured events, attribute them to an identity, and aggregate into funnels, retention, and revenue</strong> — where a governed event taxonomy, not the tool, is the hard part.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">This is a <strong>quick-lookup index</strong> of the tools used across an ethical hacking engagement, grouped by phase: recon, scanning, web, passwords, exploitation, and reporting. Examples are Nmap for scanning, Burp for web, and Metasploit for exploitation. Every tool is only used on systems you are authorised to test.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It helps you recall which tool fits which phase, which is what interviewers usually probe.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the overview. I can go deeper on any one phase and the tools I'd pick there, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A scannable master index of the tools introduced across the Ethical Hacking module, grouped by phase — a quick-lookup reference once you already understand what each tool does, with nothing new introduced and every entry still governed by the authorization rule.</div>

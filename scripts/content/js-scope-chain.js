@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Scope decides <strong>where a variable can be seen</strong>. JavaScript uses lexical scope, so access depends on where the code is written. When you use a name, the engine looks in the current scope, then each outer scope in turn. That path is the scope chain.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It explains why inner functions can use outer variables and why closures work.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into block scope versus function scope if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">JavaScript uses <strong>lexical (static) scope</strong> — a function's variable access is fixed by where it is <em>written</em>, and lookups walk innermost → outward until the name is found or it throws <code>ReferenceError</code>.</div>

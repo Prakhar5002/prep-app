@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A news feed shows each user recent posts from the accounts they follow, in a few hundred milliseconds. The usual approach is <strong>fan-out on write</strong>: when someone posts, the post id is pushed into each follower's timeline. For celebrities with millions of followers, you skip that and pull their posts at read time instead.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the classic example of handling skew, where one user can have a hundred million followers and break a naive design.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the push versus pull trade-off for celebrity accounts, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Store each tweet once (sharded by tweet id), push its <em>id</em> asynchronously into a capped in-memory timeline for each <em>active</em> follower of a normal author, skip the push for celebrities and pull their recent tweets at read time, then merge, filter and hydrate ids from a tweet cache. The hard parts are the follower-count skew, the 3M/s fan-out write rate, and keeping a denormalised copy honest under deletes, blocks and failures.</strong></div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Debugging React Native means working across <strong>three layers</strong>: JavaScript, React and native code. You match the symptom to the tool. React Native DevTools for JS and React bugs, Xcode or Android Studio for native crashes and jank, and Sentry for crashes in production.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Using the right tool for the layer saves hours compared to chasing a native crash in JavaScript tools.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I'd track down a crash that only happens in release builds, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">RN debugging spans <strong>three runtimes — JS, React, and native</strong> — and the skill is <strong>mapping the symptom to the right tool</strong>: hunting a native crash in JS DevTools wastes hours.</div>

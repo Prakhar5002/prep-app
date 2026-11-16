@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Flutter ships only basic state tools, so apps pick a package. The rule is to <strong>start simple</strong>: use setState for local state, and move to Provider, Riverpod or Bloc when sharing state gets painful. Go_router handles navigation, and platform channels let Dart call native iOS and Android code. For a React developer, Provider is close to Context.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Choosing the lightest tool that works keeps the app testable and easy to follow as it grows.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can compare Provider, Riverpod and Bloc if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">All Flutter state tools sit on <strong>InheritedWidget + Listenable/Stream</strong>; keep ephemeral state in setState, pick Provider / Riverpod / Bloc by scale and testability, route with go_router, and cross to native via channels (async, ≈ bridge), Pigeon (typed, ≈ codegen) or FFI (sync, ≈ JSI).</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">TypeScript adds <strong>static types on top of JavaScript</strong> and checks them before the code runs. It is structural, meaning two types match if their shapes match, and the types are erased when compiled, so nothing exists at runtime. It catches mistakes like passing a string where a number is expected while you are still typing.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It makes large codebases safer to change, and it gives you autocomplete and clear contracts between modules.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into narrowing and why types don't validate data at runtime, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">TypeScript is a <strong>structural, gradual, erased</strong> type system where <strong>types are sets of values</strong> — model the data, narrow the unknowns, refuse <code>any</code>, and never trust the network at runtime.</div>

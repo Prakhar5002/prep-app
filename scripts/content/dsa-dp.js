@@ -12,6 +12,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Dynamic programming is <strong>recursion with a notebook</strong>. When a problem keeps asking the same smaller questions, you solve each one once, write the answer down, and look it up next time. You can fill the notebook from the top with memoization, or from the smallest case up with a loop.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It turns exponential-time recursion into polynomial time for problems like climbing stairs, knapsack and edit distance.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can walk through the state, choice and base case on the stairs example, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><a href="#/topic/dsa-words#w-dp">Dynamic programming (DP)</a> is <strong>plain recursion plus a notebook</strong>: the recursive answer keeps asking the same smaller question again and again, so you write each answer down the first time and look it up after that. Each smaller question is then solved once, not millions of times.</div>

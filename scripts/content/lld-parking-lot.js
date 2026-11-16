@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The parking lot design models floors, spots, vehicles and tickets. Vehicle and spot types are <strong>enums, not subclasses</strong>, and each floor tracks its own free spots. Pricing and spot allocation sit behind swappable strategies, and finding a free spot and taking it happens as one atomic step so two gates never pick the same one.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's a classic because everyone knows the domain, and it neatly tests extensibility and thread safety.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core design. I can go into how I'd make allocation thread-safe if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Model types as <strong>enums plus a compatibility table</strong>, keep a <strong>per-floor free-spot index</strong> owned by the floor, put pricing and allocation behind <strong>strategies</strong>, and make the one critical section (find a free spot, then take it) atomic.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">For compensation conversations, my approach is to <strong>prepare with data and never accept on the spot</strong>. I get the offer in writing, look at the whole package including base, equity, bonus and level, and anchor on market data and any competing offers rather than feelings. I stay polite, and I'm willing to walk away.</p>
+  <p class="interview-say-why"><span>Why it matters</span> These few conversations affect pay for years, since each raise and offer builds on the last.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core approach. I can go into how I'd use a competing offer, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Comp is the most leveraged 30 minutes of your year — <strong>get it in writing, never accept on the call, anchor on data and competing offers (not feelings), negotiate the whole package, and be willing to walk.</strong></div>

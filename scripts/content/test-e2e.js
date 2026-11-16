@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">End-to-end testing drives the <strong>real app like a user would</strong>, tapping through screens against the real backend. Playwright does this for web, and Detox or Maestro do it for mobile. These tests are slow and can be flaky, so you keep only a few for the most important flows, like login and checkout.</p>
+  <p class="interview-say-why"><span>Why it matters</span> They are the only tests that prove the whole system works together, so they guard flows where a bug costs money.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how Detox and Maestro compare if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>E2E drives a real browser or device through the full stack the way a user does</strong> — reserve it for the few critical paths where breakage costs revenue, because it is slow, flaky, and expensive.</div>

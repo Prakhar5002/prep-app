@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">These are worked examples of frontend system design, like a news feed, a chat app, a collaborative editor and video streaming. Each one follows the <strong>same step-by-step template</strong>, so when I get a new prompt I can match it to a case I've rehearsed and recall its main decisions.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Interviewers repeat a small set of problems, so practising these patterns makes my answers structured and fast.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's how I'd use them. I can walk through one case, like the chat app, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Each case walks the same 10-step template so you can <strong>pattern-match a new prompt to a rehearsed case</strong> and recall its decisions and vocabulary on demand.</div>

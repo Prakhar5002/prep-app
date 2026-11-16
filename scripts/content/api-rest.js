@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">REST is a way of designing web APIs around <strong>resources and standard HTTP</strong>. URLs are nouns like <code>/users/42</code>, the HTTP method says the action, and status codes say what happened. Each request carries everything the server needs, so it stays stateless.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Following it means caching, retries and pagination work in a predictable way that other developers already understand.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into idempotency, status codes or pagination, if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>REST leverages HTTP itself: resources are nouns, verbs are actions, status codes are semantics, and headers are metadata — so caching, idempotency, and pagination come almost for free.</strong></div>

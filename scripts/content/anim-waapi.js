@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The Web Animations API is a way to <strong>create and control animations from JavaScript</strong> using <code>element.animate()</code>. It gives you the same engine as CSS animations, plus an object you can play, pause, reverse and wait on. You write keyframes and options, and the browser does the rest.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's useful when animation values are only known at runtime or when you need precise control, without a library.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into the control methods and the finished promise, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">WAAPI is <strong>CSS keyframes plus a JavaScript control object</strong> — <code>el.animate(keyframes, options)</code> returns an Animation you can play, pause, reverse, scrub, and await, on the same compositor pipeline as CSS.</div>

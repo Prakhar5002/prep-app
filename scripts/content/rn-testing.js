@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Testing a React Native app uses layers. You write unit tests with Jest for plain logic, <strong>component tests with React Native Testing Library</strong> that act like a user, and a few end-to-end tests with Detox or Maestro for the key flows. Native modules are mocked because Jest runs on Node, not a phone.</p>
+  <p class="interview-say-why"><span>Why it matters</span> This balance catches most bugs cheaply, while keeping slow, flaky end-to-end tests to a minimum.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I'd mock native modules and API calls if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Unit-test pure functions, <strong>RNTL-test components the way users interact</strong>, and reserve slow, flaky E2E (Detox/Maestro) for the 3–5 critical flows — mocking native modules because Jest runs on Node, not a device.</div>

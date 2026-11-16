@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Authentication is <strong>proving who you are</strong>, and authorization is deciding what you're allowed to do. You usually buy authentication from an identity provider, but you build authorization yourself because it follows your business rules. Role-based access control assigns permissions through roles, such as admin or viewer.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Broken access control is the top web security risk, so checking permissions on the server for every request really matters.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can explain sessions versus JWTs and 401 versus 403, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">AuthN proves <strong>who</strong> is calling (buy it from an IdP); AuthZ decides <strong>whether this principal may do this to this resource now</strong> (build it) — checked as permissions, ownership and tenant in several layers through one decision point, and audited.</div>

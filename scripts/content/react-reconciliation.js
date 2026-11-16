@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Reconciliation is how React decides <strong>what to change in the DOM</strong> after a render. It compares the new description of the UI with the previous one and updates only what differs. If the element type and key are the same, React keeps it and its state; if they change, React throws it away and builds a new one.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It explains why keys matter in lists and why state can reset unexpectedly when a component's position or type changes.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can go into how keys work in lists, and Fiber, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Elements are immutable descriptors diffed each render; Fiber is the work unit — <strong>same type + same key = same fiber (state preserved); different type or key = destroy + re-create</strong>.</div>

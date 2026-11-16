@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Zustand and Jotai are two <strong>small state libraries</strong> that avoid Redux's boilerplate. With Zustand you create a store holding state and actions together. With Jotai you build small pieces of state called atoms and derive new ones from them. Both re-render only the components that use the changed value.</p>
+  <p class="interview-say-why"><span>Why it matters</span> I'd reach for them over Context when state is shared across screens and changes often.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into how to choose between the store model and the atom model if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Zustand and Jotai are the <strong>minimalist Redux alternatives</strong> (same author, 1-3 KB, no boilerplate) — <strong>Zustand gives you stores, Jotai gives you atoms</strong>; pick by mental model, and both beat Context because they subscribe at the value level, not the provider level.</div>

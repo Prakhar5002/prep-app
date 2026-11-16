@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Caching means <strong>saving the result of expensive work</strong> in something faster, so the next request skips the work. Instead of hitting the database every time, you keep popular answers in memory, in Redis, or on a CDN. It's like keeping your most-used tools on the desk instead of walking to the shed.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the cheapest way to cut latency and database load, but you have to decide how stale the data is allowed to be.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into cache invalidation strategies, since that's the hard part, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Caching is the universal scaling lever — it <strong>turns expensive computation into cheap memory lookup</strong>; the hard part is <strong>invalidation</strong> (one of the two genuinely hard problems in CS). Cache for read amplification, TTL by default, invalidate by event when correctness matters, measure hit rate.</div>

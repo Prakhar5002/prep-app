@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">IndexedDB is a <strong>database built into the browser</strong> that stores structured data, including files and blobs, on the user's device. It's asynchronous, supports transactions and lets you query by indexes. Unlike localStorage, it can hold large amounts of data without blocking the page.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's what you use for offline data in a web app, like cached records or a queue of unsent changes.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into schema versioning and migrations if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">IndexedDB is a <strong>real, transactional, async database in the browser</strong> — use a wrapper, version your schema, plan migrations, and persist deliberately.</div>

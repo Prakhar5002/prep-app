@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Info.plist is a file that <strong>tells iOS what your app is and what it wants to access</strong>, like the camera or location, with a reason string for each. The entitlements file lists special capabilities such as push notifications. The app starts in main and AppDelegate, which load the JavaScript bundle.</p>
+  <p class="interview-say-why"><span>Why it matters</span> A missing usage string crashes the app, and a bad entitlement fails signing, so these two files cause real release problems.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how the app picks its JS bundle in debug versus release if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Info.plist <strong>declares</strong> what the app is and wants to touch (crash if a usage string is missing), the <strong>.entitlements</strong> file <strong>signs</strong> the capabilities the OS must grant (fails code signing if unprovisioned), and <strong>main.m → AppDelegate</strong> boots React Native and picks the JS bundle URL (Metro in debug, main.jsbundle in release).</div>

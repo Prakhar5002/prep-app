@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Material Design is Google's <strong>design system for Android</strong>. It gives you ready-made components, like buttons, bottom navigation and floating action buttons, plus color, type and motion rules. The current version, Material 3, adapts colors to the user's wallpaper and expects things like the system back gesture to work.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Following it makes your Android app feel native and familiar, and you get accessibility and theming largely for free.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how Material 3 theming and dynamic color work if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Material 3 ("Material You") is Android's design contract — <strong>use Material primitives, lean on tonal color + ripples + FAB, honor the system back gesture, and go edge-to-edge with proper insets.</strong></div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Images and fonts are usually the heaviest parts of a page, so the goal is to <strong>send the right format, at the right size, at the right time</strong>. For images that means modern formats like WebP, responsive sizes, and lazy loading below the fold. For fonts it means WOFF2 files, only the characters you need, and a fallback while loading.</p>
+  <p class="interview-say-why"><span>Why it matters</span> A big hero image or a late font can ruin load speed and layout stability, so these are quick wins.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into responsive images and font loading strategies if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Serve the right format, the right size, at the right priority</strong> — for images that's <code>&lt;picture&gt;</code> + <code>srcset</code> + <code>fetchpriority</code> + <code>loading</code>; for fonts it's WOFF2, subsetted, preloaded, with <code>font-display: swap</code>.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Web security is about stopping attackers from abusing your site or your users. Two classic attacks are XSS, where an attacker gets their script to run on your page, and CSRF, where another site tricks the browser into sending a logged-in request. The core defense is to <strong>never trust input</strong>: escape output, validate on the server, and set safe cookie flags.</p>
+  <p class="interview-say-why"><span>Why it matters</span> A single XSS bug can leak sessions and user data, so these basics matter on every project.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into how CSP and HttpOnly cookies reduce the damage, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Escape on output, validate at the boundary, restrict cookies, lock down with CSP, audit dependencies — and never trust the client.</strong></div>

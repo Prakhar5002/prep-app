@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A memory leak is an object your app no longer needs but still holds a reference to, so it can never be cleaned up. To find one in Chrome, you take a heap snapshot, repeat the suspicious action several times, take another, and <strong>compare the two</strong>. Whatever keeps growing is the suspect, and the retainer chain shows which variable is holding it.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Leaks make an app slow and eventually crash after long use, and they only show up with repetition.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core approach. I can go into the common causes, like forgotten listeners, timers and detached DOM nodes, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Snapshot, repeat the action, snapshot, compare, sort by delta, filter Detached, and trace the retainer chain to the holder</strong> — a leak is an object still reachable that should have been garbage-collected.</div>

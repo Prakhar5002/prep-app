@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Microsoft Clarity is a free tool that records <strong>session replays and heatmaps</strong> of how real users use your app or site. It also flags frustration signals, like rage taps and dead taps. Where normal analytics tells you what happened, Clarity helps you see why a user got stuck.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's useful for finding confusing screens and UX bugs quickly, as long as you ask for consent and mask personal data.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I'd handle consent and privacy masking if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Clarity is free <strong>session analytics</strong> — replays, heatmaps and frustration signals — that explains <em>why</em> users struggle; you load it behind consent, mask PII on the client, and tag sessions with the same ids/vocabulary as your event analytics so you can pivot between the two.</div>

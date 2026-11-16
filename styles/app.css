@@ -2788,3 +2788,40 @@ html.focus-mode #focusToggle {
 }
 .plan-link:hover { color: var(--accent); border-bottom-color: var(--accent); }
 .plan-day.is-done .plan-link { color: inherit; border-bottom-color: transparent; }
+
+/* "Say this in the interview" — short, speakable definition at the top of each topic */
+.interview-say {
+  border: 1px solid var(--border-strong);
+  border-left: 4px solid var(--green);
+  background: var(--green-soft);
+  border-radius: var(--radius);
+  padding: 14px 20px 12px;
+  margin-bottom: 14px;
+}
+.interview-say-label {
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  margin-bottom: 8px;
+}
+.interview-say-def {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  line-height: 1.55;
+  color: var(--fg-strong);
+  margin: 0 0 10px;
+}
+.interview-say-def strong { color: var(--fg-strong); }
+.interview-say-why, .interview-say-stop { margin: 6px 0 0; line-height: 1.5; }
+.interview-say-why span, .interview-say-stop span {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--fg-muted);
+  margin-right: 6px;
+}
+.interview-say-stop { font-style: italic; }

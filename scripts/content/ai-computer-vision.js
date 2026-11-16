@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Computer vision is getting useful information out of images and video. An image is just a <strong>grid of numbers</strong>, so you can process it with maths, or use a trained neural network to detect objects, read text or recognise faces. OpenCV is the standard library for the image handling around that.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's used wherever a camera replaces a human eye, like face check-in, document scanning or quality inspection.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can explain how face recognition works from detection to matching, if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Images are <strong>arrays</strong>; classical CV is maths on those arrays, deep CV learns the features; face recognition is <strong>detect → align → embed → match</strong> with a threshold calibrated on your own data, plus <strong>liveness</strong> because recognition alone is spoofable.</div>

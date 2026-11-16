@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Gradle is the <strong>build tool</strong> that turns your Android project into an installable app. It runs a graph of small tasks, such as compiling code and packaging resources, and skips any task whose inputs haven't changed. The Android Gradle Plugin adds the Android-specific tasks, and the wrapper file pins the exact Gradle version.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Build failures are usually a version mismatch between Gradle, the plugin and the Java version, so knowing this saves hours.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can explain the wrapper and how version compatibility works, if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Gradle is the JVM build engine, the <strong>wrapper pins its version</strong>, <strong>AGP</strong> is the Android plugin that drives it, and <strong>Gradle ↔ AGP ↔ JDK must agree</strong> — in Expo apps you set these via <code>expo-build-properties</code>, never by hand-editing the regenerated <code>android/</code>.</div>

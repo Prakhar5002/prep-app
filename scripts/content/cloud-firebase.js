@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Firebase is Google's backend platform where the <strong>app talks straight to managed services</strong> like authentication, Firestore and storage. Security Rules decide who can read or write what, and Cloud Functions hold any trusted server logic. You get real-time updates and offline support with very little backend code.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's a fast way to ship a mobile or web app, with the trade-offs of per-read pricing and limited querying.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into Security Rules, or how Firestore data is modelled, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Firebase lets the <strong>client talk directly to managed backends guarded by Security Rules</strong>, with trusted logic in Cloud Functions — you get speed, realtime and offline, and pay with per-read pricing and limited querying.</div>

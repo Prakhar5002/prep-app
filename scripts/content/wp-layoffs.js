@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">If I faced layoffs, I'd start by remembering it is a <strong>business decision, not a verdict on me</strong>. Before it happens, I keep savings, an updated resume and a warm network. After it happens, I check severance terms and negotiate them, take a short rest, then run the job search like a project with weekly goals.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Most of the outcome depends on preparation done earlier, and a calm, organized response protects both finances and confidence.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's how I'd approach it. I can go into how I'd structure the job search afterwards, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Layoffs are <strong>structural, not personal</strong> — most of the outcome is decided by the buffer, network, and readiness you built <em>before</em> the announcement; after it, run the whole thing as an operational process.</div>

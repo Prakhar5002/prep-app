@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A rate limiter decides whether a given user or key may make a request right now, so one client can't overload the system. For each key it stores a little state, updates it to the current time, and then <strong>allows or rejects</strong> the request. The counting rule, like token bucket or sliding window, is a swappable strategy.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It protects capacity, keeps tenants fair, slows brute-force attacks and caps the cost of expensive calls.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can compare the token bucket and sliding window algorithms if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A rate limiter answers <em>"may this key do this now?"</em> as a <strong>per-key state machine</strong> — <em>advance to now → decide → consume if allowed</em> — with interchangeable algorithms as Strategies, made atomic by synchronous code in one process or by a <strong>Lua script</strong> in Redis.</div>

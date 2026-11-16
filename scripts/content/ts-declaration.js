@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A declaration file, ending in .d.ts, holds <strong>only type information and no runtime code</strong>. It tells TypeScript what shape some existing JavaScript has, like a library without types, a global variable, or an image import. It gets erased at build time.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's how TypeScript works safely with plain JavaScript libraries and with things your own build adds.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into module versus global declarations if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A <code>.d.ts</code> file is <strong>pure, ambient, type-only information that emits no JS</strong> — it describes the shape of code that already exists so TypeScript can talk to JavaScript, globals, and your own published library.</div>

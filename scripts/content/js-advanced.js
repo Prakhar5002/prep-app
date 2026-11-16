@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">These are the <strong>less common JavaScript features</strong> that power libraries and frameworks. A Proxy lets you intercept reads and writes on an object. Symbols are unique keys, iterators and generators control how you loop, and Intl formats dates, numbers and text for different languages.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Proxy is how reactive state libraries watch changes, and Intl saves you from writing your own formatting.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can go into how Proxy powers reactivity if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Symbols are for <strong>protocols</strong>, Proxy for <strong>observing operations</strong> (forward each trap via <code>Reflect</code>), iterators/generators for <strong>traversal</strong>, weak collections for <strong>memory safety</strong>, and Intl for <strong>i18n</strong>.</div>

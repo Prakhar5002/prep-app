@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A database stores your application's data so it survives restarts and can be queried. For most apps the sensible default is a <strong>relational database like Postgres</strong>: structured tables, relationships between them, and transactions that keep data consistent. You add indexes so the queries you actually run stay fast.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Schema and index choices are hard to change later, so they shape performance and correctness for the life of the product.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how indexes work and how I'd read a query plan, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Postgres unless you have a reason.</strong> Index for the queries you run, use transactions for invariants, read query plans, and migrate carefully — schema decisions are forever.</div>

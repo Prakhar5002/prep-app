@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">For a meeting room booking system, I treat each booking as a <strong>time range on a room</strong> with a status like confirmed or cancelled. Two bookings clash if their ranges overlap on the same room. The hard part is making check and save happen together, so two users can't grab the same slot.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It tests whether you handle concurrency, not just the happy path, and it matches real booking products.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I'd prevent double booking with locks and database constraints if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Bookings are <strong>half-open intervals</strong> with a status lifecycle; the overlap check is one line, and the real design is making <strong>check-then-insert atomic per room</strong> — a lock where all instances meet, plus a database constraint as the final word.</div>

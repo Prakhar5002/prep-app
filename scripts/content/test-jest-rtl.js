@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Jest is the <strong>test runner</strong>: it finds tests, runs them, and provides assertions and mocks. React Testing Library renders your components and lets you query them the way a user sees them, by role or label. You interact with userEvent and assert on what appears on screen.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Together they test behaviour instead of internals, so tests survive refactors.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into the query priority order and async waiting if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Jest/Vitest run and assert; RTL renders and queries accessibility-first</strong> — query by role, interact via <code>userEvent</code>, mock at the network, and wait by condition, not by time.</div>

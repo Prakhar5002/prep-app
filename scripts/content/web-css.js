@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">CSS controls how a page looks and is laid out. Underneath, it works through the <strong>cascade and specificity</strong>, which decide which rule wins when several apply. For layout, you use Flexbox for one direction, Grid for two, and container queries so components adapt to their own space.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Knowing how the cascade works is what stops you from fighting styles with important and overrides.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into Flexbox versus Grid, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Master the cascade, specificity, and box model — then Flex for 1D, Grid for 2D, container queries for components, and custom properties as the design system.</strong></div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A worktree lets you have <strong>several branches checked out at once</strong>, each in its own folder, all sharing one repository. You can fix a production bug in one folder while your half-done feature sits untouched in another. It's quicker than cloning again and avoids stashing.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's handy for hotfixes, reviewing a pull request, or running a long build without pausing your work.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the commands to create and clean up worktrees if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A worktree = <strong>one repo, many checkouts</strong> — multiple branches checked out into separate directories that all share one <code>.git</code> object store, so hotfixes and reviews never disturb your feature work.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Wireless security testing checks whether a Wi-Fi network's <strong>encryption and login hold up</strong>. The usual attack is to capture the handshake when a device joins a WPA2 network, then guess the passphrase offline. WPA3 closes that gap. The attacker only needs to be within radio range, not on the network.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Wi-Fi extends your network past the building walls, so a weak passphrase can be an open door.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how the WPA2 four-way handshake gets cracked if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Wi-Fi security is the story of one evolving handshake — WEP broken by design, WPA2's capturable 4-way handshake crackable offline, and WPA3's SAE closing the offline door — tested from physical radio proximity, plus the sibling short-range radios Bluetooth and RFID/NFC.</div>

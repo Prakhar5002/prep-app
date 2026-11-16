@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">In React Native you style with <strong>plain JavaScript objects</strong>, not CSS files. Layout uses Flexbox, and the object goes into the style prop, usually created with StyleSheet.create. There is no cascade, no selectors and no media queries, so each component carries its own styles.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It matters because web habits break here: the default direction is column, and iOS and Android handle shadows differently.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into the main differences from web CSS if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">RN styles are <strong>plain JS objects plus Flexbox (via Yoga)</strong> — no CSS cascade, no selectors, no media queries; master the differences from web and reach for tokens + a library for a design system.</div>

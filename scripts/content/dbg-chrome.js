@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Chrome DevTools is the debugging toolkit built into the browser. Each panel answers a different question: Elements for a wrong layout, Console and Sources for JavaScript errors, Network for slow requests, Performance for jank. The habit that saves time is to <strong>match the symptom to the right panel</strong>, then pause the code with a breakpoint instead of guessing with console logs.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It lets you find a bug by inspecting the running page, rather than editing code and reloading again and again.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into breakpoints and logpoints, or reading the Network timing breakdown, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Map the symptom to the right panel, reach for breakpoints and logpoints over console.log, and record a Performance trace instead of guessing</strong> — the fastest debug is the one that never restarts the app.</div>

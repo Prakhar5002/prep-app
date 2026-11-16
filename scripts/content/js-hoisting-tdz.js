@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Before running your code, JavaScript <strong>sets aside memory for every declaration</strong>. That is hoisting. Var starts as undefined and function declarations are ready to call, but let and const exist without a value until their line runs. Touching them early throws an error, and that gap is the temporal dead zone.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It explains why a var gives undefined while a let throws, which is a very common interview question.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how it differs for functions versus variables if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">The engine <strong>allocates every declaration in a creation phase before running any line</strong> — <code>var</code> → <code>undefined</code>, function declarations → callable, <code>let</code>/<code>const</code>/<code>class</code> → uninitialized in the TDZ (throw if touched).</div>

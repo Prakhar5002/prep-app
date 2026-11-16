@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Many big companies hire against <strong>a published set of values</strong>, like Amazon's leadership principles, and interviewers map your answers to them. So you read the values, pick stories that show them, and use the same language naturally. Culture fit is graded, not just a feeling.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Matching your stories to the company's values shows you've done your homework and share how they work.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I'd tag my stories to a company's values, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Big tech hires against published cultural principles, so <strong>read the values, tag your stories, use the language naturally, and ask reverse questions that show you've done the work</strong>.</div>

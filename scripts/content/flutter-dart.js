@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Dart is the language Flutter uses. It has <strong>sound null safety</strong> and static types, and it compiles two ways. During development a JIT compiler gives fast hot reload, and for release an AOT compiler produces native code. Like JavaScript it has an event loop, and for real parallel work it uses isolates, which do not share memory.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Those two compile modes are why Flutter has both fast development and fast apps.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into isolates versus async and await if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Dart is <strong>TypeScript with sound, runtime-real types</strong>, JIT for hot reload and AOT for release, a JS-style event loop per isolate — and isolates (separate heaps, message passing) are the only real parallelism.</div>

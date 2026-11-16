@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">MongoDB is a <strong>document database</strong>. Instead of rows in tables, you store JSON-like documents that can hold nested objects and arrays. You usually design the document around how the app reads it, so data that's read together is stored together.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It suits data with a flexible or nested shape and reads that fetch one whole object at a time.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into when to embed versus reference related data, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">MongoDB stores <strong>aggregates as documents</strong> — model around your access patterns (embed what's read together and bounded, reference the rest), index with <strong>Equality → Sort → Range</strong>, and make durability explicit with <code>w: 'majority'</code> on a replica set.</div>

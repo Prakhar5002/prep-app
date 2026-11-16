@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">CI/CD is the automated path from a code push to production. <strong>Continuous integration</strong> builds and tests every change in a clean environment. Continuous delivery then ships the same tested build through staging to production, often with a gradual rollout and automatic rollback. Infrastructure as code means servers and cloud resources are defined in reviewed files too.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It makes releases small, repeatable and safe, so teams can ship often without fear.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how a GitHub Actions pipeline is laid out, or canary releases, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">CI/CD is <strong>small changes through automated gates, one immutable artifact promoted across environments</strong>, infrastructure reviewed as code, short-lived OIDC credentials, and progressive deploys that roll back on alarms.</div>

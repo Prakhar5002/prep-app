@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">API testing sends <strong>real HTTP requests to your service</strong> and checks the status code, the response shape and the side effects, like a row saved in the database. You run it against a real test database and fake only outside services. One request exercises routing, validation, logic and the database together.</p>
+  <p class="interview-say-why"><span>Why it matters</span> For a backend it's the best value test, because most bugs live in the seams between those layers.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can explain how I'd set up the test database if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Test an API <strong>over HTTP, against a real database, with real auth and validated response schemas</strong>, faking only third-party network edges — then add contracts for consumers you don't deploy, smoke tests per environment, and thresholds-based load tests.</div>

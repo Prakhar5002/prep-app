@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">tRPC lets a TypeScript frontend call backend functions with <strong>full type safety and no schema file</strong>. You write a function on the server, and the client sees its input and output types directly, with no OpenAPI spec or code generation. If you rename something on the server, the client fails to compile right away.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It fits full-stack TypeScript teams in one repo, where it removes a whole class of API mismatch bugs.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can explain when I would not use it, like public or non-TypeScript clients, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>tRPC gives end-to-end TypeScript safety with no schema language and no codegen — the router IS the contract, its type flows to the client via <code>typeof appRouter</code>, so a rename breaks callers at compile time; the price is TS-only, not for public or polyglot APIs.</strong></div>

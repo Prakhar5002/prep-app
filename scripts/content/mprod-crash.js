@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Crash reporting is a safety net that <strong>captures errors from real users' devices</strong>, adds context like the device and app version, and groups similar crashes into one issue. It also translates the raw stack trace back into readable code. Tools like Sentry or Crashlytics do this.</p>
+  <p class="interview-say-why"><span>Why it matters</span> You can't reproduce every crash yourself, so this tells you what's breaking in production and how many users it affects.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into symbolication and source maps, and why they matter, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Crash reporting = the production safety net that <strong>captures every fatal (and non-fatal) error, enriches it with context, deduplicates similar crashes into one issue, and symbolicates the stack trace</strong> so humans can act on it.</div>

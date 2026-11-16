@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">When I disagree with someone, I raise it <strong>early, clearly and respectfully</strong>, focusing on the problem and not the person. I first work out whether it's a disagreement about facts, goals or approach. Once the decision is made, I commit fully, even if it wasn't my choice.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Healthy disagreement improves decisions, while avoiding it or dragging it out hurts the team.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's how I handle it. I can go into disagree-and-commit with an example, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Disagree <strong>clearly, early, in writing, with respect</strong> — argue the problem not the person — then <strong>commit fully</strong> once the decision is made, even one you lost.</div>

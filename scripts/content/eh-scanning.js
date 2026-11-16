@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Scanning and enumeration is the <strong>active phase</strong> where you send traffic to the target to see what is there. First you find live hosts, then open ports, then the service and version on each port. Enumeration goes a level deeper on chatty services to pull out details like shares and users. Nmap is the standard tool.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It turns a vague target into a concrete list of things you can actually test.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the common Nmap scan types if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Scanning &amp; enumeration is the active phase that turns passive recon into a concrete attack map — live hosts, open ports, service versions, OS, and what chatty services (SMB/SNMP/LDAP/NFS/SMTP) hand over when asked.</div>

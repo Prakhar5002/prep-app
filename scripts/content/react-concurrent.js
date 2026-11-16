@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Concurrent React lets React <strong>pause and prioritise rendering</strong> instead of finishing one big render in a single block. Urgent updates like typing run first, and heavy updates marked as a transition run in the background and can be interrupted. For example, typing in a search box stays instant while a large filtered list catches up.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It keeps inputs responsive in screens with heavy renders, using tools like useTransition and useDeferredValue.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into useTransition versus useDeferredValue if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Concurrent React (18+) lets React <strong>prepare the UI at multiple priorities and render interruptibly</strong> — updates are tagged with <em>lanes</em>, the scheduler renders the highest-priority one, and abandoned work is discarded before commit.</div>

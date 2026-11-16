@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Active Directory is Microsoft's <strong>central directory</strong> for users, computers and permissions in a Windows network. Because everything trusts it, an attacker with a low-level account tries to abuse normal features, like Kerberos tickets and weak service passwords, to climb up to Domain Admin. Compromise the directory and you effectively own the whole network.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Most corporate networks run on it, so it is a main target in internal penetration tests.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how Kerberoasting works if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">From a low-privileged foothold, AD attacks abuse the normal Kerberos/LDAP trust fabric and everyday misconfigurations to answer one question — can a domain user reach Domain Admin?</div>

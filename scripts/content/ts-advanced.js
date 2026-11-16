@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Advanced TypeScript means using the type system as a small programming language. With <strong>conditional types, mapped types and generics</strong>, you compute new types from existing ones, for example making every field of an object optional. It lets library authors build APIs that stay type-safe without repeating themselves.</p>
+  <p class="interview-say-why"><span>Why it matters</span> You mostly meet it when reading library types or building reusable helpers, and it should be used sparingly because it makes code harder to read.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can walk through conditional types with a small example if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Advanced TypeScript is <strong>type-level computation with a real CPU cost</strong> — reach for it only when the API surface justifies it, and learn to <em>read</em> it fluently even when you never write it.</div>

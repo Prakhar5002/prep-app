@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">An A/B test shows one version of a feature to a random group and another version to a second group. You then compare one chosen metric, like purchases, to see if the difference is <strong>real or just noise</strong>. A feature flag delivers the variant, and statistics decide the winner.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It replaces opinions with evidence before you roll a change out to everyone.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can go into how users are assigned to groups and what makes a result trustworthy if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">An A/B test = <strong>randomly assign users to Control vs Treatment, measure one primary metric, and use statistics to decide if the difference is real</strong> — powered by a feature flag for delivery and an experimentation platform for analysis.</div>

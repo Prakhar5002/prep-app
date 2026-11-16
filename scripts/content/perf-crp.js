@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The critical rendering path is the sequence the browser follows to turn your HTML, CSS and JavaScript into pixels. It builds the DOM and the style tree, and <strong>CSS blocks the first paint</strong> while scripts can block parsing. Speeding it up means inlining what's critical, deferring the rest and loading key resources early.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It explains why a page looks blank for a while, and it's the starting point for improving first paint and Core Web Vitals.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into which resources block rendering and how to fix them if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>HTML and CSS must both be ready before the first paint</strong> — anything you inline, defer, preload, or cut speeds that paint; anything that forces a re-layout after paint is a runtime bug.</div>

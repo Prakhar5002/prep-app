@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">This is a <strong>quick lookup of everyday Linux commands</strong>, grouped by what you want to do. It covers moving around, handling files, permissions, processes, networking and scripts. It adds nothing new, it just gathers the commands from the other Linux topics in one place.</p>
+  <p class="interview-say-why"><span>Why it matters</span> On a server you rarely need to memorize flags, you need to find the right command fast.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the overview. I can go into the commands I use most for debugging a server if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A single scannable <strong>lookup</strong> of every command from the six Linux teaching topics — organized by <strong>category, not by lesson</strong>; nothing here is new.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Predictive modeling means learning from past data to <strong>predict a future outcome</strong>, like whether a booking will be a no-show. You turn history into inputs and a known answer, train a model on it using only what you'd know at prediction time, and check it on newer data than it trained on.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It lets a business act early, for example by reminding likely no-shows, and you choose the metric from the real cost of being wrong.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into data leakage and how I'd choose the threshold, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Predictive modeling = learn <strong>features → label</strong> from history using only what's <strong>known at prediction time</strong>; split by time, beat a baseline with gradient boosting, pick the metric and threshold from the <strong>cost of errors</strong>, then serve, monitor drift and retrain.</div>

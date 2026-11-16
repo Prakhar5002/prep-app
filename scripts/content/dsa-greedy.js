@@ -12,6 +12,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A greedy algorithm <strong>picks the best-looking option at each step</strong> and never goes back to change it. For example, to attend the most shows in a day, you always pick the show that finishes earliest. It's fast, but only correct when the local best choice can be shown to never hurt the final answer.</p>
+  <p class="interview-say-why"><span>Why it matters</span> When it applies, it gives simple solutions that run in O of n log n, usually from one sort and one pass.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can go into how to check that a greedy choice is actually safe, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><a href="#/topic/dsa-words#w-greedy">Greedy</a> means: at every step, take the choice that looks best <strong>right now</strong> and never go back to change it. It is fast, but it is only right when you can show that the "best right now" choice never spoils the final answer. You show that with an <strong>exchange argument</strong> or a <strong>"stays ahead"</strong> argument. If you can't, look for a tiny input that breaks it.</div>

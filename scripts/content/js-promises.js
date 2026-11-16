@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A promise is a <strong>placeholder for a value that will arrive later</strong>, like an order receipt for food that is still cooking. It is pending, then either fulfilled or rejected, and only once. You chain then or use async and await to handle the result.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the standard way to handle network calls and other async work without nested callbacks.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how async and await work on top of promises if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A promise is a placeholder for a future value in one of three states; it <strong>settles exactly once then is immutable</strong>, every <code>.then</code> returns a new promise, and reactions always run as microtasks.</div>

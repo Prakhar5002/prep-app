@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Redux keeps your app's shared state in <strong>one central store</strong>. Components send actions that describe what happened, and pure functions called reducers produce the new state. Today you use Redux Toolkit, which removes the boilerplate and includes RTK Query for fetching data.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's useful in large apps with many developers because every state change is predictable and easy to trace in devtools.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how Redux Toolkit slices work if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Redux is a <strong>single store, read-only state, changed only by pure reducers</strong> — and in 2026 "Redux" means <strong>Redux Toolkit (RTK)</strong>, which kills the boilerplate with <code>createSlice</code>, Immer, <code>createAsyncThunk</code>, and RTK Query.</div>

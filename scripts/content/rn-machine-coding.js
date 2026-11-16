@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A machine-coding round is a live build: you get an editor and about an hour to produce a <strong>working feature</strong>, like a searchable list or a form, while the interviewer watches. The approach I'd follow is get it working first, then tidy it, and say my tradeoffs out loud as I go.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It shows whether you can ship under time pressure and handle loading, error and empty states, not only the happy path.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's how I'd approach it. I can go into how I'd split the sixty minutes if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Working &gt; pretty &gt; clever — narrate every tradeoff</strong>: hardcode data first, budget the 60 minutes across 5 phases, and demo loading, error, empty, golden-path, and one edge case.</div>

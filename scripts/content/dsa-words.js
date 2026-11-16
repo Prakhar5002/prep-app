@@ -10,6 +10,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Data structures and algorithms come with their own vocabulary, and about fifteen words cover most of it. Examples are <strong>index, pointer, window, Big-O, hash map, stack, recursion and tree</strong>. Each one maps to a simple picture, like lockers, a finger on a position, or a family tree.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Knowing the words makes it easy to follow an explanation and to describe your own approach clearly.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the overview. I can explain any of these terms in more detail if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">DSA has its own vocabulary. About fifteen words unlock almost everything, and this page explains each one with an everyday picture and a tiny example.</div>

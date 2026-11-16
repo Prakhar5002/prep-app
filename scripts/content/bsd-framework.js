@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">For any backend system design question, I follow the same <strong>six steps</strong>. Clarify the scope, estimate the scale, draw the high-level design, deep dive into two or three hard parts, then cover scaling, reliability and monitoring, and finally wrap up. I talk through trade-offs out loud as I go.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Interviewers grade structure and reasoning more than a memorised answer, so a clear framework works for any prompt.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the approach. I can go into how I'd handle the clarifying and estimation steps, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Walk the six-step framework calmly and talk your tradeoffs out loud, because <strong>structure beats knowledge</strong> — the organized candidate passes over the equally-knowledgeable rambler.</div>

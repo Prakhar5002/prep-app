@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Two native files start a React Native app on Android. <strong>MainApplication</strong> runs once when the process starts and sets up the React runtime and the list of native packages. <strong>MainActivity</strong> is the screen that mounts the React view, using the component name you registered in JavaScript.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the point where Android meets React Native, so it's where startup crashes and native module wiring problems show up.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how the native libraries load and how the JS bundle is started, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>MainApplication</strong> boots the React runtime and lists native packages for the whole process; <strong>MainActivity</strong> mounts one React root view whose name must match <code>AppRegistry.registerComponent</code> — with SoLoader loading the <code>.so</code> files, JNI bridging to C++, and Hermes running the JS.</div>

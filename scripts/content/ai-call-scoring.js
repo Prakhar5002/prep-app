@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Call scoring means grading <strong>every recorded call</strong> against a checklist, instead of a human reviewing a small sample. You transcribe the call, have a language model judge each point on a fixed rubric with quotes from the call as evidence, and then compute the score in code. Humans spot-check the results to keep it honest.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It gives contact centres full coverage and fast feedback for coaching and compliance, which manual QA can't match.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can walk through the pipeline stages and how I'd calibrate against human reviewers, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Call scoring = <strong>STT + diarization → redaction → LLM verdicts with verbatim evidence on a versioned rubric → code verifies and computes → humans calibrate</strong>; every run is keyed by transcript, rubric, prompt and model version.</div>

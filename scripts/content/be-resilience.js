@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Resilience is about <strong>staying useful when something fails</strong>. A slow or broken dependency can otherwise tie up all your workers and take the whole service down. So you set timeouts on every call, retry carefully with backoff, and stop calling a failing service for a while using a circuit breaker.</p>
+  <p class="interview-say-why"><span>Why it matters</span> In distributed systems failures are normal, so these patterns stop one weak dependency from becoming a full outage.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how retries with backoff and jitter work, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Resilience isn't "how do I prevent failure" but <strong>"how do I keep serving users when a piece fails"</strong> — because a slow upstream, left unchecked, takes down your whole service.</div>

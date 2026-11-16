@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">STAR is a way to <strong>structure a behavioural answer</strong>: Situation, Task, Action, Result. You set the scene briefly, say what you were responsible for, spend most of the time on what you personally did, and finish with a measurable result. Some people add a final L for what they learned.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Interviewers score against this structure, so it keeps your answers clear, specific and easy to grade.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how to quantify the result part, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">STAR turns a vague work memory into a gradeable story &mdash; keep <strong>S brief, T sharp, A long and specific in "I," and R quantified</strong> (add L for FAANG).</div>

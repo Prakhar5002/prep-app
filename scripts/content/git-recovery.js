@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Git rarely loses committed work. The <strong>reflog</strong> records every place HEAD has been, so a commit you thought you destroyed with a reset or rebase is usually still there for weeks. Find it with git reflog, then point a branch back at it. Uncommitted changes are the fragile part.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Knowing this means you can stay calm and fix a mistake instead of panicking.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into recovering from a bad reset or rebase step by step if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Almost any <strong>committed</strong> work is recoverable — the reflog records every move of HEAD locally for ~30–90 days — so <strong>don't panic, stop, and run <code>git reflog</code> before you touch anything</strong>.</div>

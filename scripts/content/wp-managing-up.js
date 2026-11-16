@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Managing up means <strong>making your manager's job easier</strong> so you get better support and opportunities. In practice, I treat the one-on-one as my meeting: I bring problems and decisions, not just status, I avoid surprises, and I ask clearly for what I want. If I disagree, I say so privately and then commit publicly.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Managers can only back what they know about, so clear two-way communication directly shapes growth and trust.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I run a one-on-one, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">The 1:1 is <strong>your meeting</strong> — surface (don't status-report), make your manager's job easier, ask for what you want, calibrate quarterly, and disagree in private while committing in public.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Consensus is how a group of machines <strong>agree on one answer even if some crash</strong>, by needing a majority to approve each decision. It's used for things like picking a leader or holding a lock. In practice you rarely build it yourself, and instead rely on a tool like etcd or ZooKeeper.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's what makes 'exactly one of us does this job' safe in a distributed system.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how leader election and fencing tokens work, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Consensus gets a group of machines to agree on one ordered log of decisions, even when some crash, by requiring a majority (quorum) for every decision; you almost never build it yourself: you put the small, critical "who is leader / who holds the lock / what is the config" state into etcd, ZooKeeper or Consul, and you protect the resource with fencing tokens because a lock alone is never enough.</strong></div>

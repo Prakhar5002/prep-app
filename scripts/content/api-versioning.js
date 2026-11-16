@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">API versioning is how you change an API without <strong>breaking the clients</strong> already using it. Old mobile apps and partner systems keep calling the old shape, so you add new things, mark old ones as deprecated, and give a clear sunset date. Rate limiting is the other half: it caps how many requests one client can make, so a single bad caller can't take everything down.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Both are painful to add later, so any API that outside clients depend on needs them from day one.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how the token bucket algorithm works for rate limiting, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Versioning is "never break clients silently" (additive evolution + deprecation + telemetry); rate limiting is "never trust clients implicitly" (token bucket by default, enforced in layers) — both are policy decisions before they are technical ones.</strong></div>

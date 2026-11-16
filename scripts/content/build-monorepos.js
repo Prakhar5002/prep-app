@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A monorepo keeps several packages or apps in <strong>one repository</strong>, so they can share code directly. For example, a web app, a mobile app and a shared types package all live together. Tools like pnpm workspaces and Turborepo link the packages and only rebuild what changed.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It makes cross-cutting changes a single pull request, and keeps shared code on one version.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into when a monorepo is worth it versus separate repos, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A monorepo is <strong>one repo for code that actually shares state — types, a design system, or a release lifecycle</strong> — made fast by workspace links, a cached task pipeline, and affected-only CI, not by "one repo for everything" dogma.</div>

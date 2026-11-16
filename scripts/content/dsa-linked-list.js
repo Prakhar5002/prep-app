@@ -11,6 +11,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A linked list is a chain of <strong>nodes</strong>, where each node holds a value and a pointer to the next one, like clues in a treasure hunt. You can't jump to the fifth node, you have to walk there, which is O of n. But inserting or removing a node you already hold takes just a couple of pointer changes.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It shows up in interviews to test pointer handling, such as reversing a list, finding a cycle, or merging two lists.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can walk through reversing a list or the fast and slow pointer trick, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A <a href="#/topic/dsa-words#w-linked-list">linked list</a> is a chain of boxes (<a href="#/topic/dsa-words#w-node">nodes</a>), each holding a value and an arrow, <code>next</code>, to the next box. Three habits prevent almost every bug: <strong>draw the arrows</strong>, <strong>save <code>next</code> before you change it</strong>, and <strong>start from a <a href="#/topic/dsa-words#w-dummy-node">dummy node</a> whenever the first box can change</strong>.</div>

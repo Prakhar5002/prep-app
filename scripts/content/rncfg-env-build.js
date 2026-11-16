@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Environment and build config is how one app codebase talks to <strong>different backends and identities</strong>, like a UAT build and a production build. You pick the environment at build time with a profile that sets values such as the API URL, app name and keys. Anything inside the shipped bundle is readable, so real secrets stay on the server.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It stops you shipping a debug URL to the store and lets test and production builds install side by side.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can explain how EAS build profiles handle this if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Select the environment at <strong>build time</strong> via a profile that sets <code>APP_ENV</code> (<code>eas.json</code> / Android flavors / iOS schemes), feed non-secret values through <code>.env</code> or <code>EXPO_PUBLIC_</code>/<code>extra</code>, and keep real secrets out of the bundle (EAS secrets / server) — because anything shipped in the JS is readable, not secret.</div>

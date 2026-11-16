@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">GraphQL client caching stores results on the device so screens don't refetch. Clients like Apollo <strong>normalize every object by its type and id</strong>, so one update shows up everywhere that object is used. After a mutation you update the cache directly instead of asking the server again.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It makes the app feel instant and cuts network calls, which matters a lot on mobile.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how cache normalization works if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Normalize every entity by <code>__typename + id</code>, add merge functions for connections, update the cache from mutations instead of refetching, and persist with a size cap — then verify in DevTools.</strong></div>

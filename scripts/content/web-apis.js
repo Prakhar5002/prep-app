@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Browser APIs are the features the browser gives you for free, beyond plain DOM code. For example, <strong>observers</strong> tell you when an element becomes visible or changes size, and Web Workers run heavy work on a background thread. Using them means less library code and a main thread that stays responsive.</p>
+  <p class="interview-say-why"><span>Why it matters</span> They replace scroll listeners and extra libraries for things like lazy loading images and infinite scroll.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into IntersectionObserver and lazy loading if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Reach for the platform first:</strong> observers for tracking, workers for compute, permissions for access, streams for big data, WebAssembly for hot paths — native APIs cost 0KB and outrun most libraries.</div>

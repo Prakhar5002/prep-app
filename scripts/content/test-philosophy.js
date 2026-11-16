@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The goal of a test suite is <strong>confidence to ship</strong>, not a coverage number. I test what the user sees and does rather than internal implementation, so a refactor doesn't break the tests. Tests that fail without a real bug, or never catch anything, get deleted.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It keeps the suite cheap to maintain and makes a failing test mean something real.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the testing trophy and where each kind of test fits if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>A test suite's only job is confidence to ship at your team's speed</strong> — test behaviour not implementation, optimise for confidence not coverage, and delete what doesn't earn its keep.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">When I have to push back, I try never to give a bare no. I explain the <strong>trade-off</strong>: if we take this on, here is what slips, and here is an alternative like a smaller version or a later date. That keeps the conversation about priorities instead of about me refusing.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Saying yes to everything leads to missed deadlines and burnout, and clear trade-offs build trust with stakeholders.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I score a request before replying, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Saying no is a <strong>prioritization skill executed with words</strong> — default no and justify yes, name what each yes displaces, and almost never give a naked no: frame it as a trade-off with an alternative.</div>

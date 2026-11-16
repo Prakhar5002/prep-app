@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The rendering pipeline is how the browser turns code into pixels. It parses HTML and CSS, works out styles, calculates layout, paints, and then composites layers together. Changing <strong>transform or opacity</strong> skips layout and paint, so animations stay smooth, while changing width or top forces the browser to redo layout.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It explains why some animations are smooth and others stutter, and how to fix jank.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into layout thrashing and how to avoid it, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>The pipeline is Parse → Style → Layout → Paint → Composite — animate <code>transform</code>/<code>opacity</code> to skip layout AND paint and stay on the compositor thread at 60fps.</strong></div>

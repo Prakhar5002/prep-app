@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The Open/Closed Principle says code should be <strong>open for extension but closed for modification</strong>. When a new requirement arrives, you add a new class or file instead of editing code that already works. A common example is replacing a long if-else on payment type with a small interface, where each payment method is its own class.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It lowers the risk of breaking working features every time you add a new case.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can show how the Strategy pattern gets you there, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A module should be <strong>open for extension but closed for modification</strong> — a new requirement should be met by <strong>adding new code</strong> (a new class, a new file), not by reopening and editing code that already works and is already relied on.</div>

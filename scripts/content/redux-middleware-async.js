@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Redux middleware is code that sits <strong>between dispatching an action and the reducer</strong>. Reducers must be pure, so side effects like API calls, logging and retries live in middleware instead. The most common example is a thunk, which lets you dispatch a function that does async work and then dispatches normal actions.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's how Redux apps handle async work and side effects without breaking the pure reducer rule.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how createAsyncThunk handles pending, success and error states, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Middleware is the layer Redux runs every action through <strong>between <code>dispatch</code> and the reducer</strong> — since reducers must stay pure, <strong>middleware is where side effects (fetch, logging, retries, debounce) actually live</strong>.</div>

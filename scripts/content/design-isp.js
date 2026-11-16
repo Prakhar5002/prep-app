@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The Interface Segregation Principle says a class should not be forced to depend on methods it doesn't use. If one big interface makes some classes write empty or error-throwing methods, <strong>split it into small focused interfaces</strong>. For example, a basic printer should not have to implement scan and fax just because a multifunction machine does.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It keeps contracts honest and stops unrelated changes from rippling into classes that never used them.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can walk through a before and after example if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Clients should not be forced to depend upon interfaces (methods) they do not use</strong> — split one broad, fat interface into several small, focused <strong>role interfaces</strong>, so each consumer depends only on what it actually calls.</div>

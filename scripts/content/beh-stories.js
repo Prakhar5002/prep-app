@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A story bank is a <strong>small set of real work stories</strong> you prepare in advance, usually eight to twelve. Each one is written in STAR form and tagged with the skills it shows, like conflict, ownership or failure. In the interview you pick the best fit instead of making something up on the spot.</p>
+  <p class="interview-say-why"><span>Why it matters</span> A few well-tagged stories cover most behavioural questions, so you answer calmly and with real detail.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can walk through one of my stories in STAR form if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A story bank is <strong>8&ndash;12 career incidents drafted in STAR-L and tagged to multiple competencies</strong>, so every behavioral question is answered by recall rather than real-time invention.</div>

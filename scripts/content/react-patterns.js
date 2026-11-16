@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">React patterns are common ways to <strong>structure reusable components</strong>. Examples are compound components like a Tabs with Tab and Panel children, controlled versus uncontrolled inputs, and custom hooks for sharing logic. The guiding idea is to prefer composition, where callers assemble small pieces, over one component with dozens of props.</p>
+  <p class="interview-say-why"><span>Why it matters</span> They keep component APIs flexible and easy to reuse as the app grows.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into custom hooks versus higher-order components if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Patterns are <strong>vocabulary for composition</strong>, not rules to memorize — start with props + children, reach for a pattern only when a real reuse concern appears, and for sharing logic <strong>custom hooks beat HOCs and render props</strong>.</div>

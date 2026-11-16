@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A native module is a piece of iOS and Android code that your JavaScript can call, like reading a sensor or using a payment SDK that has no JS version. It exists because JS alone can't reach every platform feature. The modern way is a <strong>TurboModule</strong>, where you write a TypeScript spec and codegen produces the native glue, so types match on both sides.</p>
+  <p class="interview-say-why"><span>Why it matters</span> You'd write one only when no community library covers the platform API, because it means maintaining Swift or Objective-C and Kotlin code yourself.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how TurboModules differ from the old bridge modules if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Reach for a community library first — a custom native module means <strong>owning iOS and Android in two languages</strong>; when you truly must, write a TurboModule with a TypeScript spec and codegen for type safety.</div>

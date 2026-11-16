@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Back-of-the-envelope estimation is a few minutes of rough maths at the start of a design. You take daily users and actions, divide by about <strong>one hundred thousand seconds</strong> to get average requests per second, and multiply by two or three for peak. Then you work out storage, bandwidth and machine count, and say what each number means for the design.</p>
+  <p class="interview-say-why"><span>Why it matters</span> The numbers tell you which parts of the system are hard, like whether you need sharding, a cache or a queue.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can walk through a quick example, like a news feed, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>DAU × actions ÷ 10⁵ = average QPS → × 3 for peak → split reads/writes → × size for storage (× 3 replicas) → × payload for bandwidth → 20% hot set for cache → ÷ per-box capacity for machines — then say what the number forces in the design.</strong></div>

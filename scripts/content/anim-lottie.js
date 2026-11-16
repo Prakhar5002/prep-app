@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Lottie lets you use <strong>designer-made animations</strong> in an app. The designer builds the motion in After Effects and exports a small JSON file, and a Lottie library plays it as sharp vector graphics on web, iOS and Android. It's good for things like animated checkmarks, loaders and empty states.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It avoids hand-coding complex motion and gives the same result on every platform, but it's for pre-made animation, not gesture-driven motion.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can compare it with Reanimated for gesture-based animation, if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Lottie ships <strong>designer-built motion graphics as JSON</strong> — After Effects exports via the Bodymovin plugin, and a per-platform runtime renders it as crisp vectors — so <strong>use it for pre-baked designer motion, and Reanimated for gesture-driven animation</strong>.</div>

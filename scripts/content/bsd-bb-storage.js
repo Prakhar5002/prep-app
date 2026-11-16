@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ----------------------------------------
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A storage engine is the part of a database that decides <strong>how data sits on disk</strong>. There are two main families. B-trees update sorted pages in place, which gives fast, predictable reads, like Postgres or MySQL. LSM-trees buffer writes in memory and flush them in sorted files, which makes writes cheap, like Cassandra.</p>
+  <p class="interview-say-why"><span>Why it matters</span> You pick the database from the access pattern, such as read-heavy, write-heavy or analytics, not from the brand name.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into B-tree versus LSM trade-offs, or row versus column stores, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>A storage engine is the part of a database that decides how bytes sit on disk. B-trees update sorted pages in place (fast, predictable reads; random writes). LSM-trees buffer writes in memory, flush them as immutable sorted files and merge them later (cheap sequential writes; reads and compaction pay). Row stores suit "fetch this record"; column stores suit "aggregate these columns over billions of rows". Pick the database from the access pattern, not the brand.</strong></div>

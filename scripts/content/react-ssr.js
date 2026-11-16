@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">These are the ways to decide <strong>where and when a page's HTML is made</strong>. Client rendering builds it in the browser, SSR builds it on the server for each request, SSG builds it once at build time, and ISR rebuilds static pages in the background. Server Components go further by running some components only on the server.</p>
+  <p class="interview-say-why"><span>Why it matters</span> The choice affects first load speed, SEO and how fresh the data is, so you pick per page based on how often the content changes.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into hydration and how ISR revalidation works, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">React can render in three places — <strong>client (CSR)</strong>, <strong>server per request (SSR)</strong>, or <strong>build time (SSG)</strong> — and modern frameworks mix all three per route; you pick by <em>data-freshness need</em>.</div>

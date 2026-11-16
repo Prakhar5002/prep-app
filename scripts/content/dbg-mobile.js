@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Mobile debugging means using the right tool for each layer of the app. For JavaScript problems in React Native you use React Native DevTools, which attaches to the real engine on the device. For native problems you use <strong>Xcode on iOS and Android Studio on Android</strong>. In production you rely on a crash reporter like Sentry or Crashlytics.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Simulators hide real problems with performance, camera, biometrics and networks, so critical flows should always be tested on a real device.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the overview. I can go into how I'd track down a performance drop using the JS and UI frame rates, if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Different stacks, different tools — connect a real device, debug JS on the actual engine, use native tools for native, and Sentry with uploaded symbols for production</strong> — and always smoke-test critical paths on a real device.</div>

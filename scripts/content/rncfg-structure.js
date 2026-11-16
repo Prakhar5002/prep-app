@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A React Native project is a Node package that contains your JavaScript plus real <strong>android and ios native projects</strong>. The app starts at index.js, which registers the root component with AppRegistry. That root, usually App.tsx, sets up providers and navigation, and then screens take over.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Knowing the startup path helps when you see an error like application not registered, which usually means the app name doesn't match across files.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how the app name has to line up across index.js and the native code if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A RN app boots <strong>index.js → AppRegistry.registerComponent(appName, () =&gt; App) → App.tsx → navigation → screens</strong>; <code>index.js</code> (not <code>App.tsx</code>) is the entry point, and the <code>appName</code> string must match in index.js, the native host, and app.json.</div>

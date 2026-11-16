@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Amazon S3 is AWS's <strong>storage service for files</strong>. You put any file, like an image, a video or a backup, into a bucket under a unique name called a key, and fetch it back later over HTTP. AWS takes care of durability and scale, so you never manage disks.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the default home for user uploads, static assets, backups and logs, which keeps your servers small and stateless.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can explain how I'd let users upload straight to S3 with presigned URLs, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">S3 is a <strong>durable key-to-blob store, not a filesystem or database</strong>. Clients upload directly with short-lived presigned URLs for server-chosen keys, the bucket stays private behind CloudFront, lifecycle rules control cost, and S3 events feed SQS for idempotent async processing.</div>

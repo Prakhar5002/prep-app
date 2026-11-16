@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Backend architecture is about <strong>how you split a system into deployable pieces</strong>. A monolith is one codebase and one deploy. Microservices split it into many independently deployed services. A modular monolith sits between, with clear internal boundaries but one deploy. The right choice depends mostly on team size and ownership, not on fashion.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Starting simple and splitting only when teams need independent deploys avoids a lot of operational cost.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into when and how I'd extract a service from a monolith, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Architecture is about <strong>team size, deploy independence, and ownership boundaries</strong> — not technology fashion. Default to a <strong>modular monolith; extract services only when teams genuinely need independent deploys.</strong></div>

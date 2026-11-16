@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A component library round asks you to build one <strong>reusable component</strong>, like a modal, dropdown or tabs, that other developers will use. It's graded less on how it looks and more on its props design, how well pieces compose, accessibility, and how it handles edge cases. The goal is a clean, flexible API that is hard to misuse.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Design systems are built from these pieces, so a good API and built-in accessibility pay off across a whole company.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I'd design the props and composition for a component like tabs if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A component-library round is "build a <strong>reusable</strong> X" — the grader scores props API, composition, accessibility, theming, and edge-case fluency, not whether the pixels render.</div>

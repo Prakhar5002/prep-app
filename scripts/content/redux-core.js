@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Redux keeps shared app state in <strong>one central store</strong>. Components never change it directly. They dispatch an action, which is a plain object saying what happened, and a pure function called a reducer returns the new state. Everything that reads the state then updates.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It solves prop drilling and makes state changes predictable and easy to trace when many parts of the app need the same data.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into why reducers must be pure and never mutate state, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Redux keeps all shared state in <strong>one store</strong> that changes only when you <strong>dispatch an action</strong> (a plain object describing what happened) through a <strong>pure reducer</strong> that returns a brand-new state — one-way, synchronous, and traceable.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Redux Toolkit is the <strong>official, simpler way to write Redux</strong>. It generates the action types, action creators and store setup for you, and uses a library called Immer so you can write code that looks like mutation while it safely produces new state. Core pieces are configureStore and createSlice.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It cuts the boilerplate and the common mistakes of hand-written Redux, so it's what new projects use.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into createSlice and createAsyncThunk if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">RTK is the official way to write Redux in 2026 — it <strong>generates the boilerplate</strong> (actions, types, immutable updates, store wiring) without changing the store/action/reducer/dispatch model, and its core trick is <strong>Immer</strong>: mutating-looking reducer code becomes a safe immutable update.</div>

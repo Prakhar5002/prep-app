@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A memory leak in JavaScript is memory that never gets freed because something <strong>still holds a reference</strong> to it. The garbage collector only cleans up what nothing can reach, so a forgotten event listener, timer or cached object keeps its data alive. Think of a room you no longer use, but the key is still on someone's keyring.</p>
+  <p class="interview-say-why"><span>Why it matters</span> In long-running apps like single-page apps or mobile apps, leaks slowly make the app sluggish and eventually crash it.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can walk through how I'd find a leak with Chrome DevTools heap snapshots, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Leaks are forgotten references, not "objects you no longer need"</strong> — anything still reachable from a root keeps the object alive, so find the retainer, cut the reference, and verify with another snapshot.</div>

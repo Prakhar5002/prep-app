@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A remote is just a <strong>name and a URL</strong> pointing to another copy of your repository, like origin on GitHub. Fetch downloads new work and changes nothing locally. Pull is fetch plus merging into your branch. Push uploads your commits, and it only works if it moves the remote forward without losing anyone's work.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Remotes are how a team shares code, so you must know the difference between fetch and pull.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into what happens when a push is rejected if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A remote is just a <strong>named URL for another copy of the repo</strong> — <strong>fetch only looks, pull mutates your branch, and push shares your work only when it's a fast-forward</strong>.</div>

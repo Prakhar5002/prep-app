@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">AWS Amplify is a toolkit for building <strong>full-stack apps quickly</strong> on AWS. You describe your auth, data and storage in TypeScript, and it sets up Cognito, AppSync with DynamoDB, and S3 for you. It also hosts the front end and gives you typed client libraries.</p>
+  <p class="interview-say-why"><span>Why it matters</span> A small team can get sign-in, real-time data and file uploads working in hours, at the cost of less control.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into what Amplify creates behind the scenes, and when I'd choose plain CDK instead, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Amplify Gen 2 is <strong>CDK with opinions plus a typed client</strong>: <code>defineAuth</code> → Cognito, <code>defineData</code> → AppSync + DynamoDB, <code>defineStorage</code> → S3 with identity-pool IAM, <code>defineFunction</code> → Lambda. Great for fast CRUD/real-time apps; use escape hatches for the gaps and plain CDK when the gaps become the app.</div>

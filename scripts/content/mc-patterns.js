@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A machine coding round is a live build where you create a working feature, like an autocomplete or a todo list, in about an hour. The trick is to <strong>recognise the pattern</strong>, start from a small skeleton, and make sure every state works, such as loading, empty and error. You also talk through your trade-offs as you type.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Companies use it to see whether you can actually ship working code under time pressure, not just describe it.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the approach. I can go into how I'd structure the first ten minutes if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Machine coding is a 60–90 minute live build where you <strong>recognise the pattern, drop in your skeleton, and demo every state</strong> — the grader is scoring whether you ship a working thing, reach for the right primitives, and narrate tradeoffs while typing.</div>

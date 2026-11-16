@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Every action in AWS is an API call made by an identity, in a region, inside an account. <strong>IAM decides if it is allowed</strong>. The default is deny, an explicit deny always wins, and apps should use roles with temporary credentials, not long-lived keys. Accounts act as isolation boundaries, and regions and availability zones give you location and resilience.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Most real AWS problems, like a Lambda that can't write to a bucket, come down to these basics.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how IAM policies are evaluated, or cross-account access, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Every AWS action is a <strong>signed API call by a principal, in a region, inside an account</strong> — IAM evaluates it with <strong>default deny, explicit deny wins, cross-account needs both sides</strong>, and workloads get <strong>temporary role credentials, never long-lived keys</strong>.</div>

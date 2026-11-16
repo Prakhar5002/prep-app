@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Background Sync lets a web app <strong>save an action while offline</strong> and have the browser send it later, once the connection is back, even if the tab was closed. You queue the request locally, and the service worker retries it on reconnect. It's like sending a message that waits until you have signal.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Users can submit forms or messages offline without losing them, as long as the server can safely handle retries.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can go into how to avoid duplicate submissions with idempotency keys if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Background Sync defers a queued mutation until the device is online — <strong>enqueue locally, fire-and-forget, retry on reconnect, dedupe with idempotency keys, and fall back where the API isn't supported</strong>.</div>

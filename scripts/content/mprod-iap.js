@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">In-app purchases let users buy things inside your app through Apple or Google, using their store account. The platform handles the payment and gives your app a <strong>signed receipt</strong> as proof. The rule is that the server is the source of truth: you validate every receipt on your backend before granting access.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Digital goods on mobile must go through the stores, and validating on the server stops fake purchases.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how receipt validation and subscription webhooks work if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Server is truth, client is a hint</strong> — validate every receipt on your backend, drive entitlements from server-to-server webhooks, and always offer Restore Purchases.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A URL shortener turns a long link into a short code like <code>sho.rt/aB3xY9z</code>, and redirects anyone who opens it. We generate a <strong>seven-character code</strong>, store it with the long URL, and serve redirects from a cache because reads far outnumber writes. Click counts go to a separate stream so they never slow redirects down.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It looks simple, but it covers code generation, caching a hot read path, and counting events at scale.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how we generate unique codes without collisions, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>A tiny write path (~120 creates/s peak) minting 7-character base62 codes into one replicated Postgres, a read path 100× hotter (~12K redirects/s peak) served from in-process L1 + Redis and, for viral links, the CDN, and a click stream 100× bigger than the link writes that goes to Kafka and an OLAP store, never into the link table.</strong></div>

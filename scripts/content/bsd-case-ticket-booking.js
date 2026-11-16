@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A ticket booking system, like BookMyShow, must never sell the same seat twice, even when millions of fans hit a sale at once. You <strong>hold a seat briefly</strong> with a conditional database update, and a unique constraint on show and seat is the final safety net. A waiting room at the edge keeps the rush from overwhelming the system.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It tests how you handle contention and fairness during a traffic spike, which is a very different problem from raw throughput.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how the seat hold works and what happens if payment fails, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>An edge waiting room that turns a ~10⁶ req/s refresh storm into ~150 admitted shoppers a second, a seat hold that is a conditional UPDATE on one Postgres primary with an expiry checked lazily against the database clock, a unique constraint on (show, seat) as the last line against overselling, and a payment flow that authorises, confirms the seats, then captures, with every external call driven from an outbox so a crash can't lose a refund.</strong></div>

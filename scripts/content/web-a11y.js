@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Accessibility means building pages that people can use with a keyboard, a screen reader or other assistive tools. The main habit is to <strong>use the right semantic HTML element</strong>, like a real button instead of a clickable div, because that gives you focus, keyboard support and the correct meaning for free. ARIA attributes are a fallback when no native element fits.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It widens your audience, it is often a legal requirement, and it usually makes the site better for everyone.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can go into focus management and ARIA rules if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Semantic HTML first</strong> — a native element gives you focus, keyboard operation, and the correct screen-reader role for free; <strong>ARIA is the fallback, never the first tool</strong>.</div>

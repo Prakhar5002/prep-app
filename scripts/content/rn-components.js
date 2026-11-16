@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">React Native has no HTML tags. It gives you a small set of <strong>core components that map to real native views</strong>, like View, Text, Image, TextInput, Pressable and FlatList. You build every screen by combining these, for example a button is a Pressable with a Text inside it.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Knowing them well, especially that only Text can show text and that long lists need FlatList, covers most screens you will build.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can explain why FlatList beats ScrollView for long lists if that helps."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">RN gives you a <strong>small set of primitives that wrap native views</strong> — View, Text, Image, FlatList, TextInput, Pressable — and everything else is composition; there's no DOM, so mastering their platform quirks is the whole job.</div>

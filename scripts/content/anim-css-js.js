@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">CSS versus JavaScript animation is really a question of <strong>which thread does the work</strong>. Animating <code>transform</code> and <code>opacity</code> runs on the GPU compositor, so it stays smooth even when JavaScript is busy. Animating things like width or top forces layout on the main thread every frame, and that causes jank.</p>
+  <p class="interview-say-why"><span>Why it matters</span> A smooth animation needs to fit in about 16 milliseconds per frame, so choose properties that skip layout and paint.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can explain the browser frame stages and what triggers layout, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">CSS vs JS is the wrong axis — the real question is <strong>which thread runs the work: animate <code>transform</code> and <code>opacity</code> to stay on the compositor/GPU, and everything else fights your JS on the main thread.</strong></div>

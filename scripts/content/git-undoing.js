@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Undoing in Git isn't one command. It depends on <strong>where the mistake lives</strong>: an unsaved edit, a staged change, the last commit, or something already pushed. Restore and reset fix things locally, while revert adds a new commit that cancels an old one, so it is safe on shared branches.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Knowing which tool fits lets you fix a mistake fast without rewriting history your teammates already have.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can explain soft, mixed and hard reset if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Diagnose <strong>where</strong> the mistake lives, then pick the matching tool — <strong>reset and amend rewrite local history (safe only before push); revert adds new history (always safe on shared branches)</strong>.</div>

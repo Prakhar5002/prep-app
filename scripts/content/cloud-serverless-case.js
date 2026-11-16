@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">This case is a serverless pipeline on AWS that scores recorded support calls using an LLM. Users <strong>upload straight to S3</strong>, and events and queues drive each step: transcribe the audio, then score the transcript against a rubric. Results go into a database for dashboards, with retries, dead-letter queues and alarms around it.</p>
+  <p class="interview-say-why"><span>Why it matters</span> The shape of file in, async processing, results out fits many problems, like OCR, video or invoice extraction.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into why we use queues between steps, or how we keep the cost per call in check, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Upload <strong>direct to S3</strong>, let events drive a <strong>queue-separated, idempotent, quota-aware pipeline</strong> (transcribe → score with structured LLM output), store <strong>versioned scores in Postgres</strong>, alarm on queue age and DLQs, and know your <strong>cost per call</strong>.</div>

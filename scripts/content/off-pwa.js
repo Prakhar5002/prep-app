@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A Progressive Web App is a website that can be <strong>installed and behave like an app</strong>. It opens in its own window, works offline and can get push notifications. The basics are HTTPS, a web app manifest that describes the name and icons, and a service worker.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It gives you an installable app experience from one web codebase, without going through the app stores.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into what goes in the manifest and how install works if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A PWA is a web app that <strong>installs, runs in its own window, works offline, and gets push</strong> — the minimum-viable trio is HTTPS, a Web App Manifest, and a Service Worker with a fetch handler.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The edge is everything between the user and your servers: <strong>DNS, CDN, load balancers and gateways</strong>. DNS finds the right region, a CDN serves cached content from nearby, and load balancers and gateways spread and check requests. Each hop is also a place where TLS ends and settings can go wrong.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It gets requests to a healthy server quickly, and it protects your servers from abuse and load.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the difference between L4 and L7 load balancers, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>The edge is a chain of choosers, caches and guards: DNS picks a region (slowly, because of TTL caching), anycast and the CDN get the user to a nearby box and answer from cache, L4 balancers spread connections, L7 proxies and gateways spread and police requests, and every hop is also a place where TLS ends, state can leak, timeouts disagree and a bad config fails globally.</strong></div>

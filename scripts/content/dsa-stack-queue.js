@@ -11,6 +11,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A stack is a pile of plates: you add and remove at the top, so the last item in is the first out. A queue is a ticket line: <strong>first in, first out</strong>. In JavaScript both are usually a plain array, though removing from the front with shift is slow.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Stacks fit bracket matching, undo and depth-first search, while queues fit breadth-first search and scheduling.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the monotonic stack trick if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A <a href="#/topic/dsa-words#w-stack">stack</a> is a pile of plates: you add and take from the top, so the <strong>most recent</strong> item comes out first. A <a href="#/topic/dsa-words#w-queue">queue</a> is a ticket line: the <strong>first</strong> to join is the first served. Use a stack to "match the most recent thing", a queue to "handle things in arrival order", and a <a href="#/topic/dsa-words#w-monotonic-stack">monotonic stack</a> when the slow way keeps looking back for a bigger or smaller item: it turns <a href="#/topic/dsa-words#w-o-n-squared">O(n²)</a> into <a href="#/topic/dsa-words#w-o-n">O(n)</a>.</div>

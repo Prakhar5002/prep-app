@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">RAG, or retrieval-augmented generation, is an <strong>open-book exam for the model</strong>. At question time you search your own documents, hand the best passages to the model, and tell it to answer only from them and cite its sources. The model's own knowledge is old and generic, so this gives it your fresh data.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It reduces made-up answers, lets users verify sources, and updating knowledge means updating an index instead of retraining.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into chunking and reranking, since retrieval quality decides answer quality, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">RAG is an <strong>open-book exam</strong>: retrieve permission-filtered passages at query time and make the model answer only from them with citations — and since <strong>retrieval quality caps answer quality</strong>, you engineer and evaluate retrieval first.</div>

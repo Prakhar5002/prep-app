@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Replication means <strong>keeping copies of the same data on several machines</strong>. It gives you availability if a machine dies, durability, and more read capacity. The key choices are who may accept writes, such as one leader or many, and when a write counts as done, such as after a majority has it.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Those choices decide what you lose in a crash and how stale a read can be.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how quorum reads and writes work, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Replication keeps copies of the same data on several machines for availability, durability, read scale and locality. Every design answers two questions: who may accept a write (one leader, many leaders, or any node), and when is a write "done" (after 1 copy, after some, after a majority). The answers decide what you lose on a crash and what stale reads users see.</strong></div>

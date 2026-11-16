@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Linux is a <strong>kernel</strong> that manages hardware, packaged into a distribution and used through a shell. The key idea is that everything is a file in one tree starting at the root slash. You move around with commands like cd, ls and pwd.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Almost every server and cloud machine runs Linux, so basic command line skill is expected in backend and DevOps work.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into the difference between the kernel, the distro and the shell if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Linux is a small, fast <strong>kernel</strong> bundled into a <strong>distro</strong> and driven from a <strong>shell</strong> — where <strong>everything is a file</strong> living in one tree rooted at <code>/</code>.</div>

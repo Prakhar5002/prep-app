@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A deep link is a URL that opens a <strong>specific screen inside your app</strong> instead of just the home screen, like a product page from a message. The reliable kinds are Universal Links on iOS and App Links on Android, which use normal web URLs and verify you own the domain. Custom schemes are easier but can be hijacked.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It powers marketing links, shared content and notification taps that land users exactly where they should.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I'd route and validate incoming links in one place if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Deep links turn URLs into in-app destinations — prefer <strong>Universal Links (iOS) / App Links (Android)</strong> over custom schemes, verify domain ownership, route every URL through <strong>one validated pipeline</strong>, and use a routing service for <strong>deferred</strong> installs.</div>

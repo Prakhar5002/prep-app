@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A React Native release build is the <strong>signed native app file</strong> you send to the stores: an IPA for iOS and an AAB for Android. It bundles your JavaScript together with the native code. You can ship JavaScript-only fixes over the air, but native changes always need a new store build.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Knowing this tells you when a fix can go out instantly and when you must wait for store review.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how EAS Build and EAS Update fit into the release flow, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A release build is the <strong>signed native binary</strong> (.ipa / .aab); you can patch its JS bundle post-release via OTA — but <strong>OTA can never touch native code</strong>, and every store upload needs a monotonically increasing build number.</div>

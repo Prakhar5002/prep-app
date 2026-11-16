@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Visibility means <strong>making my work knowable</strong>, not bragging. I keep a running brag doc of results, share progress in updates and demos, and tell a clear story about my impact. I also build relationships with sponsors, people who speak for me in rooms I'm not in.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Good work that nobody knows about rarely gets rewarded in promotions or project choices.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I'd use a brag doc, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Good work that's invisible loses to average work that's known — visibility is the work of making your work <strong>knowable, not making you known</strong>: a brag doc, a coherent narrative, sponsors, and strategically chosen visible teams.</div>

@@ -11,6 +11,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A graph is a set of <strong>nodes connected by edges</strong>, like stations and tracks on a metro map. You usually store it as a list of neighbours for each node. The key habit is to track visited nodes so you never loop forever, then pick the traversal that suits the question.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It models networks, maps, dependencies and relationships, and breadth-first search finds shortest paths in unweighted graphs.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into breadth-first versus depth-first, and when I'd use each, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A <a href="#/topic/dsa-words#w-graph">graph</a> is a metro map: stations joined by tracks. <strong>Always keep a "visited" list</strong> so you never go round in circles, then pick the tool by the question: <strong>BFS</strong> for fewest stops, <strong>DFS</strong> for exploring and finding loops or an order, <strong>Dijkstra</strong> for the cheapest route when tracks have costs, <strong>union-find</strong> for "are these two in the same group?".</div>

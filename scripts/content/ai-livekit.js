@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">LiveKit is an open-source platform for <strong>real-time audio and video</strong>. It sits on top of WebRTC and handles rooms, authentication, routing, reconnection and recording, so you don't build that yourself. Your backend issues a token, clients join a room, and an AI agent can join the same room as another participant.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's a fast way to build video calls or voice assistants, including ones that take phone calls.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can explain how a voice agent joins a room and runs speech, language model and voice in sequence, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">LiveKit is an <strong>open-source WebRTC SFU plus SDKs, an agents framework, SIP and egress</strong>: your backend mints a scoped JWT, clients join a room, an agent worker is dispatched in as a participant running VAD → STT → LLM → TTS (or a realtime model), and phone callers arrive as SIP participants.</div>

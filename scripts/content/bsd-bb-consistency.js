@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A consistency model is a <strong>promise about what a read can return</strong> when data is copied across machines. Strong consistency acts like there's one copy, but costs speed. The CAP theorem says that when the network splits, you must choose between consistency and availability.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It decides whether users might see stale data, and how fast and available the system stays.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how PACELC adds the latency trade-off when there's no failure, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>A consistency model is a contract about what a read may return when data is copied across machines; stronger contracts (linearizable) look like one copy but cost a round trip to a quorum or leader on every operation, and CAP says that during a network partition you must give up either that contract or availability, while PACELC adds that even without a partition you trade latency for it.</strong></div>

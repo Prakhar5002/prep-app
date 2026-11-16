@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The browser gives you several places to keep data on the user's device. Cookies are sent with requests and suit sessions, localStorage keeps small strings, and <strong>IndexedDB</strong> holds larger structured data and works offline. You pick based on size, lifetime, and whether the data is sensitive.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Choosing wrong causes real problems, like putting auth tokens in localStorage where any injected script can read them.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can go into where to store auth tokens and why, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Match the data to the API: cookies for auth (with security flags), localStorage for small non-sensitive prefs, IndexedDB for large/offline data, Cache API for service-worker requests — and never store secrets in localStorage.</strong></div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A payment system moves money through outside providers like Stripe or a bank, so <strong>correctness matters more than speed</strong>. You record the intent first, then call the provider, and track each payment through clear states. Every money movement is written as a balanced ledger entry, and a unique idempotency key stops a retry from charging twice.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Mistakes cost real money, so interviewers use it to test idempotency, timeouts, and reconciliation thinking.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into idempotency and how we handle a timeout from the provider, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>A payment service that records intent before it calls the PSP, drives each payment through a guarded state machine keyed by an end-to-end idempotency key, posts every money movement as a balanced, immutable double-entry journal in the same local transaction as the state change (sharded by merchant so that transaction never leaves one shard), and treats PSP responses and webhooks as at-least-once hints that a sweeper and a daily three-way reconciliation prove correct.</strong></div>

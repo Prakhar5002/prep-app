@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A notification system sends push, email and SMS to users reliably and at scale. The key design choice is <strong>two separate paths</strong>. A fast transactional path handles things like OTPs within seconds. A bulk path handles campaigns sent to millions of users, paced and batched so it never blocks the urgent messages.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It shows you can separate workloads with different latency needs, and handle retries and duplicates safely.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how we avoid duplicate sends and respect user preferences, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Two pipelines that share providers but nothing else: a transactional path (outbox → per-priority Kafka topic → policy → sender, ~15K notifications/s peak, seconds of latency) and a bulk path (campaign planner → partitioned scan of tokens + preferences → batches of 1,000 → paced senders, 250K sends/s for a 100M-user blast). Delivery is at-least-once with per-delivery idempotency keys; duplicates that slip through at the provider boundary are hidden by collapse ids.</strong></div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">An agent is a loop where the model <strong>chooses the next tool to call</strong>, sees the result, and repeats until the task is done. A tool is just a function you describe to the model, like search orders or send email. Your own code around the loop decides whether each call is allowed to run.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Use an agent only when the steps can't be known in advance. Otherwise a fixed workflow is simpler, cheaper and easier to test.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can explain workflow versus agent and how I'd put safety limits in the loop, if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">An agent is a <strong>loop where the model picks the next tool and the harness decides whether it may run</strong>. Use one only when the steps can't be known in advance, give it a small set of sharp tools, and enforce safety, budgets and stopping in code.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Network and performance debugging is about finding out <strong>why a page feels slow</strong> and fixing it with evidence. You reproduce the problem on a slow connection and a slower device, measure it with the Network panel, the Performance panel and Lighthouse, then change one thing at a time. Network shows how long bytes take to arrive, and Performance shows what the browser does with them.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Your own fast laptop hides problems that real users on mid-range phones feel every day.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core approach. I can go into lab data versus real-user data, and how each links to Core Web Vitals, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Reproduce on a slow connection and device, measure with Network + Performance + Lighthouse, fix one thing at a time, and verify</strong> — lab tells you what to fix, field (RUM/CrUX) tells you whether it matters at scale.</div>

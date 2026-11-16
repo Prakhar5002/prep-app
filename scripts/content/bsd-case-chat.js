@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Designing a chat app like WhatsApp is mostly about keeping millions of <strong>long-lived connections</strong> open and getting every message to every device, in order, exactly once on screen. Users connect to a gateway tier over sockets. Each message gets a sequence number per conversation, is stored durably, and is pushed to recipients, or waits for them if they are offline.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the standard question for real-time systems, because it forces you to talk about ordering, delivery guarantees and offline sync.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how messages stay in order and avoid duplicates, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>A socket gateway tier sized by connections (~3 × 10⁸ device sockets from 100-200M online users, ~3,000 boxes at a planning 100K each), a per-conversation sequencer that gives every message a dense <code>seq</code> so all members see one order, a durable per-conversation log plus a per-user inbox of pointers so any device can resync from a cursor, and at-least-once delivery made "exactly once on screen" by a client-generated message id.</strong></div>

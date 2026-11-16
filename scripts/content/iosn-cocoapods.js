@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">CocoaPods is the <strong>dependency manager for iOS native code</strong>. You list libraries in a Podfile, and it builds a Pods project and a workspace that links them with your app. React Native uses it to pull in native modules, and the lock file pins exact versions.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Most RN iOS build failures trace back to pods, so knowing it helps you fix them quickly.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into the Podfile lock file and the post install hook if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">CocoaPods is a <strong>Ruby gem</strong> that turns your <code>Podfile</code> plus autolinked native module podspecs into a <code>Pods/</code> project and an <code>.xcworkspace</code>; <code>Podfile.lock</code> pins the exact versions you commit, and the <code>post_install</code> hook is where RN patches deployment target, excluded archs, Hermes, and C++ flags.</div>

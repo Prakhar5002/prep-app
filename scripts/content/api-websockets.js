@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A WebSocket is a <strong>long-lived two-way connection</strong> between a client and a server. It starts as a normal HTTP request, then upgrades, and after that either side can send messages at any time without a new request. A chat app is the usual picture: the server pushes new messages the moment they arrive.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Use it for real-time features like chat, live dashboards and notifications, where polling would be slow and wasteful.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into how I'd handle reconnects and scaling across many servers, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A WebSocket is an HTTP upgrade into an ordered, full-duplex frame pipe <strong>pinned to one server process</strong> — auth, heartbeats, acks, ordering across reconnects, fanout and backpressure are all application protocol you design on top.</div>

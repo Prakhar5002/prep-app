@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Generics are <strong>functions for types</strong>. They let one piece of code work with many types while keeping the exact type the caller used. A generic identity function returns a number when given a number, whereas using any would throw that information away.</p>
+  <p class="interview-say-why"><span>Why it matters</span> They're what make reusable code like arrays, API helpers and React hooks type safe without repeating yourself.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into generic constraints with extends if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Generics are <strong>functions for the type system</strong> — they take types in and produce types out, preserving type information across a boundary that <code>any</code> would erase.</div>

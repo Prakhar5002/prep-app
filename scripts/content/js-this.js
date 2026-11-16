@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The word this refers to the <strong>object a function is called on</strong>, and it is decided when the function is called, not where it is written. A method call like obj.run points this to obj. Arrow functions have no this of their own and use the one around them.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Losing this when passing a method as a callback is a classic bug, and arrow functions or bind fix it.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the four binding rules if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><code>this</code> is decided at <strong>call time by HOW a function is invoked</strong> — priority <code>new</code> &gt; explicit (<code>call</code>/<code>apply</code>/<code>bind</code>) &gt; implicit (<code>obj.method()</code>) &gt; default (<code>undefined</code> in strict) — and arrows have no <code>this</code> of their own.</div>

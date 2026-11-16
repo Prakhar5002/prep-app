@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Navigation is how users move between screens in a mobile app, and React Native doesn't include it, so you use a library. The default is <strong>React Navigation</strong>, with stacks, tabs and drawers built on real native screens. Expo Router is the file-based alternative on Expo.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It handles transitions, back gestures, deep links and passing data between screens.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into deep linking and typing route params if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Navigation is <strong>a library, not part of RN</strong> — default to React Navigation's native stack, type the ParamList from day one, and keep route params small and JSON-serializable.</div>

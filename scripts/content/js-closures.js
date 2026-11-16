@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A closure is a function that <strong>remembers the variables from where it was created</strong>, even after that outer function has finished. Think of a counter function that keeps its own private count between calls. It holds the variable itself, not a copy of its value.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Closures give you private state and are behind callbacks, event handlers and React hooks.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into the classic loop with var problem if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A closure = a <strong>function bundled with a reference to the lexical environment it was born in</strong> — it remembers where it was <em>defined</em>, not where it's called, and captures the binding, not the value.</div>

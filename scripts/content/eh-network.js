@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Network attacks inside a local network exploit protocols that <strong>trust every device by default</strong>. ARP has no authentication, so an attacker can send forged replies and sit between a victim and the gateway. LLMNR and NetBIOS name lookups are similarly believed from whoever answers first. From that position the attacker can sniff or redirect traffic.</p>
+  <p class="interview-say-why"><span>Why it matters</span> A single compromised machine on a flat network can expose the traffic of every other host on that segment.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how ARP spoofing works and how to defend against it, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Post-foothold Layer 2/3 attacks abuse trust-based LAN protocols following one pattern — gain position, gain visibility, take action — and every one of them touches every host on the segment, not just your target.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">package.json is the <strong>manifest of your project</strong>. It lists the name, scripts and dependencies with version ranges, while the lockfile records the exact versions installed. In React Native, the dependencies list also decides which native modules get linked into the app.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It matters because version mismatches can break the native build, so teams pin versions and use patch-package for fixes to dependencies.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can explain dependencies versus devDependencies and version pinning if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><code>package.json</code> declares intent (ranges + RN config) and the <strong>lockfile records the exact tree</strong>; in RN, <code>dependencies</code> is what autolinking compiles, exact pins protect native code, and <strong>patch-package</strong> is how you carry a dependency fix across installs.</div>

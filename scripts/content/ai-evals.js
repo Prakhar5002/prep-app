@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Evals are the <strong>tests for AI features</strong>. You keep a set of real example inputs with known good outcomes, run every prompt or model change against it, and look at the scores. Guardrails are different: they are runtime checks that block or redact bad output while the app is live.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Model output varies, so one manual try proves nothing. Evals tell you whether a change helped or quietly broke something.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I'd build a golden set and use an LLM as a judge, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Evals measure, guardrails enforce, traces explain.</strong> A versioned golden set graded by code first and calibrated judges second gates every change with noise-aware thresholds, runtime guards hold the non-negotiables, and production traces feed new failures back into the set.</div>

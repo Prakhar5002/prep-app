@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">MySQL is a <strong>relational database</strong> that stores data in tables and is queried with SQL. In practice it runs on the InnoDB storage engine, which supports transactions and row-level locking. Good performance mostly comes from choosing the right indexes and checking them with EXPLAIN.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It powers a huge amount of production software, so SQL skill and knowing why a query is slow come up constantly.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how composite indexes are designed, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">In InnoDB <strong>the table is the primary-key B+tree</strong> and secondary indexes point at the PK — design composite indexes from WHERE → ORDER BY → SELECT, prove them with EXPLAIN, and remember REPEATABLE READ + gap locks govern every race and deadlock you'll debug.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Kafka is a <strong>distributed, append-only log</strong> for streams of events. Producers write events to a topic, which is split into partitions. Consumers read at their own pace and remember their position, so many different consumers can read the same history and replay it later.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's used for high-volume event pipelines, analytics and connecting services, where events must be kept and replayed.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how partitions give ordering and parallelism, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Kafka is a <strong>partitioned, replicated, append-only log</strong>: ordering and parallelism live in the <strong>partition</strong>, consumers are <strong>cursors</strong> (committed offsets per group), and delivery semantics are decided by <strong>when you commit</strong>.</div>

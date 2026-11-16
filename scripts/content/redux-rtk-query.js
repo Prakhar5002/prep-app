@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">RTK Query is a data-fetching and caching tool built into Redux Toolkit. You <strong>describe your API endpoints once</strong>, and it generates hooks that fetch data, cache it and track loading and error states for you. When you change data with a mutation, it can refetch the affected queries automatically.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It removes the hand-written thunks and loading flags you would otherwise write for every API call.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how cache tags and invalidation work if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">RTK Query is RTK's <strong>server-state caching layer</strong> — you <strong>describe endpoints</strong> and it generates the reducer, middleware, cache, and a hook per endpoint, so you stop hand-writing thunks, loading flags, and refetch-after-mutation logic.</div>

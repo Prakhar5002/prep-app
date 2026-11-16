@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Debugging native Android errors starts with <strong>deciding where it failed</strong>: during the build, during install, or at runtime. Then you read the error from the bottom up to the last Caused by line, find the first line in your own package, and match it to a known cause. Build errors show in the terminal and runtime crashes show in logcat.</p>
+  <p class="interview-say-why"><span>Why it matters</span> JavaScript tools can't see native crashes, so this skill is what gets you unstuck on launch crashes and build failures.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can walk through reading a stack trace or common install errors, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Classify the failure as <strong>build / install / runtime</strong> first, then read the <code>Caused by:</code> chain <strong>bottom-up</strong> to the root cause and the first frame in <em>your</em> package, map the exception type to a known category, fix it, and <strong>clean rebuild</strong> to confirm.</div>

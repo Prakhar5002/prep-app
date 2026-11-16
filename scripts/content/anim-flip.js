@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">FLIP is a technique for animating <strong>layout changes smoothly</strong>, like a list reordering or a card expanding. You record where the element was, let the browser move it to its new place, then use a transform to put it visually back and play it forward to the end position. Only a transform animates, so it stays fast.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It solves the problem that you can't cheaply animate layout properties, and it's common for list reorders and card to detail transitions.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can walk through the four steps First, Last, Invert and Play on an example, if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">FLIP animates layout-driven change at 60fps by <strong>letting the browser do the layout instantly, then reversing the visual delta with a transform and playing it forward</strong> — the layout is instant, the animation is pure compositor transform.</div>

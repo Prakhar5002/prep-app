@@ -11,6 +11,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Big-O describes <strong>how the work grows as the input grows</strong>, not how many seconds it takes. You keep only the biggest part and drop the constants, so 3n squared plus 5n becomes O of n squared. You should always state time and the extra space together.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It lets you compare approaches and spot that a nested loop will be too slow before you write it.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go through the common growth rates, like log n, n log n and n squared, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><a href="#/topic/dsa-words#w-big-o">Big-O</a> answers one question: <strong>when the input doubles, how much more work does the code do?</strong> Keep only the biggest part of the step count, drop the fixed numbers, and always say the extra memory too.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">CloudWatch is AWS's built-in service for <strong>logs, metrics and alarms</strong>. AWS services already send metrics to it, and anything your Lambda prints becomes a log. The work is making it useful: write structured JSON logs with a correlation id, add a few custom metrics, and set alarms on what users feel.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's how you find out something is broken, and trace why, before customers tell you.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into Logs Insights queries, or how to design good alarms, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">CloudWatch is already collecting everything. The job is to <strong>log JSON with a correlation ID, emit a few EMF metrics with low-cardinality dimensions, and alarm on user-facing symptoms with M-of-N and composites</strong>, with retention and log level set on day one so cost and noise don't come from the defaults.</div>

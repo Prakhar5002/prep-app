@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A GraphQL client library does more than send requests. It also handles <strong>caching</strong>, avoiding duplicate requests, optimistic updates and typed hooks. The main choices are Apollo for the biggest ecosystem, Relay for strict performance, Urql for a light option, and TanStack Query with a small fetch helper when GraphQL is one of many APIs.</p>
+  <p class="interview-say-why"><span>Why it matters</span> The right client depends on app size and team, and code generation catches schema changes at build time.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how Apollo's normalised cache works if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Pick the client by app shape — Apollo for ecosystem, Relay for performance discipline, Urql for lightness, TanStack + graphql-request when GraphQL is just one of many APIs — and wire codegen from day one so schema renames break the build, not production.</strong></div>

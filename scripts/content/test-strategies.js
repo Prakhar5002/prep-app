@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A test strategy is a short plan for <strong>what to test, at which level and why</strong>. You spend the most effort on the riskiest parts, like payments and login, and less on low-risk screens. It also says what runs in CI and how you handle flaky tests.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It makes the team's testing deliberate, so confidence to ship is high without writing tests that don't pay off.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the testing trophy versus the pyramid if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>A test strategy is the one-page contract between testing investment and confidence to ship</strong> — risk-based, layered by job, with a CI pipeline and a flake budget — decided before the suite, not after.</div>

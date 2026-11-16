@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A backend service is <strong>request in, response out</strong>. It receives an HTTP request, maybe talks to a database, a cache or another API, and returns a response. Middleware handles shared steps like auth and logging along the way. Everything else, frameworks and microservices included, is a variation on that loop.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Knowing this loop helps you reason about performance, errors and what blocks a server under load.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how Node's single-threaded event loop affects a server, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A backend service is <strong>request in, response out</strong> — receive HTTP, maybe talk to a DB/cache/queue/API, return HTTP. Middleware composes, pool connections, map errors deliberately, know your runtime model.</div>

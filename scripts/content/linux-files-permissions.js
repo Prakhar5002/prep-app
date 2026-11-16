@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Every Linux file has an <strong>owner, a group, and read, write and execute permissions</strong> for the owner, the group and everyone else. You see them as something like rwxr-xr--. The root user can bypass them, and chmod and chown change them.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Many deploy and server errors, like permission denied, come down to wrong ownership or permissions.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how the numeric chmod values work if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Every file has an <strong>owner</strong>, a <strong>group</strong>, and three <strong>read/write/execute</strong> sets (owner / group / other) — nine bits that decide almost all access, with <strong>root</strong> (and <code>sudo</code>) as the escape hatch.</div>

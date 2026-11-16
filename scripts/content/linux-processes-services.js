@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A process is a <strong>running program</strong> with its own ID. You can list processes, send them signals like stop or kill, and run them in the background. A service is a process managed by systemd, which starts it at boot and restarts it if it dies.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's how you find a stuck program, free up a busy port, and keep an app running on a server.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into signals and systemd service files if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Every running program is a <strong>process</strong> with a <strong>PID</strong> and a parent <strong>PPID</strong>; <strong>signals</strong> are how you talk to it, and <strong>systemd</strong> is how you keep it running without babysitting.</div>

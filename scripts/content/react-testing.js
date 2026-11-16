@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Testing React means checking your components <strong>the way a user would use them</strong>. With React Testing Library you render a component, find things by role or text, click or type, and assert on what appears on screen. You avoid testing internal state, so tests survive refactors.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It gives confidence that features work and catches regressions without making tests brittle.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into mocking API calls with MSW if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Test what the user experiences</strong> ("click X, see Y"), not implementation details — a refactor that keeps the same UI should keep the tests green.</div>

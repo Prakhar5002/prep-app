@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Build optimisation is about making the <strong>build itself faster</strong>, not the app the user downloads. The main levers are using fast native tools written in Rust or Go instead of older JavaScript ones, caching work so unchanged files aren't rebuilt, and running tasks in parallel. The goal is faster feedback for developers and cheaper CI.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Slow builds waste developer time and CI cost, so it directly affects how often a team can ship.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into caching layers, like remote cache in Turborepo or Nx, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Build optimization is about making <strong>the build itself</strong> fast — not the runtime bundle — and the three dominant levers are <strong>fast native tools, aggressive caching, and parallelization</strong>.</div>

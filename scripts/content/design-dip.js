@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The Dependency Inversion Principle says high-level business code should <strong>depend on abstractions, not on concrete details</strong>. Instead of a checkout service creating a specific payment SDK itself, it depends on a small payment interface, and the SDK is plugged in from outside. That flips the direction of the dependency.</p>
+  <p class="interview-say-why"><span>Why it matters</span> You can swap vendors without touching business logic, and you can test with a fake in milliseconds.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can explain how it differs from dependency injection, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>High-level modules should not depend on low-level modules — both depend on abstractions; abstractions don't depend on details, details depend on abstractions.</strong> It's a rule about which direction the dependency <em>arrow</em> points.</div>

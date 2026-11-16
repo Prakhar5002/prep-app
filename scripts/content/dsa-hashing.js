@@ -13,6 +13,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A hash map stores values by key and finds them <strong>directly instead of searching</strong>. A hash function turns the key into a slot position, like a cloakroom attendant going straight to the right hook. Lookup, insert and delete are O of 1 on average, and the price is extra memory.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the usual way to remove an inner search loop and turn an O of n squared solution into O of n.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can walk through the two-sum pattern if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A <a href="#/topic/dsa-words#w-hash-map">hash map</a> is a cloakroom: give it a key and it goes <strong>straight to the value</strong> without searching. Whenever your slow solution has a loop that searches a list inside another loop, a hash map usually removes the inner search, turning <a href="#/topic/dsa-words#w-o-n-squared">O(n²)</a> into <a href="#/topic/dsa-words#w-o-n">O(n)</a>. The price is extra memory.</div>

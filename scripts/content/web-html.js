@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">HTML is the markup that gives a web page its structure and meaning. The key habit is using <strong>semantic elements</strong> like nav, main, button and form, instead of generic divs. The browser then gives you keyboard behavior, accessibility and better search indexing without extra code.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Good HTML saves you from rebuilding in JavaScript what the browser already does, and it helps accessibility and SEO.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into how script loading with defer and async affects page speed, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>HTML is the foundation — semantic elements buy you accessibility, SEO, and free keyboard behavior; get it right or fight it forever in CSS and JS.</strong></div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Observability is <strong>being able to understand what your system is doing in production</strong> from the outside. You use three signals: logs for what happened, metrics for trends like error rate and latency, and traces for following one request across services. A shared request ID ties them together.</p>
+  <p class="interview-say-why"><span>Why it matters</span> When something breaks at night, good telemetry is the difference between a quick fix and guessing.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I'd pick alerts and what to put on a dashboard, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Observability is <strong>how you debug production</strong> — logs for narrative, metrics for trends, traces for distribution, correlation IDs everywhere — and the worst time to wire telemetry is during an outage.</div>

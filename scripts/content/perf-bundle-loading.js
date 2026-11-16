@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The bundle is the JavaScript your app sends to the browser, and the rule is <strong>don't ship code users don't need yet</strong>. You measure it first, then remove unused code with tree-shaking, split it so each route loads only its own part, and compress it. Hashed file names let the browser cache it for a long time.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Less JavaScript means faster loads, especially on mid-range phones where parsing code is the real cost.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into code splitting and how I'd find what's bloating a bundle if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Don't ship code your users don't run</strong> — measure first, then tree-shake, code-split, compress with Brotli, and cache forever with content hashes.</div>

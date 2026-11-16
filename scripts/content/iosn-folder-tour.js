@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The ios folder in a React Native app is a <strong>real Xcode project</strong>. Some files are yours, like AppDelegate, Info.plist and the Podfile. Others are generated, like Pods and build output. You always open the workspace file, not the project file.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Knowing what is yours versus generated tells you what to edit, what to commit and what to delete when things break.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into why the workspace exists if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><code>ios/</code> is a real Xcode project split into <strong>files you own</strong> (AppDelegate, Info.plist, entitlements, Podfile, lockfiles) and <strong>generated machinery</strong> (Pods, build, DerivedData) — and you always open the <strong>.xcworkspace</strong>, never the <strong>.xcodeproj</strong>.</div>

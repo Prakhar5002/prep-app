@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">XState lets you model behaviour as a <strong>state machine</strong>: a fixed set of states, like idle, loading, success and error, with defined events that move between them. Only one state is active at a time, so impossible combinations such as loading and error together can't happen.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It fits flows with strict steps, like checkout, onboarding or a video player, where a pile of booleans gets messy.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how it compares with a useReducer if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">XState models <strong>behavior, not data</strong> — reach for it when state has <strong>discrete modes with specific allowed transitions</strong>, and use it to <strong>make impossible states impossible</strong>.</div>

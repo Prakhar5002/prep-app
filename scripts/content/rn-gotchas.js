@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">React Native gotchas are the common <strong>differences between iOS and Android</strong> and API quirks that cause bugs you won't see in a simulator. Examples are text needing to sit inside a Text component, keyboards covering inputs, safe areas and notches, and shadows that look different per platform.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Knowing them up front saves you from production bugs on devices you don't own.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into handling the keyboard and safe areas if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Most RN "bugs" are not bugs — they're <strong>cross-platform differences and API quirks your JS code didn't handle</strong>, so learn the pitfalls early or they surface in production on a device you don't own.</div>

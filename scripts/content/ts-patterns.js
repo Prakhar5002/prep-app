@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">These are common ways of writing TypeScript so that bad states can't exist. The best known is a <strong>discriminated union</strong>, where a status field like loading, success or error decides which other fields are present. That is safer than a pile of optional fields where you have to guess what is set.</p>
+  <p class="interview-say-why"><span>Why it matters</span> The compiler then forces you to handle every case, which removes a whole class of runtime bugs in things like API responses and UI state.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into discriminated unions with a loading and error example, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Model with <strong>shape, not optionality</strong> — make illegal states unrepresentable with discriminated unions, narrow at the boundary, and validate every value crossing in.</div>

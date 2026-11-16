@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Reanimated is the React Native library for smooth animations. It runs animation code <strong>on the UI thread</strong> using small functions called worklets, instead of the JavaScript thread. So animations and gestures stay smooth even when your JavaScript is busy.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's what you use for gesture-driven and complex animations that the built-in Animated API handles poorly.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into shared values and animated styles if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Reanimated <strong>moves animations off the JS thread onto the UI thread via worklets</strong> — JS run in a second VM with JSI-shared memory — so animations and gestures hold 60-120fps even when the JS thread is busy.</div>

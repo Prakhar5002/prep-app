@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Git is a version control system that records your project as <strong>snapshots over time</strong>. You edit files, stage the changes you want with git add, then save them with git commit. Every clone holds the full history, so you can work offline and go back to any earlier state.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It gives you history, undo, and safe teamwork, instead of folders named final_v2.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the staging area and why it exists if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Git records snapshots through three areas — edit the working tree, <code>git add</code> to stage what you want, <code>git commit</code> to save it permanently</strong> — and every clone holds the entire history.</div>

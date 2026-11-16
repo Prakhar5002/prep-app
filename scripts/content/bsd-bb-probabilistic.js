@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Probabilistic structures <strong>trade a small, bounded error for tiny memory</strong>. A Bloom filter says whether you've probably seen something before. HyperLogLog estimates how many distinct items there are. For 'what's near me', geohash or similar schemes turn locations into simple cell IDs you can index.</p>
+  <p class="interview-say-why"><span>Why it matters</span> They answer questions about huge datasets, like unique visitors, without storing every item.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how a Bloom filter gives false positives but never false negatives, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>When the exact answer needs memory proportional to the data, trade a small, bounded, one-sided error for a fixed tiny footprint: a Bloom filter answers "seen it?" (no false negatives), HyperLogLog answers "how many distinct?" (±1.04/√m), a count-min sketch answers "how often?" (never under, over by at most εN with probability 1−δ); and for "what is near me?" turn 2-D space into 1-D cell IDs (geohash, S2, H3) or an adaptive tree (quadtree) so an ordinary index can find neighbours.</strong></div>

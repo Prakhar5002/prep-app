@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Social engineering tests <strong>people instead of software</strong>. A tester invents a believable story, like being from IT, and sees whether staff hand over a password or open a door. Phishing is the email form, and physical testing tries to walk into a building. The main fixes are training and culture, not patches.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Many real breaches start with a person being tricked, so it shows risks that technical tests miss.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into phishing versus spear-phishing and how to defend against them if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Social engineering and physical testing attack people and premises rather than software — manipulating trust, authority, urgency and helpfulness to bypass controls — so the authorization bar is higher and the primary fixes are training and culture, not patches.</div>

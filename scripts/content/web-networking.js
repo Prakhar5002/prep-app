@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Web networking is how a browser gets a page from a server: a DNS lookup, a connection, a TLS handshake for encryption, then an HTTP request and response. Most of the delay comes from <strong>round trips, not bandwidth</strong>. So we put a CDN close to users, use modern HTTP, and set cache headers so repeat visits skip the network.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the biggest lever for page speed, and it's where caching, CORS and cookie bugs usually come from.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into Cache-Control and CDN caching if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Serve everything over a CDN with HTTP/3 + TLS 1.3, correct cache headers, and locked-down cookies — then optimize the slowest hop by measuring RTT and TTFB, not bandwidth.</strong></div>

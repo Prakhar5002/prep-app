@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Next.js is a React framework, and the App Router is its current way of building apps where <strong>folders become routes</strong>. Components run on the server by default, so they can read data directly, and Server Actions handle writes like form submits. You add a client component only where you need interactivity.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It gives you routing, server rendering, data access and deployment in one project, which is great for shipping full stack apps quickly.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into server versus client components, or how caching works, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Next.js App Router = <strong>folders as routes, Server Components for reads, Server Actions for writes, <code>revalidate*</code> to tell the caches, Route Handlers for non-React clients, middleware for cheap gating</strong> — with caching defaults that changed in 15 and again in 16.</div>

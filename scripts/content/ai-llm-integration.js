@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">LLM integration is everything around the model call. The model call itself is one line, but a real feature needs a <strong>backend service in front of the provider</strong> that keeps the API keys, limits usage, streams the response, validates the output and tracks cost and speed. The model is a slow, metered service that is sometimes wrong, so you treat it that way.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Most production problems with AI features come from this plumbing, not from the prompt.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into streaming, retries and fallback, or keeping keys out of the mobile client, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Put a <strong>backend LLM service</strong> in front of the provider that owns keys, quotas, streaming, validation, retries, fallback and per-call cost and latency telemetry, because the model is a <strong>stateless, slow, metered, sometimes-wrong</strong> dependency.</div>

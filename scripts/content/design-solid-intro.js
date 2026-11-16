@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">SOLID is a set of <strong>five design guidelines</strong> for object-oriented code: single responsibility, open/closed, Liskov substitution, interface segregation and dependency inversion. They aren't laws. They exist to keep code easy to change, extend and test as it grows, by managing coupling between parts.</p>
+  <p class="interview-say-why"><span>Why it matters</span> They give you a shared vocabulary for spotting and explaining common design problems in code reviews and interviews.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the overview. I can go through each of the five with a short example, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>SOLID is five object-oriented design guidelines</strong> — not laws or syntax — aimed at making code easier to <strong>change, extend, and test</strong> as a system grows.</div>

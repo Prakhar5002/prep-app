@@ -11,6 +11,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Sliding window is a technique for problems about a <strong>continuous stretch</strong> of an array or string, like "longest substring without repeating characters". Instead of checking every possible stretch, you keep one window with two pointers: grow it from the right, and shrink it from the left when it breaks the rule. Each element enters and leaves the window once, so it runs in <strong>O(n) instead of O(n²)</strong>.</p>
+  <p class="interview-say-why"><span>Why it matters</span> When a question says subarray or substring with "longest", "shortest" or "at most k", this is usually the approach.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can walk through it on an example if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">To find the best run of items that sit <strong>next to each other</strong>, slide a frame along the row: move its <code>right</code> edge to take in a new item, move its <code>left</code> edge to drop old items when a rule breaks, and keep the best answer as you go. Every item gets in once and out once, so it is <strong>one pass</strong>, <a href="#/topic/dsa-words#w-o-n">O(n)</a>.</div>

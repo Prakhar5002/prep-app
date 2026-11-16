@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Device APIs are how a React Native app uses hardware and OS features like the camera, location, notifications and storage. Most need the user's permission, and a permission is <strong>not just yes or no</strong>. It can be granted, denied, blocked or unavailable, so the app has to handle each case.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Handling the blocked case by sending users to Settings is the difference between a working feature and a dead button.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I'd structure the permission request flow if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Every device API touches <strong>permissions, platform quirks, and lifecycle</strong> — pick a maintained library, handle <em>denied</em>/<em>blocked</em> explicitly, and test on a real device because simulators fake half the hardware.</div>

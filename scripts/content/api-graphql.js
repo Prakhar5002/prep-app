@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">GraphQL is an API style where the <strong>client asks for exactly the fields it needs</strong> in one request to a single endpoint. The server has a typed schema that describes what's available, and a resolver function for each field. This avoids fetching too much data or making several round trips, like with REST.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It suits apps with varied screens, like mobile, but it needs care to avoid slow nested queries.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can explain the N+1 problem and how DataLoader fixes it, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>The client picks the shape, the server batches the fetch with DataLoader, and the schema is the contract you evolve by deprecation — never by cutting a v2.</strong></div>

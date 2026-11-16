@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Merge and rebase both bring branches together. A merge adds a <strong>join commit</strong> and keeps history as it happened. A rebase replays your commits on top of the latest branch, giving a straight line with new commit IDs. The rule is to rebase your own local work and never rewrite history others already have.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Rebase keeps history clean, and merge is safer for shared branches like main.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into interactive rebase for cleaning up commits if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Rebase rewrites history into a clean line; merge records the join — <strong>rebase your own local work, merge to integrate shared branches, and never rewrite history others already have</strong>.</div>

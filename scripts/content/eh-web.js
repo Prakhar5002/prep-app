@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Web application hacking means abusing everything a server <strong>trusts but cannot fully verify</strong>: URL parameters, form data, cookies, headers, uploaded files, and URLs it fetches. You work through a proxy like Burp and use the OWASP Top 10 as the checklist. Typical results are reading someone else's data, taking over accounts, or running code on the server.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Web apps are the most exposed part of most companies, so this is the most common kind of test.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the OWASP Top 10, like injection and broken access control, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Web application hacking systematically abuses every trust point a web server can't fully verify — a URL parameter, a POST body, a cookie, a header, an uploaded file's type, or a URL the server itself fetches — mapped by the OWASP Top 10 (2021) and tested through an intercepting proxy.</div>

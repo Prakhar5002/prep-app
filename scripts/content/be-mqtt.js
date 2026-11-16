@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">MQTT is a <strong>lightweight publish and subscribe protocol</strong> built for small devices and weak networks. Devices connect to a broker and publish messages to topics, and anyone subscribed to that topic receives them. Messages have tiny overhead, so a sensor can run on very little power and bandwidth.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the standard way to connect IoT devices, like smart switches or sensors, to a backend.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the delivery guarantee levels, called QoS, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">MQTT is <strong>lightweight pub/sub over one long-lived device-initiated connection to a broker</strong>, with QoS, retained state, Last Will presence and persistent sessions built in — the standard edge protocol for device fleets, usually bridged into Kafka/queues in the backend.</div>

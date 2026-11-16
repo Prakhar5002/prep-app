@@ -11,6 +11,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A trie is a <strong>tree of letters</strong> used to store words. Every path from the top spells the start of some stored word, so words that share a beginning share the same branch. Checking a word or a prefix takes one step per letter, so it depends on the word length, not on how many words are stored. Think of autocomplete suggestions as you type.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Whenever a question says prefix, starts with, or autocomplete, a trie is the usual answer.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how insert, search and startsWith work if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A <a href="#/topic/dsa-words#w-trie">trie</a> (said "try") is a <a href="#/topic/dsa-words#w-tree">tree</a> of letters: every path down from the top spells the start of some stored word. To check a word or a <a href="#/topic/dsa-words#w-prefix-suffix">prefix</a> (the first few letters) you take one step per letter, so the work is <strong><a href="#/topic/dsa-words#w-big-o">O(L)</a></strong> (it grows only with the word's length L), <strong>no matter how many words are stored</strong>. That makes it the standard answer whenever a question is about prefixes.</div>

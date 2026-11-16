@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A push notification is a message your server sends through <strong>Apple's APNs or Google's FCM</strong> to a specific device, using a token the app registered. The phone then shows a banner, or quietly wakes the app to do background work. It's the main way to bring users back.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Done well it boosts retention, and done badly it makes people turn it off or uninstall, so timing and relevance matter.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into permission prompts and how I'd keep notifications useful if that's helpful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Earn the opt-in, send rarely, personalize precisely, measure conversion, respect the off switch</strong> — push is the highest-leverage retention lever and the fastest way to lose a user if abused.</div>

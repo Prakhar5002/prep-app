@@ -11,6 +11,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Binary search finds a value in a <strong>sorted list</strong> by checking the middle and throwing away the half that can't contain the answer, then repeating. Like opening a dictionary in the middle, each step halves the range. A million items take about twenty checks, which is O of log n.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Use it whenever data is sorted, or when you can search over an answer range with a yes or no check.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can go into the loop template and the off-by-one pitfalls, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">In a <a href="#/topic/dsa-words#w-sorted">sorted</a> list, look at the <strong>middle</strong>, throw away the half where the answer cannot be, and repeat. That is <a href="#/topic/dsa-words#w-binary-search">binary search</a>: about 20 checks for a million items, <a href="#/topic/dsa-words#w-o-log-n">O(log n)</a>. The idea is easy; the bugs are in the details, so <strong>say what <code>low</code> and <code>high</code> mean, then stick to ONE loop shape</strong>.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Babel is the tool that <strong>translates your code into JavaScript the phone's engine can run</strong>. It turns JSX into plain function calls and removes TypeScript types. Metro runs it on every file during bundling. It strips types without checking them, so type errors are a separate job for the TypeScript compiler.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It matters because a wrong plugin order, like the Reanimated plugin not being last, causes confusing runtime errors.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into presets versus plugins and the ordering rule if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Babel transpiles JSX/TS/modern JS into Hermes-runnable JavaScript and <strong>strips types without checking them</strong>; Metro runs it per module; presets bundle transforms, plugins run in array order — and the <strong>reanimated / worklets plugin must be LAST</strong>.</div>

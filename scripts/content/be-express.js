@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Express is a small <strong>web framework for Node</strong>. A request passes through a chain of middleware functions, each of which can end the response or hand off to the next one. A router then matches the URL to a handler. Errors flow to a special error handler at the end.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the most common way to build REST APIs in Node, and its middleware model is the base for many other frameworks.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how middleware order and error handling work, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Express is an <strong>ordered stack of <code>(req, res, next)</code> functions</strong> — each layer ends the response, calls <code>next()</code>, or calls <code>next(err)</code> to jump to the 4-arity error handlers registered after it.</div>

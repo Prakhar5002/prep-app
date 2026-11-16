@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Vulnerability assessment takes the hosts and software versions found during scanning and asks <strong>which known flaws apply</strong> and how severe each one is. Scanners like Nessus do the matching, and a score called CVSS ranks the results. It aims for breadth, and a person still checks each result because scanners give false positives.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It gives a broad, repeatable view of known weaknesses, unlike a penetration test which goes deep on a few.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into CVE versus CVSS and how I'd triage findings if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Vulnerability assessment takes the hosts/ports/service-versions from scanning and answers, largely automatically and for coverage, which known CVEs apply and how severe each is — the scanner finds candidates, CVSS ranks them, searchsploit checks for a weapon, and a human still confirms it's real.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The OpenAI Realtime API lets you build a voice assistant with a <strong>single speech-to-speech model</strong>. Audio streams in over a live connection and audio streams back, and the model hears tone and can be interrupted mid-sentence. Your backend only hands the browser or phone a short-lived key so no secret reaches the client.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It gives lower latency and more natural conversation than chaining separate speech-to-text, language model and text-to-speech steps.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can compare it with the chained approach and explain handling interruptions, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">The Realtime API is a <strong>speech-to-speech model behind a stateful event session</strong>: your backend mints an ephemeral key, the client connects over WebRTC, VAD decides turns, the model streams audio back, you <strong>cancel + truncate on barge-in</strong> and round-trip tool calls through your own authorised backend.</div>

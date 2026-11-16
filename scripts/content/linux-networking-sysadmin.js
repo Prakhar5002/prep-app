@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">This is the <strong>day to day work of running a Linux server</strong>. You connect to machines with SSH, install software with a package manager, and read logs to find what went wrong. Package managers differ by distro, but they all do install, update and remove.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's what turns knowing commands into being able to actually run and fix a server.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into SSH keys and reading logs if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Day-2 ops: reach other machines over <strong>SSH</strong>, install software with the same three <strong>package-manager verbs</strong>, and find every problem's trace in a <strong>log</strong>.</div>

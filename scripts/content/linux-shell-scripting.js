@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A shell script is a <strong>file of commands saved so they run the same way every time</strong>. It can use variables, conditions and loops to automate things like deploys or backups. Good scripts quote their variables and check whether each command succeeded.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It saves time on repeated tasks and removes manual mistakes.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can go into exit codes and safe script settings if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A shell script is the commands you'd type, saved to run the same way every time — <strong>quote every variable, check every exit code, and make robustness opt-in</strong>.</div>

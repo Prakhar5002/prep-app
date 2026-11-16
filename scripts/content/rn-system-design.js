@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">For a mobile system design question, I use the usual steps: clarify requirements, sketch the architecture, then define data, APIs and state. Then I apply <strong>mobile-specific concerns</strong>: offline-first behaviour, syncing, app lifecycle, battery and data use, and the fact that networks are unreliable.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Interviewers want to see that you design for bad networks and killed apps, not just the happy path.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the approach in short. I can walk through an offline-first design example if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Run the standard 10-step framework, then apply the mobile lenses</strong> — offline-first, sync, lifecycle, battery/data, threading, and cross-platform — designing how the system degrades on bad networks, not just perfect ones.</div>

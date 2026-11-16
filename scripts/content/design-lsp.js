@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The Liskov Substitution Principle says that if code works with a base type, it must work just as well with any subtype. The subtype has to <strong>behave the way the base promises</strong>, not just match its method names. The classic example is a Square that extends Rectangle but breaks code that sets width and height separately.</p>
+  <p class="interview-say-why"><span>Why it matters</span> When it's broken, callers fill up with type checks to work around the odd subclass, which defeats polymorphism.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the contract rules about preconditions and postconditions, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">If <code>S</code> is a subtype of <code>T</code>, objects of <code>T</code> must be replaceable with objects of <code>S</code> <strong>without altering the correctness of the program</strong> — a contract on <em>behavior</em>, not shape.</div>

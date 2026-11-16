@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The event loop is how JavaScript handles many tasks while running on a <strong>single thread</strong>. Slow work like a network call or a timer is handed off to the browser or Node, and when it finishes, its callback waits in a queue. The event loop picks those callbacks up one at a time, whenever the main code has finished running.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's why a slow API call doesn't freeze the page, but a heavy loop in your own code does.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into microtasks versus macrotasks if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Run all sync code → <strong>drain the ENTIRE microtask queue</strong> → maybe render → run <strong>ONE</strong> macrotask → repeat; microtasks (promise callbacks) always beat macrotasks (<code>setTimeout</code>).</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A notification service accepts events like "order shipped" and delivers them over email, SMS or push. The key design is to <strong>accept fast and deliver asynchronously</strong>: each message is stored, then workers send it through a separate sender per channel, with retries. It also checks user preferences and avoids sending the same message twice.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It tests whether you can keep producers decoupled from delivery and handle failures and duplicates properly.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the shape of it. I can go into how I'd handle retries and duplicate prevention if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Accept fast, deliver async, never send twice, never send what the user opted out of</strong> — events in through Observer, one delivery row per channel, workers sending through per-channel Strategies with retries, priorities and rate limits.</div>

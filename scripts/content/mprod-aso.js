@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">App Store Optimization is SEO for mobile apps. It has two parts: helping people <strong>find your app</strong> in the store through the name, keywords and ratings, and getting them to <strong>install it</strong> with a good icon, screenshots and description. The App Store and Google Play index different fields, so you tune each one separately.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Most installs come from store search and browsing, so small listing improvements can raise downloads for free.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can go into what each store actually indexes if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">ASO = <strong>making an app discoverable in the store and converting the page view into an install</strong> — SEO plus conversion-rate optimization applied to two stores with different indexing rules.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">An LLD round asks you to turn a small, bounded problem, like a parking lot, into classes and working code. I follow a fixed order: <strong>clarify requirements</strong>, find the entities, sketch relationships, define interfaces, walk the main flows, write the code, then talk about extensions and concurrency. The goal is a design where new features arrive by adding code, not rewriting it.</p>
+  <p class="interview-say-why"><span>Why it matters</span> A steady framework keeps me from jumping into code too early and shows the interviewer how I think.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the outline. I can walk through those steps on a concrete example like a parking lot if that's helpful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">LLD turns a bounded problem into <strong>classes, interfaces and runnable code</strong> by walking seven steps (requirements, entities, diagram, interfaces, flows, code, extensibility and concurrency), and it is graded on whether the model <strong>absorbs change by addition</strong>.</div>

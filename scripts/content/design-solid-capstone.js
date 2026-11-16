@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">In practice the five SOLID principles work together, and real code rarely breaks just one. The useful skill is to <strong>start from the smell</strong> and map it to a principle: a growing switch points to open/closed, a stubbed method points to interface segregation, and a hard-coded new of a concrete class points to dependency inversion. Sometimes the honest answer is that nothing needs fixing yet.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It shows you can apply the principles with judgment instead of just reciting definitions.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can walk through refactoring one messy class using several principles, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>SOLID is one toolkit, not five separate rules</strong> — real code rarely violates exactly one principle, so the skill is recognizing which principle(s) a piece of code is straining against, and knowing when the honest answer is "none of them, yet."</div>

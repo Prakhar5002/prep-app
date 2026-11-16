@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Pressure itself is normal. The real risk is <strong>sustained pressure without recovery</strong>, which leads to burnout. So I watch for early signs like constant fatigue or cynicism, protect rest, and when the workload is the cause, I bring my manager data and options rather than just saying I'm stressed.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Burnout hurts both the person and the quality of the work, so catching it early is a professional skill.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core approach. I can go into how I'd raise workload concerns with a manager, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Pressure isn't the problem; sustained-pressure-without-recovery is</strong> — burnout is structural, so recognize the trajectory early, own the recovery, and change the structure when recovery alone won't fix it.</div>

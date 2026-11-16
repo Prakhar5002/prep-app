@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Choosing state management starts with the question <strong>what kind of state is this</strong>, not which library. Server data goes to React Query, filters and tabs can live in the URL, small UI state stays in useState, shared client state goes to Zustand, and complex flows can use a state machine.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It stops you putting everything in one global store and keeps each kind of state in the tool built for it.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go through the five categories one by one if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">The real question is never "which library?" but <strong>"what kind of state is this?"</strong> — categorize first (server, URL, local UI, cross-feature client, behavioral), then the tool follows almost mechanically.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Linux treats text as a <strong>stream of lines</strong>. A pipe sends the output of one small command into the next, and each command does one job, like searching, sorting or counting. Chained together, they answer questions like "which error appears most in this log" in a single line.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Logs and config are plain text, so these tools let you debug on any server in seconds with nothing to install.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into grep, sed and awk, and what each is best at, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Everything is a <strong>stream of lines</strong>; <strong>redirection</strong> points a stream at a file and a <strong>pipe</strong> points it at the next program, while small single-purpose <strong>filters</strong> each transform the stream a little.</div>

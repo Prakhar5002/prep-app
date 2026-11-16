@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">State management is deciding <strong>where each piece of data lives</strong> and who needs to know when it changes. Start with local useState, lift it up when siblings share it, use Context for values many components read, and bring in a store like Redux only for truly app-wide state. Server data is best handled by a tool like React Query.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Picking the right home for state avoids prop drilling, needless re-renders and over-engineered stores.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into server state versus client state if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">State management is a <strong>classification problem</strong> — decide who owns the data and who needs to know it changed: default to <code>useState</code>, lift up when siblings share, add Context for ambient values, a store only for real cross-cutting state.</div>

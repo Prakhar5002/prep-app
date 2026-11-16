@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Every Android app must be <strong>signed with a key</strong>, and the phone only accepts an update signed by the same key as the installed version. So the key is the app's identity. In practice you use Play App Signing, keep a separate upload key, and ship an app bundle with code shrinking turned on.</p>
+  <p class="interview-say-why"><span>Why it matters</span> If you lose or mix up the key, you can't update your app for existing users, so it's a release-day risk worth knowing.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can explain Play App Signing and the upload key, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">The signing key <strong>is</strong> the app's identity — Android only installs an update whose signature matches the installed app — so enroll in <strong>Play App Signing</strong>, keep a resettable <strong>upload key</strong>, back up the release keystore offline, ship an <strong>AAB</strong> with R8 on and <code>mapping.txt</code> archived, and bump <code>versionCode</code> every upload.</div>

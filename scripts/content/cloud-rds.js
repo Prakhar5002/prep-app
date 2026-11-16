@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">RDS is AWS's <strong>managed relational database</strong> service, for engines like Postgres and MySQL. AWS runs the hardware, patching, backups and failover, and you own the schema, queries and indexes. Multi-AZ gives you high availability, read replicas spread read traffic, and Aurora is AWS's faster, more scalable version.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the default choice when you need SQL and transactions without running database servers yourself.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into Multi-AZ versus read replicas, or connecting Lambda safely with RDS Proxy, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">RDS is <strong>managed Postgres or MySQL where AWS runs the machine and you run the data</strong>: Multi-AZ for availability, replicas for reads, PITR into a new instance for recovery, and RDS Proxy plus a pool of one per Lambda environment for connections. Aurora buys shared storage, fast failover and elastic capacity. DynamoDB wins on simple key-value access at scale.</div>

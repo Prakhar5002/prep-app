@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A package manager downloads the libraries your project needs, picks versions that fit everyone's rules, and installs them. It also writes a <strong>lockfile</strong> that pins exact versions so every machine gets the same result. npm, Yarn and pnpm do this, and pnpm saves disk space by sharing one copy of each package.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It makes installs repeatable across laptops and CI, and the lockfile is what stops surprise version changes.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how pnpm differs from npm, or why CI uses a frozen install, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A package manager <strong>resolves deps, locks exact versions, lays out <code>node_modules</code>, and runs scripts</strong> — pnpm's content-addressable store + symlinks make it the fast, disk-efficient, strict default; always commit the lockfile and use a frozen install in CI.</div>

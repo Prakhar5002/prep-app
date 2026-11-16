@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A distributed key-value store holds data under simple get and put calls, spread across many machines. Keys are hashed onto a ring, each key is copied to <strong>three replicas</strong>, and reads and writes wait for a quorum of them. Dynamo and Cassandra work like this, so there is no single leader and no single point of failure.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the building block behind sessions, carts and profiles, and it pulls together partitioning, replication and consistency.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into quorums and how replicas repair themselves, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>A Dynamo-style leaderless store: keys hash onto a token ring (16 vnodes per node, one replica per AZ, RF = 3), any node can coordinate, reads and writes wait for a tunable quorum (default LOCAL_QUORUM, so R + W &gt; N), every node runs an LSM engine, and three repair paths (hints, read repair, Merkle anti-entropy) bring replicas back together. For 1M ops/s at peak over 10 TB that is ~165 nodes, sized by memory-served reads plus writes, not by disk.</strong></div>

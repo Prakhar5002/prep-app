@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A queue lets one part of a system <strong>hand work to another to do later</strong>. The producer drops a message and moves on, and a worker picks it up and processes it in the background. Sending an email or resizing an image are typical jobs you don't want a user waiting on.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It smooths traffic spikes, allows retries on failure, and keeps services independent of each other.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into delivery guarantees like at-least-once and why idempotent handlers matter, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Queues turn <strong>synchronous request/response into asynchronous work</strong> — decoupling producers from consumers, smoothing spikes, retrying transient failures, and enabling event-driven systems.</div>

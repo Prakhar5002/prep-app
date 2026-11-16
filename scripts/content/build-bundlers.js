@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A bundler is a build tool that takes your source files and imports, and produces the <strong>optimised files the browser loads</strong>. It follows the import graph, converts TypeScript and JSX, removes unused code, splits the output into chunks, and gives files hashed names for caching. Common ones are Vite, Webpack, and Metro for React Native.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's why we ship a few small cached files instead of thousands of raw modules, and it decides your dev speed and load time.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into tree shaking and code splitting, or why Vite is faster in dev, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A bundler <strong>walks your import graph, transforms each module, tree-shakes and code-splits, then emits content-hashed chunks</strong> — and the modern game is picking the right tool: <strong>Vite for SPAs, built-in Turbopack for Next.js, tsup/Rollup for libraries, Metro for React Native</strong>.</div>

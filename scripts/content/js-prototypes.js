@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">In JavaScript, objects can <strong>inherit directly from other objects</strong> through a hidden link called the prototype. When you read a property, JavaScript checks the object and then follows the link up the chain until it finds it. The class keyword is mostly a cleaner way to write this.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It explains how methods are shared across instances and how inheritance really works under classes.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into the prototype chain lookup if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">JS has <strong>prototypal inheritance</strong> — objects link to other objects via a hidden <code>[[Prototype]]</code>; reads walk up the chain, writes shadow on the instance, and <code>class</code> is (mostly) sugar over a constructor + prototype.</div>

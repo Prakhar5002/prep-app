@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Hooks let function components hold state and run side effects. Under the hood, React keeps a list of hook slots for each component and <strong>matches them by call order</strong>. That is why you must call hooks at the top level, in the same order, on every render.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It explains the rules of hooks, so you know why a hook inside an if statement breaks state instead of just memorising the rule.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can go into how useEffect cleanup and dependency arrays work if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A hook is a <strong>slot in a per-fiber linked list matched by call order</strong> — that single fact is why hooks must be called unconditionally, at the top level, every render.</div>

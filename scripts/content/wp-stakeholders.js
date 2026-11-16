@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Stakeholder management means making sure the <strong>right thing gets built and nobody is surprised</strong>. I list who is affected early, decide how often to update each person, keep one source of truth, and build a strong relationship with the PM. I treat it as part of the deliverable, not overhead.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's what separates shipping features from shipping outcomes people actually want.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I'd map and prioritize stakeholders, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Stakeholder management is making sure the <strong>right thing gets built, gets known, and surprises no one</strong> — map stakeholders early, tier the touch, keep one source of truth, and treat it as a deliverable, not overhead.</div>

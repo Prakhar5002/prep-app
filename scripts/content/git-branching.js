@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A branch is a <strong>movable pointer to a commit</strong>, not a copy of your code, so creating one is nearly free. You branch to work on a feature or fix without touching main. Merging then brings the lines back together, either by sliding the pointer forward or by creating a merge commit.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Branches keep main stable while several people work in parallel.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into fast-forward versus three-way merges if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>A branch is just a movable pointer to a commit, not a copy</strong> — merging brings two lines back together, either by sliding that pointer (fast-forward) or by creating a two-parent merge commit (3-way).</div>

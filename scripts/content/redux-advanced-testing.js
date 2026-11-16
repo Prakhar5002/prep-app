@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">At scale, Redux is kept healthy by one habit: <strong>keep references stable when data hasn't really changed</strong>. You normalise data so each item is stored once by id, use memoized selectors so derived data isn't recomputed, and split reducers by feature. You then test each layer separately, reducers and selectors as plain functions.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It prevents duplicated data, wasted re-renders and fragile tests as the store grows.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into normalisation with createEntityAdapter, or how I'd test a slice, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Maintaining Redux at scale is one move applied everywhere — <strong>keep reference identity stable when nothing meaningfully changed</strong> — so <code>===</code> comparisons stay meaningful: normalize data, memoize selectors, split reducers, migrate incrementally, and test each layer where it's cheapest.</div>

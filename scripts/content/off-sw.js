@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A service worker is a script the browser runs in the background, separate from the page, that sits <strong>between your app and the network</strong>. It can intercept requests and answer from a cache, so the app works offline. It also handles push messages and background sync.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the foundation of offline support and fast repeat loads for web apps, though you must plan caching and updates carefully.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into caching strategies and how service worker updates work if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A Service Worker is a <strong>network proxy running in the browser</strong> — a separate thread with no DOM that intercepts every <code>fetch</code>, so you cache deliberately, version everything, and plan the update flow.</div>

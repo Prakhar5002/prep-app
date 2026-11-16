@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">React Native performance is about keeping the app smooth on <strong>mid-range phones</strong>. An app has a JavaScript thread, a UI thread and a layout thread, and blocking the wrong one causes lag. You profile first, then fix the actual problem: startup time, slow renders, dropped frames or memory growth.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Mobile devices are slower and more varied than laptops, so guessing at the cause usually wastes time.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into list performance with FlatList and FlashList if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Profile first on a real mid-range Android, then fix the right thread</strong> — mobile is slower and pickier than web, and intuition about "the slow part" fails more often than not.</div>

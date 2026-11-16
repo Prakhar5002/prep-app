@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Realtime is not one technology. There are several ways to get live data, and the right one depends on <strong>who sends and how often</strong>. Polling asks repeatedly, server-sent events push one way, WebSockets work in both directions, WebRTC connects peers directly, and push notifications reach closed mobile apps.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Picking the simplest option that meets the real latency need saves cost, battery and complexity.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can walk through the decision tree and the mobile background limits, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>"Realtime" is six transports, not one — walk the decision tree (direction → frequency → bidirectional? → P2P? → mobile-background?) and pick for the slowest realistic case: SSE one-way, WebSocket bidirectional, WebRTC peer-to-peer, push for closed apps.</strong></div>

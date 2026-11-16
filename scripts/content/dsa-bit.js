@@ -11,6 +11,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Bit manipulation works directly on the <strong>binary form of numbers</strong>, which is a row of on and off switches. Operators like AND, OR, XOR and shifts let you test, set or flip those switches in a single step. For example, XOR cancels matching pairs, so XOR-ing a whole list leaves the one number that has no pair.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It gives very fast and memory-light solutions for single-number, power-of-two and subset-enumeration problems.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the handy tricks, like n and n minus 1, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Every whole number is a <strong>row of light switches</strong>: its <a href="#/topic/dsa-words#w-bit">bits</a>, each 0 (off) or 1 (on). Bit operators flip, test and combine those switches <strong>all at once</strong>, so problems like "find the one item without a pair", "is this a power of two?" and "try every combination of 20 items" become a few cheap steps per item.</div>

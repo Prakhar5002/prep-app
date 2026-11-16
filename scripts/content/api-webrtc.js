@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">WebRTC lets browsers and apps send <strong>live audio, video and data directly between users</strong>, usually peer to peer. Before the call, a signalling server helps the two sides swap connection details. Then the devices find a network path to each other, using a relay server only when a direct path is blocked. It's how video calls work in the browser.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Use it for video calls, screen sharing and low-latency data, where going through your own server would add delay and cost.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how STUN and TURN help get through firewalls, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">WebRTC = <strong>your signalling swaps SDP (what) and ICE candidates (where)</strong>, ICE finds a path using STUN and falls back to a TURN relay, then media flows as DTLS-SRTP over UDP — peer-to-peer for two, through an SFU with simulcast for groups.</div>

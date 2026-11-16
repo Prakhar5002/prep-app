@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Reanimated is a React Native library that runs animation code <strong>on the UI thread</strong> instead of the JavaScript thread. Small functions called worklets are moved to the native side, so animations and gestures stay smooth even when your JavaScript is busy. You store values in shared values and read them in an animated style.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the standard way to get 60 frames per second gestures and animations in React Native.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can explain worklets and shared values in more detail, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Reanimated runs animation and gesture code as <strong>worklets on the UI thread</strong>, so motion stays at 60/120fps even when the JS thread is busy — SharedValue stores, useAnimatedStyle reads, withSpring/withTiming animate.</div>

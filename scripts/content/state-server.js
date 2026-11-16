@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Server state is data that <strong>lives on a server and you only hold a copy</strong>, like a user profile or a list of posts. That copy can go stale. Libraries like React Query fetch it, cache it by a key, refetch in the background, and refresh it after a change you make through a mutation.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It removes hand-written loading flags and duplicated fetch code, and the screen shows cached data instantly while it updates.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into query keys and cache invalidation if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Server state isn't "your" state — it's a <strong>cache of a remote source that can go stale</strong>; stop owning it in Redux and start syncing it with <strong>queries (reads) and mutations (writes)</strong> via TanStack/React Query.</div>

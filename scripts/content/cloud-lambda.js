@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">AWS Lambda lets you run a piece of code <strong>without managing any servers</strong>. You upload a function, connect it to an event like an upload or an API call, and AWS runs it only when that event happens, scaling up and down automatically. You pay only for the time it actually runs, and nothing when it is idle.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It suits spiky or low-volume work like webhooks, file processing and scheduled jobs, where running a server all day would be wasteful.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can talk about cold starts and concurrency limits if that would help."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Lambda is a <strong>stateless, one-request-per-environment worker</strong> that AWS clones on demand — <strong>init once, invoke many, scale by concurrency (RPS × duration), retry by invocation type</strong> — so keep init lean, cap concurrency in front of fragile dependencies, and make every handler idempotent.</div>

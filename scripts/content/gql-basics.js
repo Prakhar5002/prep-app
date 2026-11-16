@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The GraphQL query language is how the client <strong>asks for exactly the data it needs</strong>. You write a query that lists the fields you want, and the response comes back in the same shape. Reads are queries, writes are mutations, and live updates are subscriptions. Dynamic values go in as typed variables.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It stops you over-fetching, so one screen can get everything it needs in a single request.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into variables and fragments if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>The query language is what the client writes: name every operation, pass dynamic inputs as typed variables, co-locate fragments, always select <code>id</code> + <code>__typename</code>, and make mutations return the entity that changed.</strong></div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Conditional types and mapped types let you <strong>build one type from another</strong> instead of copying it. A conditional type works like a ternary for types: if T fits some shape, use one type, otherwise another. A mapped type loops over the keys of a type and transforms each one, like making every field optional.</p>
+  <p class="interview-say-why"><span>Why it matters</span> They're how built-in helpers like Partial, Pick and ReturnType work, and they keep types in sync automatically.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the infer keyword if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Conditional types are a <strong>type-level ternary</strong> and mapped types are a <strong>type-level map</strong> — with <code>infer</code> as pattern-matching and template literals as string computation, you <em>derive</em> types from other types instead of duplicating them.</div>

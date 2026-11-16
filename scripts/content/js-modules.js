@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Modules let you <strong>split code into files that share things explicitly</strong>. ES modules use import and export, load in a static way, and are what bundlers can optimize. CommonJS uses require and module.exports, which Node used first, and runs synchronously.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Mixing the two causes many real bugs in Node and bundler setups, and ES modules allow tree shaking.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the differences between ESM and CommonJS if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>ESM</strong> is static, async, and live-bound (which is what enables tree shaking); <strong>CJS</strong> is dynamic, synchronous, and value-copied — and almost every boundary bug comes from confusing the two.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Design patterns are <strong>named solutions to problems that keep recurring</strong> in object-oriented code, like Strategy for swappable behaviour or Observer for reacting to events. In an LLD round I name the problem first, such as "this rule will keep changing", and then the pattern that fits. They give you a shared vocabulary to describe a design in one sentence.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Using the right pattern for a real reason shows experience, while forcing patterns in just adds noise.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can go into the few patterns I reach for most, like Strategy and Observer, if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A design pattern is a <strong>named answer to a recurring force</strong>; in LLD you pick it because a requirement varies, reacts, wraps or sequences in a specific way, and you <strong>say the force before the pattern</strong>.</div>

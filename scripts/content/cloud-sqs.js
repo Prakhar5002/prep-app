@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Amazon SQS is a <strong>message queue</strong>. One part of your system drops a message into the queue and moves on, and another part picks it up later and processes it at its own pace. If processing fails, the message becomes visible again and is retried, and after too many failures it goes to a dead-letter queue.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It decouples services and absorbs traffic spikes, so slow work like emails or PDF generation doesn't block the user.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can explain visibility timeout and why consumers must be idempotent, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">SQS is a <strong>pull queue where receiving only hides a message until you delete it</strong>. Size the visibility timeout, attach a watched DLQ, return partial batch failures from Lambda, and make every consumer idempotent. Use SNS to fan out, EventBridge to route by content, and Kinesis for an ordered replayable stream.</div>

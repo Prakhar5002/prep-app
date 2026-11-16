@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">An Xcode project is a <strong>list of targets and build settings</strong> stored in one file. A workspace groups your app project with the Pods project so they build together. A scheme chooses which target and configuration to build, and DerivedData is the build cache.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Most confusing iOS build errors come from opening the wrong file or picking the wrong scheme or configuration.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can explain schemes and build configurations if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A <code>.xcodeproj</code> is the <strong>graph of targets and build settings</strong> in <code>project.pbxproj</code>; a <code>.xcworkspace</code> glues your app project to the Pods project; a <strong>scheme</strong> picks which targets and configuration each action builds; and <strong>DerivedData</strong> is the cache you clear when the build and reality disagree.</div>

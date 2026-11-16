@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Four tools matter for Android work. <strong>Android Studio</strong> is the IDE, the <strong>SDK</strong> is the set of tools and platforms on disk, <strong>adb</strong> is the command line link to a device, and <strong>logcat</strong> is the live log stream where native crashes appear. As a React Native developer you use adb and logcat most days.</p>
+  <p class="interview-say-why"><span>Why it matters</span> They let you install builds, inspect a device and see why an app crashed without opening the full IDE.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the adb commands and logcat filters I use most, if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Android Studio is the IntelliJ-based IDE, the SDK is the toolbox on disk under <strong>ANDROID_HOME</strong>, <strong>adb</strong> is the wire to the device, and <strong>logcat</strong> is where native crashes live — as an RN dev you rarely open Studio for managed apps but use adb + logcat every day.</div>

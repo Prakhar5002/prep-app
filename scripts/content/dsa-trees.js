@@ -11,6 +11,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A tree is a set of nodes joined parent to child, with one <strong>root</strong> at the top and no loops. A company org chart is the picture to hold. Because every child is the top of a smaller tree, most solutions are <strong>recursive</strong>: handle an empty node, ask the left side, ask the right side, then combine the answers.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Trees show up everywhere, like folders, the DOM, JSON and React's component tree, and they are a staple of coding interviews.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into depth-first versus breadth-first traversal if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Almost every tree solution is one shape: if the node is empty, return a starting value; ask the left side; ask the right side; combine the two answers with this node.</strong> Like a manager who asks each of their two direct reports for their team's answer, then adds their own. You only decide what each call returns and how you combine.</div>

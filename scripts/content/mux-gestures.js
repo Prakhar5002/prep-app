@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Gestures are touch patterns like tap, swipe, drag, pinch and long-press that let users <strong>directly manipulate</strong> the screen. In React Native, the common approach is the Gesture Handler library to recognise them on the native side, and Reanimated to animate on the UI thread so it stays smooth. You also need to respect system gestures like swipe back.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Good gestures make an app feel fast and natural, while conflicts with system gestures make it feel broken.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how Gesture Handler and Reanimated work together if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Recognise on the native UI thread (RNGH), animate on the UI thread (Reanimated worklets), compose deliberately, and respect system gestures</strong> — that is the whole discipline of modern RN gestures.</div>

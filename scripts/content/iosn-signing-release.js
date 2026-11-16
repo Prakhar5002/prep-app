@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">iOS signing is Apple's <strong>proof of who built the app and what it may do</strong>. A certificate identifies the developer, an app ID names the app, and a provisioning profile ties them together with allowed devices. To ship, you archive the app, upload it to App Store Connect, then go through TestFlight and review.</p>
+  <p class="interview-say-why"><span>Why it matters</span> iOS won't install or accept an unsigned or mismatched build, so signing is the usual release blocker.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into the certificate and provisioning profile chain if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">iOS signing is a trust chain — a <strong>certificate</strong> proves WHO, an <strong>App ID</strong> declares WHAT, <strong>entitlements</strong> claim a subset of that, and a <strong>provisioning profile</strong> is Apple's signed contract binding them (plus devices) together; shipping is Archive → .ipa → App Store Connect → TestFlight → review, with the build number strictly increasing.</div>

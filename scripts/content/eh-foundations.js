@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Ethical hacking is <strong>authorised</strong> attacking of a system to find flaws before real attackers do. The skills are the same as a criminal's. What makes it legal is written permission, a clear scope, and good intent. A penetration test is the usual form, ending in a report of what was found and what to fix first.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Companies use it to learn how an attacker could really get in and how bad it would be.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the phases of a penetration test if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Ethical hacking is authorized, in-scope attacking to find flaws before real attackers do — the technical skills are identical to a criminal's, and authorization, scope, and intent are the entire difference.</div>

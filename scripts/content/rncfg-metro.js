@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Metro is React Native's <strong>JavaScript bundler</strong>. It starts at your entry file, follows every import, converts each file with Babel, and packs everything into one bundle that the app loads. In development it also runs a server on port 8081 and pushes changes to the phone through Fast Refresh.</p>
+  <p class="interview-say-why"><span>Why it matters</span> When the app shows old code or a strange resolve error, knowing Metro lets you fix it, usually by resetting its cache.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can walk through its three stages, resolve, transform and serialize, if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Metro is RN's purpose-built bundler that turns your module graph into <strong>one</strong> bundle through <strong>Resolution → Transformation → Serialization</strong>, served over HTTP on <strong>port 8081</strong> with Fast Refresh in dev — and stale bundles almost always mean <strong>reset the cache</strong>.</div>

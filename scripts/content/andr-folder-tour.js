@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">The <code>android/</code> folder in a React Native app is a normal <strong>Gradle-based Android project</strong>. The <code>app</code> module is what gets shipped, and every native library is another module added automatically. In an Expo project this folder is generated from <code>app.json</code>, so you change the config and not the folder.</p>
+  <p class="interview-say-why"><span>Why it matters</span> When a native crash or build failure happens, the fix is almost always in one specific file in this folder.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can walk through the key files like build.gradle, settings.gradle and gradle.properties, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><code>android/</code> is a <strong>Gradle multi-module project</strong> where <code>app/</code> is the shipped module and every RN library is an autolinked module; on Expo the whole folder is <strong>generated</strong> from <code>app.json</code> + config plugins, so you edit the config, not the folder.</div>

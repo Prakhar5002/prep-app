@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Core Web Vitals are Google's three measures of <strong>real user experience</strong> on a page. LCP is how fast the main content loads, INP is how quickly the page responds to taps and clicks, and CLS is how much the layout jumps around. They are judged on real users' data, not just your own laptop.</p>
+  <p class="interview-say-why"><span>Why it matters</span> They affect search ranking and, more importantly, they match what users actually feel as slow or janky.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I'd improve LCP specifically, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Three Core Web Vitals — LCP (loading ≤ 2.5s), INP (interactivity ≤ 200ms), CLS (stability ≤ 0.1) — graded at the 75th percentile of real Chrome users, not your dev machine.</strong></div>

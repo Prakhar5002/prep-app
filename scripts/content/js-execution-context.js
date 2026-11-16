@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">An execution context is the <strong>environment JavaScript creates to run a piece of code</strong>. It has two steps: first it sets up variables and functions, then it runs line by line. Each function call gets its own context, and they stack up on the call stack.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It is the base for understanding hoisting, scope, closures and the this keyword.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can go into the call stack and how contexts are pushed and popped if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">The engine builds <strong>every execution context in two phases</strong> — memory/creation (hoist declarations) then execution (run line by line) — and those contexts stack LIFO on the call stack.</div>

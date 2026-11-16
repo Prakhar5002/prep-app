@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Cherry-pick copies <strong>one commit</strong> from another branch onto your current branch. Git replays that commit's changes as a brand-new commit with a new ID. It's like taking a single fix without merging everything else around it.</p>
+  <p class="interview-say-why"><span>Why it matters</span> The classic case is a hotfix: fix it on main, then cherry-pick it onto the release branch you shipped.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the pitfalls, like conflicts and duplicate commits, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Cherry-pick is surgical: it replays one commit's diff onto the current branch as a new commit with a new SHA</strong> — the canonical tool for backporting a single fix to a release branch.</div>

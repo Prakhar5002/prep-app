@@ -11,6 +11,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Two pointers means putting <strong>two indexes</strong> on your data and moving them by a rule, so each move rules something out for good. For example, to find two numbers in a sorted list that add to a target, start at both ends and move inward. It turns a loop inside a loop into a <strong>single pass</strong>, usually with no extra memory.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the go-to for sorted arrays, palindromes, removing duplicates, and finding cycles in a linked list.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the idea. I can walk through the sorted pair-sum example if you'd like."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Put two fingers on the data and move them by a rule, so that <strong>every move rules something out for good</strong>. That turns "check every pair" (a loop inside a loop, <a href="#/topic/dsa-words#w-o-n-squared">O(n²)</a>) into <strong>one pass</strong> (<a href="#/topic/dsa-words#w-o-n">O(n)</a>), usually with no extra memory (<a href="#/topic/dsa-words#w-o-1">O(1)</a> space). First spot what makes the rule safe: the data is <a href="#/topic/dsa-words#w-sorted">sorted</a>, it is symmetric, or a value only moves one way.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">In an event-driven system, services <strong>announce things that happened</strong>, like booking cancelled, and other services react on their own. The sender doesn't know or wait for who is listening. That keeps services loosely coupled and lets slow work, like sending an email, happen in the background.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It decouples services and absorbs spikes, but you have to design for duplicates and for the gap between accepted and done.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how to handle duplicate or out-of-order events safely, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Publish <strong>past-tense facts</strong> through an outbox, let consumers react independently and <strong>safely twice and out of order</strong>, and design the API and UX for the gap between "accepted" and "done".</div>

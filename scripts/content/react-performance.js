@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">React performance work is mostly about <strong>not doing unnecessary work</strong>. You measure first with the Profiler, then skip needless re-renders with memo and stable props, render less with list virtualization, and ship less code with code splitting. A re-render on its own is cheap, so you only optimise where it is measurably slow.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It stops you from adding memoization everywhere by guesswork and focuses effort on real bottlenecks.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into when useMemo and useCallback actually help, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Performance is mostly <strong>not doing unnecessary work</strong> — <strong>measure with the Profiler first</strong>; a re-render is cheap when output is unchanged, and memoization has its own cost.</div>

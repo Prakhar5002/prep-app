@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">This is the wrap-up of a penetration test: turning findings into a <strong>report people can act on</strong>. The report has a plain-language summary for executives and detailed, reproducible steps with fixes for engineers. For cloud, containers and mobile apps, you also stay inside what the provider allows and what you are authorised to test.</p>
+  <p class="interview-say-why"><span>Why it matters</span> A finding that is badly reported does not get fixed, so the report is the real product of the engagement.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I'd structure a finding in a report if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">The module's wrap-up: the report is the real deliverable, cloud/container/mobile add a second (provider) authorization layer and a shared-responsibility scope line, and every attack has a blue/purple-team detection counterpart.</div>

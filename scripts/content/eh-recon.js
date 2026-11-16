@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Reconnaissance is <strong>gathering information</strong> about a target before attacking it. Passive recon uses public sources like WHOIS, search engines and Shodan, and never touches the target. Active recon queries the target's own systems. The result is a map of domains, services and people, called the attack surface.</p>
+  <p class="interview-say-why"><span>Why it matters</span> A good map means every later phase is faster and aimed at things that actually exist.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into passive versus active techniques if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Reconnaissance builds the target's attack-surface map from mostly-public OSINT — exhausting passive sources that never touch the target before any in-scope active queries — and produces the asset inventory every later phase depends on.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Conversational AI is software you talk to in plain language, by text or voice, to get something done, like booking a room or resetting a password. The key design idea is to let the language model <strong>understand and phrase</strong> the messages, while your own code keeps the state, decides the next step and performs any action that can't be undone.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the difference between a demo that answers one question and a product that handles corrections, memory and handing over to a human.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into how I'd keep state and memory across turns, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Language is fuzzy, state is crisp</strong>: let the LLM understand and phrase, let code own typed state, the next step and irreversible actions — assemble a budgeted context each turn, and always leave a door to a human.</div>

@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">In Flutter <strong>everything is a widget</strong>, and Flutter draws every pixel itself rather than using native buttons. Widgets are cheap, throwaway descriptions of the UI that get rebuilt often. Behind them, longer-lived elements keep state, and render objects do the layout and painting. Layout follows one rule: constraints go down, sizes come up.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Knowing the three layers explains why rebuilds are cheap and why Flutter looks the same on every platform.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the widget lifecycle and keys if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Flutter paints every pixel itself: <strong>widgets are throwaway blueprints, elements are persistent identity (BuildContext), render objects do layout and paint</strong> — and layout is "constraints down, sizes up, parent positions".</div>

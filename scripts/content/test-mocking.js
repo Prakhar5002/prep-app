@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Mocking means replacing a real dependency in a test with a <strong>stand-in you control</strong>, so the test is fast and predictable. You do it at the edges, like the network, the clock or a native module, and keep the real code running inside. Mocking the very thing you're testing proves nothing.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It keeps tests from depending on slow or random things like live servers or the current time.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the difference between stubs, spies and mocks if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Mock at the boundary — network, clock, native modules — inject collaborators when you can, and run the real code inside;</strong> a mock of the function under test proves nothing.</div>

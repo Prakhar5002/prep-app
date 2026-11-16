@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Cognito is AWS's <strong>sign-in and user management service</strong>. A user pool stores users and handles sign-up, login, MFA and social sign-in, then issues JWT tokens. An identity pool can swap those tokens for temporary AWS credentials, so the app can call AWS directly, for example to upload to S3.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It saves you from building authentication yourself, and plugs straight into API Gateway.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into the three token types, or how a backend verifies them, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A <strong>user pool</strong> authenticates users and issues JWTs; an <strong>identity pool</strong> swaps those for temporary AWS credentials. Send the <strong>access token</strong> to APIs, verify it locally against the JWKS (iss, exp, token_use, client_id), and keep authorization decisions in your code and data layer.</div>

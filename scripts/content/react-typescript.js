@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Using TypeScript with React means giving <strong>types to props, state, events and refs</strong>, so the compiler catches mistakes before runtime. You describe a component's props with a type and write a normal function that takes them. A wrong prop name or a missing required value shows up as an error while you code.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It makes components safer to reuse and refactor, especially in large teams and codebases.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into typing hooks and event handlers if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">The real value is <strong>structural correctness at component boundaries</strong> (props, events, refs, context) — type props with a plain function signature, not <code>React.FC</code>, and validate runtime data at the edges.</div>

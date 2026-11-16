@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Prompt engineering is designing the input you give a language model so its output is <strong>reliable enough to ship</strong>. A prompt is like a contract: a system message sets the role and rules, the user message carries the task and data, and you ask for structured output like JSON. You then test changes instead of guessing.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's the cheapest lever for quality, and structured output and examples make the biggest difference.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core of it. I can go into structured outputs, few-shot examples or how I'd test prompt changes, if useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Prompt engineering is designing LLM inputs so outputs are reliable and shippable — <strong>a prompt is a contract</strong>: structure outputs, few-shot for shape, chain-of-thought for reasoning, evals for confidence, cache for cost, stream for perceived speed.</div>

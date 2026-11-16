@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">These are the <strong>checking tools around your code</strong>. TypeScript catches type mistakes, ESLint catches likely bugs, and Prettier fixes formatting. None of them run in the app. In React Native, Babel actually builds the code, so TypeScript only checks it, usually in CI with a no-emit run.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Together they catch wrong props, bad navigation params and sloppy code before anything reaches a device.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can explain why path aliases need setting up in both tsconfig and Babel if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline"><strong>Babel transpiles and runs your code (stripping types, never checking them); tsc only type-checks with <code>noEmit</code>; ESLint finds bugs; Prettier fixes whitespace</strong> — and path aliases must be declared in BOTH <code>tsconfig paths</code> and <code>babel module-resolver</code> or they break.</div>

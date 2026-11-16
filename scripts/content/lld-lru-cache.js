@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">An LRU cache holds a limited number of items and, when full, throws out the one <strong>least recently used</strong>. To make both lookup and eviction fast, I combine a hash map with a doubly linked list. The map finds an item instantly, and the list keeps items in order of use so moving or removing one is also constant time.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's used for things like image caches, recent items and API response caches, where recent data is likely to be needed again.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can walk through the get and put operations step by step if that's helpful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">An LRU cache is a <strong>hash map from key to node in a doubly linked recency list</strong>: the map finds in O(1), the list promotes and evicts in O(1), and <strong>every <code>get</code> is a write</strong>.</div>

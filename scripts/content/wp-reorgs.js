@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">A reorg is common in tech, and I don't take it personally. I treat the first weeks as a <strong>window to reset</strong>: meet the new manager, re-confirm my goals and any promotion plans in writing, and rebuild relationships. I also avoid big irreversible decisions for a couple of months.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Commitments made by the old leadership often don't carry over unless you actively re-establish them.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's how I'd approach it. I can go into the first thirty days with a new manager, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">A reorg is the most common career-shaping event after layoffs — don't take it personally, treat it as <strong>data plus a negotiation window</strong>, reset relationships, re-confirm commitments in writing, and make no irreversible decisions for 60 days.</div>

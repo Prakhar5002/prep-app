@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">Promotions are decided by comparing evidence against a rubric, often in calibration meetings I'm not in. So I build a <strong>promotion narrative</strong>: show I'm already working at the next level, describe impact in numbers, and align with my manager all year so they can argue my case.</p>
+  <p class="interview-say-why"><span>Why it matters</span> Effort alone doesn't win a promotion, but clear scope and measured outcomes do.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core approach. I can go into how I'd frame impact with numbers, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">Promotions are a <strong>narrative-construction exercise against a rubric, decided in calibration rooms you're not in</strong> — build the scope, document the impact in numbers, align early, and give your manager the ammo to win.</div>

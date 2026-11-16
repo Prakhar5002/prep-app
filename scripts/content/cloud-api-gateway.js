@@ -8,6 +8,12 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "revision", title: "⚡ Revision — Points to Remember", collapsible: false, html: `
+<div class="interview-say">
+  <div class="interview-say-label">🎤 Say this in the interview</div>
+  <p class="interview-say-def">API Gateway is AWS's managed <strong>front door for your APIs</strong>. It accepts HTTPS requests, checks authentication, applies rate limits and CORS, and routes each request to a backend, often a Lambda function. You configure it instead of running your own servers, and you pay per request.</p>
+  <p class="interview-say-why"><span>Why it matters</span> It's how you expose Lambda functions safely to the internet without writing that plumbing yourself.</p>
+  <p class="interview-say-stop"><span>Stop here</span> "That's the core idea. I can go into HTTP API versus REST API, or its timeout limits, if that's useful."</p>
+</div>
 <div class="revision-card">
   <h4>In one line</h4>
   <div class="revision-oneline">API Gateway is the managed front door that does <strong>TLS, routing, authentication, throttling and CORS</strong> before your code runs — <strong>default to HTTP API, choose REST for its exclusive features</strong>, and never hold a request open past the ~29–30 s integration timeout.</div>
