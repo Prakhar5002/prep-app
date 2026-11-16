@@ -13,7 +13,7 @@ window.PREP_SITE.registerTopic({
   <div class="revision-oneline">S3 is a <strong>durable key-to-blob store, not a filesystem or database</strong>. Clients upload directly with short-lived presigned URLs for server-chosen keys, the bucket stays private behind CloudFront, lifecycle rules control cost, and S3 events feed SQS for idempotent async processing.</div>
   <h4>Key points</h4>
   <ul>
-    <li><strong>Model:</strong> bucket (regional, globally-unique name) → object (key, bytes up to 5 TB, metadata). Folders are only prefixes. No append, rename or locks. It is not a filesystem, database or CDN, but it is the AWS default for uploads, static assets, backups, logs, ML datasets and recordings.</li>
+    <li><strong>Model:</strong> bucket (regional, globally-unique name) → object (key, bytes up to ~48.8 TiB (raised from 5 TB in 2025; check current docs), metadata). Folders are only prefixes. No append, rename or locks. It is not a filesystem, database or CDN, but it is the AWS default for uploads, static assets, backups, logs, ML datasets and recordings.</li>
     <li><strong>Strong read-after-write</strong> for PUT, DELETE and LIST since Dec 2020. Concurrent writes are last-writer-wins unless you use unique keys or conditional writes (<code>If-None-Match</code>, <code>If-Match</code>).</li>
     <li><strong>Presigned URLs:</strong> a local SigV4 signature, valid up to 7 days but dead when the signing credentials expire. They carry the signer's permissions, can't be revoked individually, and signed headers (Content-Type) must match exactly.</li>
     <li><strong>PUT vs POST:</strong> PUT is simple, mobile-friendly and works per part for multipart, but can't enforce size. POST has a policy with <code>content-length-range</code> and suits browser forms.</li>
@@ -45,7 +45,7 @@ window.PREP_SITE.registerTopic({
 <p>S3 (Simple Storage Service) is a regional, managed <strong>object store</strong> exposed over HTTPS. Every operation is an HTTP request such as <code>PUT /key</code>, <code>GET /key</code>, <code>HEAD /key</code>, <code>DELETE /key</code> or <code>GET /?list-type=2&amp;prefix=…</code>, signed with AWS Signature Version 4. The SDK and CLI are wrappers around those requests.</p>
 <ul>
   <li><strong>Bucket</strong>: a container that lives in one region. The name is globally unique, 3 to 63 characters, lowercase, and DNS-compatible. Bucket names are visible in URLs, so don't put customer names in them.</li>
-  <li><strong>Object</strong>: key (up to 1,024 bytes of UTF-8), data (0 bytes to 5 TB), system metadata (Content-Type, ETag, size, storage class), user metadata (<code>x-amz-meta-*</code>, about 2 KB), tags (up to 10, used for lifecycle and access conditions), and a version ID when versioning is on.</li>
+  <li><strong>Object</strong>: key (up to 1,024 bytes of UTF-8), data (0 bytes to ~48.8 TiB; raised from 5 TB in 2025, check current docs), system metadata (Content-Type, ETag, size, storage class), user metadata (<code>x-amz-meta-*</code>, about 2 KB), tags (up to 10, used for lifecycle and access conditions), and a version ID when versioning is on.</li>
   <li><strong>Key</strong>: an opaque string. <code>uploads/u_42/9f1c.jpg</code> is one flat key. The console draws folders by splitting on <code>/</code>, and the LIST API can group by a delimiter, but no directory object exists.</li>
 </ul>
 

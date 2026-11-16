@@ -20,7 +20,7 @@ window.PREP_SITE.registerTopic({
     <li><strong>Latency numbers:</strong> memory ~100ns, SSD ~100μs, datacenter RTT ~500μs, cross-continent RTT ~50-150ms.</li>
     <li><strong>Capacity ceilings:</strong> single Postgres: plan ~5K simple writes/sec per primary, ceiling ~20K, single Redis ~100K ops/sec, single Kafka broker ~1M msg/sec.</li>
     <li><strong>High-level = 5-7 boxes with a narrative;</strong> walk one key flow end-to-end. Every box needs a rationale.</li>
-    <li><strong>7 building blocks:</strong> load balancer, stateless app servers, SQL DB, NoSQL DB, cache (Redis/Valkey), queue/stream (Kafka/SQS), object storage (S3), CDN (+ search index, vector DB).</li>
+    <li><strong>8 core building blocks:</strong> load balancer, stateless app servers, SQL DB, NoSQL DB, cache (Redis/Valkey), queue/stream (Kafka/SQS), object storage (S3), CDN (+ search index, vector DB when the problem needs them).</li>
     <li><strong>Consistency per operation, not per system:</strong> strong for money/inventory/auth, eventual for feeds/counts/search.</li>
     <li><strong>Fan-out:</strong> push (O(1) read, costly write) vs pull (cheap write, costly read) vs hybrid (push for normal users, pull for celebrities) — solve the <strong>hot key</strong>.</li>
     <li><strong>Tradeoffs out loud</strong> ("X over Y because Z; cost is W"); restraint over completeness — no tool soup.</li>
@@ -204,7 +204,7 @@ External: Object storage (S3) for user uploads
   <li>"Given more time, I'd dive into: C, D, E."</li>
 </ul>
 
-<h3>The 7 building blocks (memorize)</h3>
+<h3>The building blocks (memorize the first 8; search and vector DB are situational)</h3>
 <table>
   <thead><tr><th>Block</th><th>What it provides</th></tr></thead>
   <tbody>
@@ -731,7 +731,7 @@ RELIABILITY: DLQ per channel; retry with backoff; multi-region; per-channel SLOs
 
 <div class="pitfalls-part">🐛 Bugs &amp; anti-patterns</div>
 
-<h3>The 12 most common backend system design interview mistakes</h3>
+<h3>The 12 most common interview-technique mistakes</h3>
 <ol>
   <li><strong>Skipping clarification.</strong> Designs the wrong thing.</li>
   <li><strong>No estimation.</strong> Decisions ungrounded.</li>
@@ -858,6 +858,127 @@ You: "Good question. For tweets: eventual is fine (people don't notice 100ms lag
 // GOOD
 "To summarize: [strong points]. Deferred: [things explicitly out of scope]. Given more time: [specific next dives]. Anything you'd like me to explore further?"
 </code></pre>
+` },
+
+// ─────────────────────────────────────────────────────────────
+{ id: "cross-case", title: "🧩 Cross-Case Patterns", collapsible: true, html: `
+<p>The patterns that repeat across every case. Learn the framework above, then work the cases below; each one is a full topic with its own deep dives and drill-down ladders.</p>
+
+<h3>Cases</h3>
+<ol>
+  <li><a href="#/topic/bsd-case-url-shortener">URL Shortener</a></li>
+  <li><a href="#/topic/bsd-case-rate-limiter">Distributed Rate Limiter</a></li>
+  <li><a href="#/topic/bsd-case-news-feed">News Feed (Twitter / Instagram)</a></li>
+  <li><a href="#/topic/bsd-case-chat">Chat (WhatsApp / Slack)</a></li>
+  <li><a href="#/topic/bsd-case-ride-dispatch">Ride Dispatch (Uber)</a></li>
+  <li><a href="#/topic/bsd-case-notifications">Notification System</a></li>
+  <li><a href="#/topic/bsd-case-payments">Payment System</a></li>
+  <li><a href="#/topic/bsd-case-video-streaming">Video Streaming (YouTube)</a></li>
+  <li><a href="#/topic/bsd-case-kv-store">Distributed Key-Value Store</a></li>
+  <li><a href="#/topic/bsd-case-ticket-booking">Ticket Booking (BookMyShow)</a></li>
+</ol>
+
+<h3>12 mistakes that recur across the cases (design-level)</h3>
+<p>Process mistakes (clarification, estimation, wrap-up) are in Pitfalls above.</p>
+<ol>
+  <li><strong>Skipping clarification</strong> — building the wrong system.</li>
+  <li><strong>No estimation</strong> — design ungrounded in scale.</li>
+  <li><strong>Missing the hot key problem</strong> — design works for average user, breaks for celebrity / popular post.</li>
+  <li><strong>Ignoring idempotency</strong> — retries cause duplicates.</li>
+  <li><strong>Skipping the failure case</strong> — what happens when DB / region fails?</li>
+  <li><strong>Tool soup</strong> — many DBs / queues / caches without coherent reason.</li>
+  <li><strong>No observability</strong> — production-readiness gap.</li>
+  <li><strong>Strong consistency by reflex</strong> — most things tolerate eventual.</li>
+  <li><strong>Push-based fan-out everywhere</strong> — celebrity tweets break this.</li>
+  <li><strong>Single-region design</strong> — global users; high latency.</li>
+  <li><strong>Unbounded queues / counters</strong> — OOM at scale.</li>
+  <li><strong>No wrap-up</strong> — interview ends without summary.</li>
+</ol>
+
+<h3>Pattern: identify hot key in every problem</h3>
+<table>
+  <thead><tr><th>Problem</th><th>Hot key</th><th>Mitigation</th></tr></thead>
+  <tbody>
+    <tr><td>Twitter</td><td>Celebrity tweet</td><td>Pull-based for celebrity follows</td></tr>
+    <tr><td>Counter</td><td>Popular post likes</td><td>Sharded counter</td></tr>
+    <tr><td>Chat</td><td>Large group</td><td>Sub-partition by member range</td></tr>
+    <tr><td>URL shortener</td><td>Viral link</td><td>CDN cache absorbs</td></tr>
+    <tr><td>Notification</td><td>Broadcast campaign</td><td>Per-channel rate limiting; pre-flight prep</td></tr>
+    <tr><td>Uber</td><td>Airport / event hotspot</td><td>Sub-shard within city</td></tr>
+    <tr><td>Payment</td><td>Top merchant</td><td>Sharded ledger by merchant_id</td></tr>
+  </tbody>
+</table>
+
+<h3>Pattern: identify failure mode</h3>
+<table>
+  <thead><tr><th>Component</th><th>Failure</th><th>Mitigation</th></tr></thead>
+  <tbody>
+    <tr><td>DB primary</td><td>Crash</td><td>Replica + auto-failover; RTO ~30s</td></tr>
+    <tr><td>Cache</td><td>Down</td><td>Fall through to DB; degrade gracefully</td></tr>
+    <tr><td>Queue</td><td>Backed up</td><td>Backpressure; load shed; alert</td></tr>
+    <tr><td>External API</td><td>Slow / down</td><td>Circuit breaker + fallback</td></tr>
+    <tr><td>Region</td><td>Outage</td><td>Multi-region active-passive minimum</td></tr>
+    <tr><td>WebSocket</td><td>Dropped</td><td>Reconnect + replay from sequence number</td></tr>
+    <tr><td>Worker pool</td><td>Saturated</td><td>Bounded queue + 503 + Retry-After</td></tr>
+  </tbody>
+</table>
+
+<h3>Pattern: identify the read path vs write path</h3>
+<ul>
+  <li>Reads: cacheable? CDN? Replica?</li>
+  <li>Writes: idempotent? Sharded? Async?</li>
+  <li>Asymmetry usually exists — exploit it (read replicas; CQRS).</li>
+</ul>
+
+<h3>Cross-case patterns to memorize</h3>
+<table>
+  <thead><tr><th>Pattern</th><th>Where it appears</th></tr></thead>
+  <tbody>
+    <tr><td>Hot-key sharding</td><td>Counter, Twitter (celebs), Chat (large groups)</td></tr>
+    <tr><td>Hybrid push/pull fan-out</td><td>Twitter, Notifications</td></tr>
+    <tr><td>At-least-once + idempotency</td><td>Payments, Notifications, queues everywhere</td></tr>
+    <tr><td>Cache + DB-as-source-of-truth</td><td>URL shortener, Twitter, all read-heavy systems</td></tr>
+    <tr><td>Geographic sharding</td><td>Uber (city), CDN (region)</td></tr>
+    <tr><td>Saga + compensation</td><td>Payments, multi-step workflows</td></tr>
+    <tr><td>Event-driven with Kafka</td><td>Twitter fan-out, Chat ordering, Notifications</td></tr>
+    <tr><td>Circuit breaker + fallback</td><td>External API integrations everywhere</td></tr>
+    <tr><td>Sequence number replay</td><td>Chat (multi-device), WebSocket reconnect</td></tr>
+    <tr><td>Token bucket via Redis</td><td>Rate limiter, API quotas</td></tr>
+  </tbody>
+</table>
+
+<h3>Common interview-day reframings</h3>
+<table>
+  <thead><tr><th>Prompt</th><th>Recognized as</th></tr></thead>
+  <tbody>
+    <tr><td>"Design Pinterest"</td><td>Twitter feed pattern</td></tr>
+    <tr><td>"Design Facebook News Feed"</td><td>Twitter feed pattern</td></tr>
+    <tr><td>"Design Yelp"</td><td>Uber dispatch (geo) + Twitter feed (reviews)</td></tr>
+    <tr><td>"Design Tinder match"</td><td>Uber dispatch (geo) + custom matching</td></tr>
+    <tr><td>"Design Slack"</td><td>Chat pattern</td></tr>
+    <tr><td>"Design Dropbox"</td><td>Object storage + sync (chunked + delta)</td></tr>
+    <tr><td>"Design Google Docs"</td><td>Real-time collab (CRDT / OT) + chat-like ordering</td></tr>
+    <tr><td>"Design Stripe / payment processor"</td><td>Payment system</td></tr>
+    <tr><td>"Design counters / analytics"</td><td>Distributed counter</td></tr>
+    <tr><td>"Design TinyURL"</td><td>URL shortener</td></tr>
+    <tr><td>"Design ride-sharing"</td><td>Uber dispatch</td></tr>
+    <tr><td>"Design distributed cache"</td><td>Memcached / Redis + consistent hashing</td></tr>
+    <tr><td>"Design Twitter trends"</td><td>Distributed counter + ranking</td></tr>
+    <tr><td>"Design web crawler"</td><td>Queue + workers + dedup + rate limit per domain</td></tr>
+  </tbody>
+</table>
+
+<h3>Final checklist before any system design interview</h3>
+<ul>
+  <li>☑ Memorize latency numbers (memory ~100ns, SSD ~100μs, RTT ~ms-100ms).</li>
+  <li>☑ Memorize throughput ceilings (Postgres ~10K writes/sec, Redis ~100K ops/sec, Kafka ~1M msg/sec).</li>
+  <li>☑ Memorize the 8 building blocks (LB, app, SQL, NoSQL, cache, queue, object storage, CDN).</li>
+  <li>☑ Memorize the framework (clarify → estimate → high-level → deep dive → scale → wrap).</li>
+  <li>☑ Practice 5 cases under time pressure; debrief.</li>
+  <li>☑ Read 3 case studies from a real company blog (Twitter, Uber, Stripe engineering blogs).</li>
+  <li>☑ Have answers ready for: "what about scale 10×?", "what if region X fails?", "what's the cost?"</li>
+  <li>☑ Practice the 5-minute compressed walkthrough for short interviews.</li>
+</ul>
 ` },
 
 // ─────────────────────────────────────────────────────────────

@@ -60,6 +60,7 @@ window.PREP_SITE.registerTopic({
 
 <h3>Where this sits</h3>
 <p>Method: <a href="#/topic/lld-framework">LLD Interview Framework</a>. Patterns (Strategy, Observer, State, Repository/Adapter): <a href="#/topic/lld-patterns">Design Patterns for LLD</a>. Who may cancel or check in: <a href="#/topic/api-auth-rbac">AuthN, AuthZ &amp; RBAC</a>. Booking events feed <a href="#/topic/lld-notification">Case: Notification Service</a> asynchronously (<a href="#/topic/be-event-driven">Event-Driven Systems</a>). Row locks and isolation in general: <a href="#/topic/be-databases">Databases</a>.</p>
+<p><strong>HLD version:</strong> <a href="#/topic/bsd-case-ticket-booking">Ticket Booking (BookMyShow)</a> (seat holds and flash-sale contention at scale).</p>
 
 <div class="callout note">
   <div class="callout-title">Language note</div>

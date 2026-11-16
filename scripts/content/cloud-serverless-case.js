@@ -71,7 +71,7 @@ window.PREP_SITE.registerTopic({
     <tr><td>6. Wrap-up</td><td>3 min</td><td>🎤 Interview Patterns</td></tr>
   </tbody>
 </table>
-<p>The general method is in <a href="#/topic/bsd-framework">Backend SD Framework</a>; more cases in <a href="#/topic/bsd-cases">Backend SD Cases</a>.</p>
+<p>The general method is in <a href="#/topic/bsd-framework">Backend SD Framework</a>; more cases are listed in its <a href="#/topic/bsd-framework#cross-case">Cross-Case Patterns</a> section.</p>
 
 <h3>Step 1 — Clarify</h3>
 <p>Questions to ask (and the answers we'll assume):</p>

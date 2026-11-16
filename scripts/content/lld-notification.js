@@ -66,6 +66,7 @@ window.PREP_SITE.registerTopic({
 
 <h3>Where this sits</h3>
 <p>Method: <a href="#/topic/lld-framework">LLD Interview Framework</a>. Patterns: <a href="#/topic/lld-patterns">Design Patterns for LLD</a> (Strategy, Observer, Decorator, Adapter). Events and the 202-Accepted async style: <a href="#/topic/be-event-driven">Event-Driven Systems</a>. Queue mechanics (delivery semantics, DLQ, outbox): <a href="#/topic/be-queues">Queues</a> and <a href="#/topic/cloud-sqs">SQS / SNS / EventBridge</a>. Token buckets in depth: <a href="#/topic/lld-rate-limiter">Case: Rate Limiter</a>. Who may call the API and read whose inbox: <a href="#/topic/api-auth-rbac">AuthN, AuthZ &amp; RBAC</a>. A producer to practise against: <a href="#/topic/lld-booking-system">Case: Meeting Room Booking</a>.</p>
+<p><strong>HLD version:</strong> <a href="#/topic/bsd-case-notifications">Notification System</a> (the fleet-wide design: fan-out, provider throughput, dedup at scale).</p>
 <p>Code is TypeScript (interfaces, classes, enums); Java and C++ map 1:1 (interfaces, enums, <code>CompletableFuture</code> / plain returns).</p>
 ` },
 

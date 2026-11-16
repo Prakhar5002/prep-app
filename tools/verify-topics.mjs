@@ -46,6 +46,18 @@ if (!bsdMod) fail('module "backend-sd" missing');
 else if (bsdMod.group !== 'core' || mods.indexOf(bsdMod) !== mods.findIndex(m => m.id === 'backend') + 1)
   fail('module "backend-sd" must have group core and sit directly after "backend"');
 
+// BSD_RETIRED: the old "bsd-cases" overview topic is retired; #/topic/bsd-cases redirects to bsd-framework
+const BSD_RETIRED_CHECK = () => {
+  if (mods.some(m => m.topics.some(t => t.id === 'bsd-cases'))) fail('registry still contains retired topic "bsd-cases"');
+  if (fs.existsSync(path.join(contentDir, 'bsd-cases.js'))) fail('scripts/content/bsd-cases.js should be deleted');
+  if (tagged.has('bsd-cases')) fail('index.html still has a <script> tag for bsd-cases.js');
+  for (const t of Object.values(P.topicsById)) {
+    if ((t.sections || []).some(x => (x.html || '').includes('#/topic/bsd-cases'))) fail(`${t.id}: still links #/topic/bsd-cases`);
+  }
+  if (!fs.readFileSync(path.join(root, 'scripts', 'app.js'), 'utf8').includes("'bsd-cases': 'bsd-framework'"))
+    fail("scripts/app.js missing TOPIC_REDIRECTS entry 'bsd-cases': 'bsd-framework'");
+};
+
 // BSD_RULES: per-id rules for the System Design (Backend, Deep) module; only apply once a topic exists
 const BSD_RULES = (id, s, sids) => {
   const sec = (k) => (s.find(x => x.id === k) || {}).html || '';
@@ -53,6 +65,15 @@ const BSD_RULES = (id, s, sids) => {
     if (!sids.includes('self-test')) fail(`${id}: missing section "self-test"`);
     else if (count(sec('self-test'), /class="qa-block qa-reveal"/g) < 10) fail(`${id}: self-test needs >= 10 qa-block qa-reveal`);
     for (let n = 1; n <= 14; n++) if (!sec('examples').includes(`<h3>Drill ${n}:`)) fail(`${id}: examples missing "<h3>Drill ${n}:"`);
+  }
+  if (id === 'bsd-framework') {
+    const cc = sids.indexOf('cross-case');
+    if (cc < 0) fail(`${id}: missing section "cross-case"`);
+    else {
+      if (cc !== sids.indexOf('interview-qa') - 1) fail(`${id}: cross-case must sit directly before interview-qa`);
+      for (const c of (bsdMod ? bsdMod.topics : []).filter(t => t.id.startsWith('bsd-case-') && P.topicsById[t.id]))
+        if (!sec('cross-case').includes(`href="#/topic/${c.id}"`)) fail(`${id}: cross-case Cases list missing link to ${c.id}`);
+    }
   }
   if (id.startsWith('bsd-bb-')) {
     const all = s.map(x => x.html).join('');
@@ -73,7 +94,7 @@ const BSD_RULES = (id, s, sids) => {
 };
 
 // ---- DSA plain-English rules ----
-const DSA_REWRITTEN = new Set(['dsa-words', 'dsa-sliding-window', 'dsa-complexity', 'dsa-arrays-strings', 'dsa-hashing', 'dsa-two-pointers', 'dsa-stack-queue', 'dsa-linked-list']);
+const DSA_REWRITTEN = new Set(['dsa-words', 'dsa-sliding-window', 'dsa-complexity', 'dsa-arrays-strings', 'dsa-hashing', 'dsa-two-pointers', 'dsa-stack-queue', 'dsa-linked-list', 'dsa-binary-search', 'dsa-trees', 'dsa-heaps', 'dsa-graphs', 'dsa-dp', 'dsa-greedy', 'dsa-backtracking', 'dsa-trie', 'dsa-bit']);
 const DSA_CODE_RE = /<pre><code class="language-js">([\s\S]*?)<\/code><\/pre>/g;
 const DSA_RULES = (id, s) => {
   if (!DSA_REWRITTEN.has(id)) return;
@@ -125,6 +146,7 @@ for (const mod of P.registry.modules) {
   if (failures === before) console.log(`  ✓ ${mod.topics.length} topics`);
 }
 DSA_WORDS_LINK_CHECK(); // DSA plain-English rules
+BSD_RETIRED_CHECK();
 console.log(`\n${ok} topics checked, ${pending} not written yet`);
 console.log(failures === 0 ? '✅ PASS' : `❌ FAIL (${failures})`);
 process.exit(failures === 0 ? 0 : 1);

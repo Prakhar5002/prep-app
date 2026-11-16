@@ -348,8 +348,13 @@
     return { name: 'home' };
   }
 
+  // Retired topic ids → their replacement, so old bookmarks keep working.
+  // (Stale ids in the synced "studied" set are harmless: every count filters by the registry/topicsById.)
+  const TOPIC_REDIRECTS = { 'bsd-cases': 'bsd-framework' };
+
   function route() {
     const r = parseRoute();
+    if (r.name === 'topic' && TOPIC_REDIRECTS[r.topicId]) { location.replace('#/topic/' + TOPIC_REDIRECTS[r.topicId]); return; }
     if (r.name === 'home') renderHome();
     else if (r.name === 'topic') renderTopic(r.topicId, r.anchor);
     else if (r.name === 'practice') {

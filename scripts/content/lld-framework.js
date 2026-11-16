@@ -53,7 +53,7 @@ window.PREP_SITE.registerTopic({
     <tr><td>"Scale" means</td><td>QPS, storage, replicas, regions</td><td>New requirements arriving (change)</td><td>Many items, re-renders</td><td>Big-O on input size</td></tr>
     <tr><td>Concurrency means</td><td>Distributed consistency, idempotency</td><td>Two callers mutating the same object</td><td>Race between async effects</td><td>Rarely asked</td></tr>
     <tr><td>Typical failure</td><td>Hand-waving, no numbers</td><td>God class, inheritance explosion, no interfaces</td><td>State in the wrong place</td><td>Wrong complexity</td></tr>
-    <tr><td>On this site</td><td><a href="#/topic/bsd-framework">Backend SD Framework</a>, <a href="#/topic/sd-framework">10-Step Framework</a></td><td>This module</td><td><a href="#/topic/mc-patterns">Core Patterns</a></td><td>DSA module</td></tr>
+    <tr><td>On this site</td><td><a href="#/topic/bsd-framework">Backend SD Framework</a>, <a href="#/topic/bsd-framework#cross-case">HLD cases</a>, <a href="#/topic/sd-framework">10-Step Framework</a></td><td>This module</td><td><a href="#/topic/mc-patterns">Core Patterns</a></td><td>DSA module</td></tr>
   </tbody>
 </table>
 <p>The two design rounds often appear in the same loop and interviewers sometimes cross the line: an HLD interviewer may say "zoom into the booking service, what are its classes?", and an LLD interviewer may finish with "now there are 50 instances of this service, what breaks?". Being able to switch altitude on request is itself a senior signal.</p>

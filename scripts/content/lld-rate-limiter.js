@@ -37,6 +37,8 @@ window.PREP_SITE.registerTopic({
 
 // ─────────────────────────────────────────────────────────────
 { id: "what-why", title: "🧠 What & Why", collapsible: true, html: `
+<p><strong>HLD version:</strong> <a href="#/topic/bsd-case-rate-limiter">Distributed Rate Limiter</a> (the fleet-wide design: Redis sharding, hot keys, failure modes). This topic is the class-level design and code.</p>
+
 <h3>Why rate limit at all</h3>
 <ul>
   <li><strong>Protect capacity:</strong> one runaway client (a retry loop in a mobile app, a customer's cron job) shouldn't take the API down for everyone.</li>
@@ -739,7 +741,7 @@ app.use(
 </ol>
 
 <h3>Example 2 — Follow-up: make it distributed (Redis + Lua)</h3>
-<p>Six pods must share one budget per user. The algorithm moves <strong>into Redis</strong> as a Lua script, because a script executes atomically: no other command runs between its read and its write. This improves on the sketch in <a href="#/topic/bsd-cases">Backend SD Cases</a> in three ways: it uses <strong>Redis server time</strong> (one clock, no skew between pods), it sets the key's TTL to <strong>time-to-full</strong> (idle keys cost nothing), and it returns <strong>integers plus retry-after</strong>.</p>
+<p>Six pods must share one budget per user. The algorithm moves <strong>into Redis</strong> as a Lua script, because a script executes atomically: no other command runs between its read and its write. This improves on the sketch in the HLD case <a href="#/topic/bsd-case-rate-limiter">Distributed Rate Limiter</a> in three ways: it uses <strong>Redis server time</strong> (one clock, no skew between pods), it sets the key's TTL to <strong>time-to-full</strong> (idle keys cost nothing), and it returns <strong>integers plus retry-after</strong>.</p>
 <pre><code class="language-lua">-- token-bucket.lua
 -- KEYS[1] = bucket key
 -- ARGV[1] = capacity, ARGV[2] = refill per second, ARGV[3] = cost
@@ -1039,7 +1041,7 @@ if (n === 1) await redis.pexpire(key, windowMs);</code></pre>
 <div class="qa-block">
   <div class="qa-question">Q6. Make it distributed. Walk me through the Redis design.</div>
   <div class="qa-answer">
-    <p>Each bucket is a hash <code>{tokens, ts}</code>, and the whole advance → decide → consume runs as a <strong>Lua script</strong>, atomic on the server; otherwise two pods both read 1 token and both allow. In the script: Redis <code>TIME</code> (one clock), <code>PEXPIRE</code> = time-to-full (idle keys vanish), integer returns (Lua numbers come back truncated). Load it once and call by SHA. Shard by key in Cluster, with hash tags when one script touches several keys. Capacity estimates and sharding are the HLD half, in <a href="#/topic/bsd-cases">Backend SD Cases</a>.</p>
+    <p>Each bucket is a hash <code>{tokens, ts}</code>, and the whole advance → decide → consume runs as a <strong>Lua script</strong>, atomic on the server; otherwise two pods both read 1 token and both allow. In the script: Redis <code>TIME</code> (one clock), <code>PEXPIRE</code> = time-to-full (idle keys vanish), integer returns (Lua numbers come back truncated). Load it once and call by SHA. Shard by key in Cluster, with hash tags when one script touches several keys. Capacity estimates and sharding are the HLD half, in <a href="#/topic/bsd-case-rate-limiter">Distributed Rate Limiter</a>.</p>
   </div>
 </div>
 
