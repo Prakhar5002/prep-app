@@ -96,7 +96,8 @@
       'js': 'JS', 'dsa': 'DS', 'react': 'Re', 'web': 'W', 'rn': 'RN',
       'typescript': 'TS', 'mobile-production': 'MP', 'offline': 'Of',
       'graphql': 'GQ', 'build': 'B', 'workplace': 'Wp', 'git': 'Gt',
-      'ai': 'AI', 'backend': 'Be', 'backend-sd': 'SD', 'cloud': 'AW', 'lld': 'LD', 'backend-stack': 'BS', 'flutter': 'Fl'
+      'ai': 'AI', 'backend': 'Be', 'backend-sd': 'SD', 'cloud': 'AW', 'lld': 'LD', 'backend-stack': 'BS', 'flutter': 'Fl',
+      'fde': 'FD', 'fde-code': 'Py', 'fde-data': 'Da', 'fde-cloud': 'In'
     };
     const letterFor = (m) => moduleLetters[m.id] || m.title.slice(0, 2);
 
@@ -145,7 +146,7 @@
   // SIDEBAR (v4, react.dev-style) — plain tier headings, modules as plain
   // expandable rows, topics as indented links, one highlight for "you are here".
   // ==========================================================
-  const SB_GROUP_LABEL = { core: 'Core', support: 'Supporting', mobile: 'Mobile', later: 'Later' };
+  const SB_GROUP_LABEL = { fde: 'FDE Track', core: 'Core', support: 'Supporting', mobile: 'Mobile', later: 'Later' };
   const sbExpanded = new Set(); // modules the reader opened by hand (this session)
   const CHEV = '<svg class="rd-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>';
   const TICK = '<svg class="rd-tick" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-label="studied"><polyline points="20 6 9 17 4 12"/></svg>';
@@ -192,12 +193,16 @@
     book: '<path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5zM4 21.5A2.5 2.5 0 0 1 6.5 19H20"/>'
   };
   const MODULE_META = {
+    'fde':           { icon: 'rocket',   name: 'FDE · Start Here', sub: 'Skills map · role · cases · deploy' },
+    'fde-code':      { icon: 'braces',   name: 'FDE · Languages & APIs', sub: 'Python · FastAPI · Java · integrations' },
+    'fde-data':      { icon: 'layers',   name: 'FDE · Data', sub: 'SQL · pipelines · warehouses' },
+    'fde-cloud':     { icon: 'cloud',    name: 'FDE · Cloud & Infra', sub: 'Azure · GCP · K8s · Terraform' },
     'ai':            { icon: 'sparkles', name: 'AI / LLM Engineering', sub: 'RAG · agents · evals · voice' },
     'backend':       { icon: 'server',   name: 'Backend Core', sub: 'DBs · caching · queues · resilience' },
     'backend-sd':    { icon: 'network',  name: 'System Design', sub: 'Numbers · blocks · 16 cases' },
     'backend-stack': { icon: 'layers',   name: 'Backend Stack', sub: 'Express · NestJS · SQL · Kafka' },
     'api-design':    { icon: 'plug',     name: 'API Design', sub: 'REST · WebSockets · WebRTC' },
-    'cloud':         { icon: 'cloud',    name: 'Cloud & DevOps', sub: 'AWS · Firebase · CI/CD' },
+    'cloud':         { icon: 'server',   name: 'AWS & DevOps', sub: 'AWS · Firebase · CI/CD' },
     'lld':           { icon: 'boxes',    name: 'Low-Level Design', sub: 'Patterns · class-design cases' },
     'dsa':           { icon: 'tree',     name: 'DSA', sub: 'Patterns · trees · graphs · DP' },
     'js':            { icon: 'braces',   name: 'JavaScript', sub: 'Closures · event loop · async' },
@@ -566,7 +571,7 @@
 
     const tagsHtml = (topic.tags || []).slice(0, 6).map(t => `<span class="topic-tag">#${escapeHtml(t)}</span>`).join('');
     const tMod = moduleOfTopic(topicId);
-    const tTier = tMod ? ({ core: 'Core', support: 'Supporting', mobile: 'Mobile', later: 'Later' }[tMod.group] || '') : '';
+    const tTier = tMod ? ({ fde: 'FDE Track', core: 'Core', support: 'Supporting', mobile: 'Mobile', later: 'Later' }[tMod.group] || '') : '';
 
     content.innerHTML = `
       <div class="topic-meta topic-crumbs">
@@ -659,7 +664,7 @@
   }
   function userRef() { return (_authUser && _fbDb) ? _fbDb.collection('users').doc(_authUser.uid) : null; }
   function localData() {
-    return { studied: Array.from(state.studied), planDone: store.get('prep-plan-done', []) || [], revised: store.get('prep-revised', []) || [], updatedAt: Date.now() };
+    return { studied: Array.from(state.studied), planDone: store.get('prep-plan-done', []) || [], planFdeDone: store.get(PLAN_FDE_KEY, []) || [], revised: store.get('prep-revised', []) || [], updatedAt: Date.now() };
   }
   function pushUserData() {
     if (_applyingRemote) return;
@@ -682,6 +687,7 @@
     _applyingRemote = true;
     if (Array.isArray(data.studied)) { state.studied = new Set(data.studied); store.set('studied', data.studied); }
     if (Array.isArray(data.planDone)) { store.set('prep-plan-done', migratePlanKeys(data.planDone)); }
+    if (Array.isArray(data.planFdeDone)) { store.set(PLAN_FDE_KEY, data.planFdeDone); }
     if (Array.isArray(data.revised)) { store.set('prep-revised', data.revised); }
     reRenderForSync();
     _applyingRemote = false;
@@ -696,10 +702,12 @@
       const mStudied = new Set([].concat(remote.studied || [], Array.from(state.studied)));
       const mPlan = new Set(migratePlanKeys([].concat(remote.planDone || [], store.get('prep-plan-done', []) || [])));
       const mRevised = new Set([].concat(remote.revised || [], store.get('prep-revised', []) || []));
+      const mFde = new Set([].concat(remote.planFdeDone || [], store.get(PLAN_FDE_KEY, []) || []));
+      store.set(PLAN_FDE_KEY, Array.from(mFde));
       store.set('prep-revised', Array.from(mRevised));
       state.studied = mStudied; store.set('studied', Array.from(mStudied));
       store.set('prep-plan-done', Array.from(mPlan));
-      ref.set({ studied: Array.from(mStudied), planDone: Array.from(mPlan), revised: Array.from(mRevised), updatedAt: Date.now() }, { merge: true }).catch(function () {});
+      ref.set({ studied: Array.from(mStudied), planDone: Array.from(mPlan), planFdeDone: Array.from(mFde), revised: Array.from(mRevised), updatedAt: Date.now() }, { merge: true }).catch(function () {});
       reRenderForSync();
       if (_userUnsub) { _userUnsub(); }
       _userUnsub = ref.onSnapshot(function (s) {
@@ -836,7 +844,8 @@
   // STUDY PLAN (40-day roadmap page, owner-only)
   // ==========================================================
   const PLAN_OWNER_EMAIL = 'pandey.prakhar5002@gmail.com';
-  const PLAN_KEY = 'prep-plan-done';
+  const PLAN_KEY = 'prep-plan-done';           // legacy 40-day plan ticks (kept, still synced)
+  const PLAN_FDE_KEY = 'prep-plan-fde-done';  // 30-day FDE plan ticks
   const PLAN_DAYS = 40;
   // MIGRATION ONLY: legacy ticks were keyed by ISO date counted from this start (6 Nov 2026).
   // Used solely to convert old 'YYYY-MM-DD' keys to 'day-N'. The page itself shows no dates.
@@ -911,62 +920,53 @@
     const DRILLDOWN = '<b>Practice:</b> redo one drill-down ladder out loud';
     const QR = (label) => `<a class="plan-link" href="#/revise">Quick Revision</a> → ${label}`;
 
+    const ADV = (h) => `<br><span class="plan-stretch">Advanced:</span> ${h}`;
     const DATA = [
-      { cls: 'p1', name: 'Backend Foundations', days: [
-        [`<b>Backend:</b> ${T('be-fundamentals')} · ${T('api-rest')}`, '<b>DSA:</b> Arrays &amp; Strings + Hashing — 4 problems'],
-        [`<b>Data:</b> ${T('be-databases')} · ${T('be-mysql')}`, '<b>SQL drill:</b> 6 problems from the MySQL topic (window functions, top-N per group)'],
-        [`<b>Data:</b> ${T('be-mongodb')} · ${T('be-caching')}`, '<b>DSA:</b> Two Pointers + Sliding Window — 4 problems'],
-        [`<b>Node:</b> ${T('be-express')} · ${T('be-nestjs')}`, '<b>Build:</b> start the running project — a small NestJS/Express CRUD API with validation + error handling'],
-        [`<b>Auth:</b> ${T('api-auth-rbac')} · ${T('api-versioning')}`, '<b>Build:</b> add JWT auth + a role guard to your API'],
-        [`<b>Async:</b> ${T('be-queues')} · ${T('be-event-driven')} · ${T('be-kafka')}`, '<b>DSA:</b> Stack &amp; Queue + Linked List — 4 problems'],
-        [`<b>Ops:</b> ${T('be-architecture')} · ${T('be-resilience')} · ${T('be-observability')}`, `<b>Build:</b> add structured logs, a /health check and timeouts + retries to your API · <b>Consolidate:</b> ${QR('Backend, Backend Stack, API Design')}`],
+      { cls: 'p1', name: 'FDE Foundations &amp; Python', days: [
+        [`<b>Orientation:</b> ${T('fde-skills-map')} · ${T('fde-role')}`, `<b>DSA:</b> arrays &amp; hashing in Python — 4 problems` + ADV('write your own 25-question discovery question bank from the FDE Role page')],
+        [`<b>Python I:</b> ${T('fde-python')} — What &amp; Why, Mental Model, Mechanics (types, collections, functions, classes)`, `<b>DSA:</b> two pointers + sliding window in Python — 4 problems` + ADV('rewrite 3 old JS solutions in idiomatic Python (comprehensions, dataclasses, typing)')],
+        [`<b>Python II:</b> ${T('fde-python')} — Examples + Pitfalls (async, httpx, files, pandas, pytest)`, `<b>Build:</b> CSV/JSON clean-and-dedupe script + a paginated API client with retries and tests` + ADV('add asyncio fan-out with a concurrency limit and a pandas summary report')],
+        [`<b>APIs in Python:</b> ${T('fde-fastapi')}`, `<b>Build:</b> start the running project — FastAPI homeowner API (Pydantic models, routes, pytest)` + ADV('add JWT auth dependency and structured error handling')],
+        [`<b>SQL I:</b> ${T('fde-sql')} — joins, GROUP BY, NULLs, CTEs, window functions`, `<b>SQL drill:</b> practice problems 1–8 on the FDE SQL page, timed` + ADV('EXPLAIN ANALYZE two of your queries and add the right index')],
+        [`<b>SQL II:</b> ${T('fde-sql')} — rest of the page · refresh ${T('be-mysql')} revision card`, `<b>SQL drill:</b> problems 9–16 · <b>Build:</b> PostgreSQL schema + SQL-backed endpoints in your API` + ADV('gaps-and-islands and retention queries without looking at the answer')],
       ]},
-      { cls: 'p2', name: 'Frontend &amp; Full-Stack Core', days: [
-        [`<b>JS core:</b> ${QR('JavaScript')}, then deep-read ${T('js-closures')} · ${T('js-this')} · ${T('js-event-loop')} · ${T('js-promises')}`, `<b>Machine coding:</b> typeahead with debounce + keyboard nav (${T('mc-patterns', 'Machine Coding Patterns')}) · <b>DSA:</b> warm-up — 2 problems (revisit arrays / hashing / two pointers)`],
-        [`<b>TS + React:</b> ${T('ts-type-system')} · ${T('ts-generics')} · ${T('react-hooks')} · ${T('react-typescript')}`, `<b>Machine coding:</b> infinite scroll list with IntersectionObserver (${T('mc-patterns', 'Machine Coding Patterns')})`],
-        [`<b>React deep:</b> ${T('react-reconciliation')} · ${T('react-concurrent')} · ${T('react-state')} · ${T('react-performance')}`, `<b>Machine coding:</b> modal + toast with a focus trap (${T('mc-components', 'Machine Coding Components')}) · <b>Build:</b> start the UI for your API, a Next.js app that lists and creates records · <b>DSA:</b> warm-up — 2 problems (revisit arrays / hashing / two pointers)`],
-        [`<b>Full-stack:</b> ${T('react-nextjs')} · ${T('react-ssr')} · end-to-end auth: ${T('api-auth-rbac')} recap, cookies vs JWT, CORS/CSRF via ${T('web-security')}`, `<b>Machine coding (30 min):</b> kanban board with drag &amp; drop, one column move only (${T('mc-patterns', 'Machine Coding Patterns')})`],
-        [`<b>Browser &amp; web:</b> ${T('web-networking')} (HTTP caching) · ${T('web-cwv')} · ${T('perf-bundle-loading')}`, `<b>Machine coding:</b> data table with sort, filter + pagination · <b>Build:</b> add login to your UI (httpOnly cookie against your API's JWT auth) + one role-gated page · <b>DSA:</b> warm-up — 2 problems (revisit arrays / hashing / two pointers)`],
-        [`<b>Light read:</b> Revision cards only for ${T('api-websockets')} · ${T('test-api')} · ${T('test-strategies')}`, '<b>Mock #1:</b> UI machine coding round (60–90 min) on a prompt you have not built yet, timed'],
+      { cls: 'p2', name: 'Customer Work, Integrations &amp; Data', days: [
+        [`<b>Cases:</b> ${T('fde-case-interviews')}`, `<b>Practice:</b> 3 worked cases out loud, recorded, scored with the rubric` + ADV('do 2 more cases cold, then compare with the model answers')],
+        [`<b>Integrations:</b> ${T('fde-integrations')} · ${T('api-auth-rbac')}`, `<b>Build:</b> webhook receiver with signature check + idempotency; OIDC login against a test IdP` + ADV('map IdP groups to roles and add a SCIM-style deactivate endpoint')],
+        [`<b>Data:</b> ${T('fde-data-pipelines')} · ${T('fde-automation')}`, `<b>Build:</b> ingestion pipeline — REST API → pandas → idempotent upsert into PostgreSQL, resumable` + ADV('schedule it, add data-quality checks and a dead-letter table')],
+        [`<b>Customer-facing:</b> ${T('fde-communication')} · ${T('fde-security-compliance')}`, `<b>Write:</b> one-page scope doc + a security answer sheet for your project` + ADV('threat-model the AI feature you are about to build (STRIDE + prompt injection)')],
+        [`<b>Review:</b> ${QR('FDE Track')} — Start Here, Languages &amp; APIs, Data`, `<b>Mock #1:</b> customer role-play + one decomposition case (60 min) — log every fumble` + ADV('fix the two weakest answers and redo them out loud')],
       ]},
-      { cls: 'p3', name: 'Cloud &amp; DevOps (AWS)', days: [
-        [`<b>AWS:</b> ${T('cloud-aws-foundations')}`, '<b>DSA:</b> Binary Search — 4 problems'],
-        [`<b>Serverless:</b> ${T('cloud-lambda')} · ${T('cloud-api-gateway')}`, '<b>Build:</b> put your API behind Lambda + API Gateway (or sketch it in SAM/CDK)'],
-        [`<b>Storage &amp; queues:</b> ${T('cloud-s3')} · ${T('cloud-sqs')}`, '<b>DSA:</b> Trees — traversals + recursion — 4 problems'],
-        [`<b>Data, ops &amp; auth:</b> ${T('cloud-rds')} · ${T('cloud-cloudwatch')} (+ ${T('cloud-cognito')})`, '<b>DSA:</b> BST + tree DP basics — 4 problems'],
-        [`<b>Delivery:</b> ${T('cloud-cicd')} · ${T('cloud-dev-tools')} · <b>Case:</b> ${T('cloud-serverless-case')}, whiteboard it end to end`, `<b>Build:</b> GitHub Actions pipeline that tests and deploys your API + UI to AWS (OIDC) · <b>Consolidate:</b> ${QR('Cloud &amp; DevOps')}`],
+      { cls: 'p3', name: 'AI / LLM Engineering (deep)', days: [
+        [`<b>LLM basics:</b> ${T('ai-prompts')} · ${T('ai-llm-integration')}`, `<b>Build:</b> /ask endpoint with streaming and JSON-schema structured output` + ADV('add retries, timeouts, token/cost logging and a model fallback')],
+        [`<b>Agents:</b> ${T('ai-agents-tools')}`, `<b>Build:</b> 2–3 read-only scoped tools calling your own API; tool errors returned as results` + ADV('expose the tools as an MCP server and use it from Claude Code')],
+        [`<b>Retrieval I:</b> ${T('ai-vector-search')}`, `<b>Build:</b> chunk + embed the client documents into pgvector` + ADV('compare two chunk sizes and add hybrid (keyword + vector) search')],
+        [`<b>Retrieval II:</b> ${T('ai-rag')}`, `<b>Build:</b> RAG answers with citations and per-user access filters` + ADV('add reranking and a "not found in documents" path')],
+        [`<b>Quality:</b> ${T('ai-evals')}`, `<b>Build:</b> 30-question golden set + LLM-as-judge; record a baseline score` + ADV('calibrate the judge on 20 hand-labelled answers; add the eval to CI')],
+        [`<b>Frameworks &amp; ML:</b> ${T('fde-llm-frameworks')} · ${T('fde-ml-fundamentals')}`, `<b>Build:</b> one multi-step flow with a human approval step` + ADV('rebuild it in LangGraph and write down what the framework helped or hurt')],
+        [`<b>Review:</b> ${QR('AI / LLM Engineering')} · skim ${T('ai-conversational')}`, `<b>Mock #2:</b> AI system design — "support copilot for a bank" incl. evals and guardrails` + ADV('second prompt: "document Q&amp;A for a law firm with strict access rules"')],
       ]},
-      { cls: 'p4', name: 'AI / LLM Engineering', days: [
-        [`<b>LLM:</b> ${T('ai-prompts')} · ${T('ai-llm-integration')}`, '<b>Build:</b> add the AI feature to your project, starting with a streaming chat endpoint with structured (JSON-schema) output'],
-        [`<b>Agents:</b> ${T('ai-agents-tools')}`, '<b>Build:</b> give the chat 2 tools that call your own API; return tool errors as results · <b>DSA:</b> Heaps / top-K — 3 problems'],
-        [`<b>Retrieval:</b> ${T('ai-vector-search')} · ${T('ai-rag')}`, '<b>Build:</b> RAG over your project data (chunk → embed → retrieve → answer with citations), shown in your UI'],
-        [`<b>Quality:</b> ${T('ai-evals')}`, '<b>Build:</b> a 20-case golden set + LLM-as-judge for the RAG feature; record a baseline'],
-        [`<b>Conversations &amp; voice:</b> ${T('ai-conversational')} · ${T('ai-realtime-voice')} (+ ${T('ai-livekit')} · ${T('api-webrtc')})`, '<b>DSA:</b> Graphs — BFS / DFS — 4 problems'],
-        [`<b>Your resume:</b> ${T('ai-call-scoring')} · ${T('ai-predictive')}`, '<b>Practice:</b> tell the call-scoring story in 90 s, then survive the deep-dive questions'],
-        [`<b>Review:</b> ${QR('AI / LLM')}`, '<b>Mock #2:</b> AI system design — "design a support copilot for a customer"'],
+      { cls: 'p4', name: 'Cloud, Infra &amp; Deployment', days: [
+        [`<b>Containers:</b> ${T('fde-docker-k8s')}`, `<b>Build:</b> multi-stage non-root Dockerfile + docker-compose (API + Postgres)` + ADV('write Deployment, Service, Ingress and HPA YAML and run it on kind/minikube')],
+        [`<b>AWS:</b> ${T('cloud-aws-foundations')} · ${T('cloud-rds')} · ${T('cloud-cicd')}`, `<b>Build:</b> deploy the project to AWS with GitHub Actions + OIDC` + ADV('move secrets to Secrets Manager and add CloudWatch alarms')],
+        [`<b>Azure:</b> ${T('fde-azure')}`, `<b>Practice:</b> map your AWS setup to Azure on paper (service by service)` + ADV('deploy the container to Azure Container Apps with managed identity')],
+        [`<b>GCP + IaC:</b> ${T('fde-gcp')} · ${T('fde-terraform')}`, `<b>Build:</b> Terraform for your project infra (plan on PR)` + ADV('deploy to Cloud Run and call a Vertex AI model')],
+        [`<b>Go-live:</b> ${T('fde-deployment-playbook')} · ${T('be-observability')}`, `<b>Build:</b> health checks, structured logs, a runbook and a rollback plan` + ADV('write the incident write-up for a simulated outage')],
       ]},
-      { cls: 'p5', name: 'System Design: HLD + FE SD + LLD', days: [
-        [`<b>HLD:</b> ${T('bsd-estimation')} · ${T('bsd-framework')}`, '<b>Drill:</b> 3 worked drills from memory, then check the math'],
-        [`<b>Building blocks:</b> ${T('bsd-bb-partitioning', 'Partitioning & Consistent Hashing')} · ${T('bsd-bb-replication', 'Replication & Quorums')} · ${T('bsd-bb-consistency', 'Consistency Models, CAP & PACELC')} · ${T('bsd-bb-consensus', 'Consensus & Coordination')}`, '<b>DSA:</b> Graphs — topological sort / union-find — 4 problems'],
-        [`<b>Building blocks:</b> ${T('bsd-bb-storage', 'Storage Engines & Picking a Database')} · ${T('bsd-bb-transactions', 'Distributed Transactions, Time & IDs')} · ${T('bsd-bb-probabilistic', 'Probabilistic & Geo Structures')} · ${T('bsd-bb-edge', 'Edge & Traffic (DNS, CDN, LBs, Gateways)')}`, '<b>DSA:</b> Dynamic Programming (1D) — 4 problems'],
-        [`<b>Cases:</b> ${T('bsd-case-url-shortener', 'URL Shortener')} · ${T('bsd-case-rate-limiter', 'Distributed Rate Limiter')}`, DRILLDOWN],
-        [`<b>Cases:</b> ${T('bsd-case-news-feed', 'News Feed (Twitter / Instagram)')} · ${T('bsd-case-chat', 'Chat (WhatsApp / Slack)')}`, DRILLDOWN],
-        [`<b>Cases:</b> ${T('bsd-case-notifications', 'Notification System')} · ${T('bsd-case-payments', 'Payment System')}`, DRILLDOWN],
-        [`<b>Cases:</b> ${T('bsd-case-kv-store', 'Distributed Key-Value Store')} · ${T('bsd-case-ticket-booking', 'Ticket Booking (BookMyShow)')}`, DRILLDOWN],
-        [`<b>Frontend system design:</b> ${T('sd-framework')} · ${T('sd-cases')}`, '<b>DSA:</b> Dynamic Programming (2D) — 4 problems'],
-        [`<b>LLD:</b> ${T('lld-framework')} · ${T('lld-patterns')} · ${T('lld-lru-cache')} · ${T('lld-rate-limiter')}`, '<b>Mock #3:</b> one HLD + one LLD round, timed'],
+      { cls: 'p5', name: 'Breadth &amp; Advanced Rounds', days: [
+        [`<b>Data platforms:</b> ${T('fde-warehouses')} · <b>Java:</b> ${T('fde-java')}`, `<b>Practice:</b> 4 PySpark/SQL transformations from the Warehouses page` + ADV('read a small Spring Boot project and explain one request end to end')],
+        [`<b>System design:</b> ${T('bsd-framework')} · ${T('bsd-case-notifications', 'Notification System')}`, `<b>Practice:</b> design "multi-tenant AI assistant platform" on a whiteboard, 45 min` + ADV(`${T('bsd-case-rate-limiter', 'Distributed Rate Limiter')} drill-down ladder`)],
+        [`<b>Coding round prep:</b> ${QR('Languages &amp; APIs + Data')}`, `<b>Mock #3:</b> FDE coding round — 90 min Python: messy data → API → SQL report` + ADV('DSA mixed timed set in Python — 4 problems, then re-solve the hardest')],
       ]},
-      { cls: 'p6', name: 'Interview Readiness: both loops', days: [
-        [`<b>Behavioral:</b> ${T('beh-star')} · ${T('beh-stories')} — write 10 STAR stories: customer, ambiguity, incident (FDE) + ownership, product call, frontend perf win (Full Stack) <br><span class="plan-stretch">Stretch:</span> ${T('bsd-case-video-streaming', 'Video Streaming (YouTube)')} · ${T('bsd-case-ride-dispatch', 'Ride Dispatch (Uber)')} · ${T('bsd-case-counter', 'Distributed Counter (likes, views)')}`, '<b>DSA:</b> mixed timed set — 6 problems'],
-        [`<b>Mock #4:</b> Full Stack loop — build an API + UI feature in ~2 hrs, then a short FE + BE design discussion <br><span class="plan-stretch">Stretch:</span> ${T('bsd-case-file-sync', 'File Storage & Sync (Dropbox)')} · ${T('bsd-case-autocomplete', 'Search Autocomplete')} · ${T('bsd-case-web-crawler', 'Web Crawler')}`, '<b>Log &amp; fix</b> every question you fumbled'],
-        [`<b>Mock #5:</b> FDE loop — problem decomposition + build-a-demo + behavioral (${T('beh-company-values')}) <br><span class="plan-stretch">Stretch:</span> ${T('bsd-case-job-scheduler', 'Distributed Job Scheduler')} · ${T('bsd-case-leaderboard', 'Leaderboard / Top-K')} · ${T('be-mqtt')}`, '<b>Practice:</b> demo your running project in 5 minutes, as if to a customer'],
-        [`<b>Fix gaps</b> from all five mocks <br><span class="plan-stretch">Stretch:</span> ${T('lld-parking-lot')} · ${T('lld-booking-system')} · ${T('lld-notification')} · ${T('cloud-amplify')} · ${T('cloud-firebase')} · ${T('ai-computer-vision')}`, '<b>Re-solve</b> the 3 hardest DSA problems from scratch'],
-        [`<b>Full revision:</b> ${QR('Core tier, all modules')}`, '<b>Practice:</b> walk through your project end to end: architecture, trade-offs, what you would build next'],
-        ['<b>Light day:</b> your 5 weakest Revision cards + rehearse the resume walkthrough', '<b>Rest</b> — sleep beats one more topic'],
+      { cls: 'p6', name: 'Interview Readiness', days: [
+        [`<b>Behavioral:</b> ${T('beh-star')} · ${T('beh-stories')} · ${T('beh-company-values')}`, `<b>Write:</b> 10 STAR stories (customer, ambiguity, incident, ownership, conflict) + a one-page project case study` + ADV('tailor 3 stories each for OpenAI, Anthropic and Palantir values')],
+        [`<b>Mock #4:</b> full FDE loop — decomposition + build-a-demo + behavioral`, `<b>Practice:</b> demo your project in 5 minutes as if to a customer, with a backup plan` + ADV('have someone play a hostile stakeholder for 15 minutes')],
+        [`<b>Fix gaps</b> from all four mocks · ${QR('FDE Track, all modules')}`, `<b>Re-solve</b> the 3 hardest coding/SQL problems from scratch` + ADV('redo the weakest case from scratch, timed')],
+        ['<b>Light day:</b> your 5 weakest Revision cards + rehearse the resume and project walkthrough', '<b>Rest</b> — sleep beats one more topic'],
       ]},
     ];
 
-    const KEY = PLAN_KEY;
+    const KEY = PLAN_FDE_KEY;
     const done = new Set(store.get(KEY, []) || []);
     let gi = 0;
 
@@ -978,7 +978,7 @@
         const key = 'day-' + n;
         const isDone = done.has(key);
         // Daily estimation warm-up from Day 7: Drill 1..14, cycling.
-        const warm = n >= 7 ? ` · <b>Estimation:</b> <a class="plan-link" href="#/topic/bsd-estimation#examples">Drill ${((n - 7) % 14) + 1}</a>` : '';
+        const warm = '';
         return `
           <label class="plan-day${isDone ? ' is-done' : ''}">
             <input type="checkbox" class="plan-cb" data-day="${key}"${isDone ? ' checked' : ''}>
@@ -1010,16 +1010,16 @@
 
     container.innerHTML = `
       <div class="plan">
-        <div class="topic-meta topic-crumbs"><span class="crumb-tier">Study Plan</span><span class="crumb-sep" aria-hidden="true">/</span><span class="crumb-mod">Full Stack + FDE</span><span class="crumb-time" id="planDayLine"></span></div>
-        <h1 class="topic-title">${total}-Day Full Stack + FDE Plan</h1>
-        <p class="plan-lede">A day-by-day plan to move from React Native to <strong>Full Stack</strong> and <strong>Forward Deployed Engineer</strong> roles. The plan serves both loops: backend, cloud, AI and design for depth, plus a frontend week with daily machine coding. One full-stack project grows through it (API → React UI + auth → AWS → AI feature), and five mocks cover UI machine coding, AI design, HLD + LLD, a Full Stack loop and an FDE loop. Every topic name links to its page.</p>
+        <div class="topic-meta topic-crumbs"><span class="crumb-tier">Study Plan</span><span class="crumb-sep" aria-hidden="true">/</span><span class="crumb-mod">Forward Deployed Engineer</span><span class="crumb-time" id="planDayLine"></span></div>
+        <h1 class="topic-title">${total}-Day FDE Plan (Advanced)</h1>
+        <p class="plan-lede">A 30-day, advanced-level plan for <strong>Forward Deployed Engineer</strong> interviews. It covers every page in the FDE Track: customer discovery and cases, Python, FastAPI, SQL, integrations, data pipelines, the full AI/LLM stack (agents, MCP, RAG, evals), cloud and infra, security, and breadth topics. One project grows through it (FastAPI + PostgreSQL → integrations + pipeline → AI with RAG and evals → deployed on cloud), and four mocks cover customer role-play, AI system design, a Python coding round and a full FDE loop. Every topic name links to its page.</p>
 
         <div class="plan-board">
           <div class="plan-stats">
-            <div class="plan-stat"><span class="n">~${total * 3}</span><span class="l">total hours</span></div>
+            <div class="plan-stat"><span class="n">~${total * 6}</span><span class="l">total hours</span></div>
             <div class="plan-stat"><span class="n">${planTopics.size}</span><span class="l">topics</span></div>
             <div class="plan-stat"><span class="n">~${dsaCount}</span><span class="l">DSA problems</span></div>
-            <div class="plan-stat"><span class="n">5</span><span class="l">mock interviews</span></div>
+            <div class="plan-stat"><span class="n">4</span><span class="l">mock interviews</span></div>
           </div>
           <div class="plan-prog-head"><span class="lab">Progress</span><span class="pct" id="planPct"></span></div>
           <div class="plan-track"><div class="plan-fill" id="planFill"></div></div>
@@ -1027,14 +1027,14 @@
         </div>
 
         <div class="plan-method">
-          <div class="plan-m"><span class="k">Daily rhythm</span><strong>~1.5h concept · ~1h build or DSA · ~30m revise</strong></div>
-          <div class="plan-m"><span class="k">Learn vs polish</span><strong>Refresh JS/React with Quick Revision, then deep-read the tricky bits; go deep on backend, cloud, AI and design</strong></div>
-          <div class="plan-m"><span class="k">Running project</span><strong>API → React UI + auth → AWS → AI feature: one demo for both loops</strong></div>
+          <div class="plan-m"><span class="k">Daily rhythm</span><strong>~3h core (read + build) · ~3h Advanced line</strong></div>
+          <div class="plan-m"><span class="k">Advanced level</span><strong>Do the Advanced line every day; it is what turns "knows it" into "has done it"</strong></div>
+          <div class="plan-m"><span class="k">Running project</span><strong>FastAPI + Postgres → integrations + pipeline → RAG + evals + MCP → cloud deploy</strong></div>
         </div>
 
         ${phasesHtml}
 
-        <div class="plan-note"><strong>How to use it:</strong> each day is about 3 hours: read the concept topics (Revision card first, then the sections), then do the second line, which is DSA, a build step on your running project, or practice. Tick the day when done; ticks sync to your account. Consolidation days use <a class="plan-link" href="#/revise">Quick Revision</a>. From Day 7, every day also carries a 10-minute estimation warm-up (Drill 1 to 14, then repeat) so back-of-envelope math becomes automatic. Lines marked Stretch in Phase 6 are optional extras (more system-design cases, LLD cases, niche topics), only if time allows. The five mocks are load-bearing, so after each one, fix the gaps before moving on. Fell behind? Skip a DSA line, never a build step or a mock.</div>
+        <div class="plan-note"><strong>How to use it:</strong> each day has a core part (about 3 hours: read the linked topics, Revision card first, then do the Build/Practice line) and an Advanced line (about 3 more hours). Advanced-level readiness in 30 days needs both, about 6 hours a day. On a 3-hour day, do the core part and move the Advanced line to a catch-up day. Tick the day when done; ticks sync to your account. The four mocks are load-bearing, so after each one, fix the gaps before moving on. Fell behind? Skip an Advanced line, never a build step or a mock.</div>
       </div>`;
 
     const toc = document.getElementById('tocList');

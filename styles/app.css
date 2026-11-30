@@ -2748,6 +2748,7 @@ html.focus-mode #focusToggle {
 }
 
 /* SIDEBAR v4 — module rows: tinted icon tile · serif name · one-line caption */
+.rd-modbtn.tone-fde     { --tone: var(--red);     --tone-soft: var(--red-soft); }
 .rd-modbtn.tone-core    { --tone: var(--accent);  --tone-soft: var(--accent-soft); }
 .rd-modbtn.tone-support { --tone: var(--purple);  --tone-soft: var(--purple-soft); }
 .rd-modbtn.tone-mobile  { --tone: var(--green);   --tone-soft: var(--green-soft); }
