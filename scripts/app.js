@@ -921,47 +921,49 @@
     const QR = (label) => `<a class="plan-link" href="#/revise">Quick Revision</a> → ${label}`;
 
     const ADV = (h) => `<br><span class="plan-stretch">Advanced:</span> ${h}`;
+    // Sequence: Python → FastAPI → LLM apps → Docker + Cloud (each needs the one before).
+    // Each day = one MAIN skill (first line) + one SIDE skill, plus a short Comms drill that runs all 30 days.
+    const SIDE = (h) => `<b>Side:</b> ${h}`;
+    const CM = (h) => `<br><b>Comms (20–30 min):</b> ${h}`;
     const DATA = [
-      { cls: 'p1', name: 'FDE Foundations &amp; Python', days: [
-        [`<b>Orientation:</b> ${T('fde-skills-map')} · ${T('fde-role')}`, `<b>DSA:</b> arrays &amp; hashing in Python — 4 problems` + ADV('write your own 25-question discovery question bank from the FDE Role page')],
-        [`<b>Python I:</b> ${T('fde-python')} — What &amp; Why, Mental Model, Mechanics (types, collections, functions, classes)`, `<b>DSA:</b> two pointers + sliding window in Python — 4 problems` + ADV('rewrite 3 old JS solutions in idiomatic Python (comprehensions, dataclasses, typing)')],
-        [`<b>Python II:</b> ${T('fde-python')} — Examples + Pitfalls (async, httpx, files, pandas, pytest)`, `<b>Build:</b> CSV/JSON clean-and-dedupe script + a paginated API client with retries and tests` + ADV('add asyncio fan-out with a concurrency limit and a pandas summary report')],
-        [`<b>APIs in Python:</b> ${T('fde-fastapi')}`, `<b>Build:</b> start the running project — FastAPI homeowner API (Pydantic models, routes, pytest)` + ADV('add JWT auth dependency and structured error handling')],
-        [`<b>SQL I:</b> ${T('fde-sql')} — joins, GROUP BY, NULLs, CTEs, window functions`, `<b>SQL drill:</b> practice problems 1–8 on the FDE SQL page, timed` + ADV('EXPLAIN ANALYZE two of your queries and add the right index')],
-        [`<b>SQL II:</b> ${T('fde-sql')} — rest of the page · refresh ${T('be-mysql')} revision card`, `<b>SQL drill:</b> problems 9–16 · <b>Build:</b> PostgreSQL schema + SQL-backed endpoints in your API` + ADV('gaps-and-islands and retention queries without looking at the answer')],
+      { cls: 'p1', name: 'Python <small>· side: SQL</small>', days: [
+        [`<b>Orientation:</b> ${T('fde-skills-map')} · ${T('fde-role')} · <b>Python I:</b> ${T('fde-python')} — What &amp; Why, Mental Model`, SIDE(`${T('fde-sql')} — SELECT, joins, GROUP BY, NULLs · <b>DSA:</b> arrays &amp; hashing in Python — 4 problems`) + CM(`${T('fde-communication')} revision card`) + ADV('write your own 25-question discovery question bank from the FDE Role page')],
+        [`<b>Python II:</b> ${T('fde-python')} — Mechanics (types, collections, functions, classes, typing)`, SIDE(`SQL — CTEs + practice problems 1–4 · <b>DSA:</b> two pointers + sliding window in Python — 4 problems`) + CM('explain the FDE role in 60 seconds out loud, recorded') + ADV('rewrite 3 old JS solutions in idiomatic Python (comprehensions, dataclasses, typing)')],
+        [`<b>Python III:</b> ${T('fde-python')} — Examples + Pitfalls (async, httpx, files, pandas, pytest)`, SIDE('SQL — window functions + problems 5–8, timed') + `<br><b>Build:</b> CSV/JSON clean-and-dedupe script + a paginated API client with retries and tests` + CM(`${T('fde-case-interviews')} revision card`) + ADV('add asyncio fan-out with a concurrency limit and a pandas summary report')],
+        [`<b>Python IV:</b> ${T('fde-automation')}`, SIDE('SQL — problems 9–12') + `<br><b>Build:</b> automate one real chore end to end (fetch → transform → report) in Python` + CM('one worked case out loud, recorded, scored with the rubric') + ADV('schedule it and add logging + a failure alert')],
+        [`<b>Python check:</b> build a small CLI tool from scratch with no tutorial · ${QR('FDE Track')} — Python`, SIDE('SQL — problems 13–16, timed · <b>DSA:</b> mixed set in Python — 4 problems') + CM('explain your Python script to a non-technical person in 2 minutes') + ADV('EXPLAIN ANALYZE two of your queries and add the right index')],
       ]},
-      { cls: 'p2', name: 'Customer Work, Integrations &amp; Data', days: [
-        [`<b>Cases:</b> ${T('fde-case-interviews')}`, `<b>Practice:</b> 3 worked cases out loud, recorded, scored with the rubric` + ADV('do 2 more cases cold, then compare with the model answers')],
-        [`<b>Integrations:</b> ${T('fde-integrations')} · ${T('api-auth-rbac')}`, `<b>Build:</b> webhook receiver with signature check + idempotency; OIDC login against a test IdP` + ADV('map IdP groups to roles and add a SCIM-style deactivate endpoint')],
-        [`<b>Data:</b> ${T('fde-data-pipelines')} · ${T('fde-automation')}`, `<b>Build:</b> ingestion pipeline — REST API → pandas → idempotent upsert into PostgreSQL, resumable` + ADV('schedule it, add data-quality checks and a dead-letter table')],
-        [`<b>Customer-facing:</b> ${T('fde-communication')} · ${T('fde-security-compliance')}`, `<b>Write:</b> one-page scope doc + a security answer sheet for your project` + ADV('threat-model the AI feature you are about to build (STRIDE + prompt injection)')],
-        [`<b>Review:</b> ${QR('FDE Track')} — Start Here, Languages &amp; APIs, Data`, `<b>Mock #1:</b> customer role-play + one decomposition case (60 min) — log every fumble` + ADV('fix the two weakest answers and redo them out loud')],
+      { cls: 'p2', name: 'FastAPI + PostgreSQL <small>· side: advanced SQL + integrations</small>', days: [
+        [`<b>FastAPI I:</b> ${T('fde-fastapi')} — routes, Pydantic models, dependencies`, SIDE(`${T('be-mysql')} revision card — indexes, transactions, isolation`) + `<br><b>Build:</b> start the running project — FastAPI homeowner API (Pydantic models, routes, pytest)` + CM('write 10 discovery questions for a "homeowner portal" client') + ADV('add structured error handling and request logging')],
+        [`<b>FastAPI II:</b> ${T('fde-fastapi')} — async, background tasks, testing`, SIDE('advanced SQL — gaps-and-islands and retention queries without looking at the answer') + `<br><b>Build:</b> PostgreSQL schema + SQL-backed endpoints in your API` + CM('one case cold, scored with the rubric') + ADV('add pagination, filtering and a migration tool (Alembic)')],
+        [`<b>FastAPI III — auth:</b> ${T('api-auth-rbac')}`, SIDE(`${T('fde-integrations')} — REST clients, pagination, rate limits, retries`) + `<br><b>Build:</b> JWT auth dependency + OIDC login against a test IdP` + CM('explain SSO/OIDC to a customer IT admin in 2 minutes') + ADV('map IdP groups to roles in your API')],
+        [`<b>FastAPI IV — integrations:</b> ${T('fde-integrations')} — webhooks, idempotency, sync`, SIDE('advanced SQL — upserts, transactions, locking, multi-tenant schema') + `<br><b>Build:</b> webhook receiver with signature check + idempotent upsert` + CM('write a status update email for an integration that is slipping') + ADV('add a SCIM-style deactivate endpoint and a dead-letter table')],
+        [`<b>Production API:</b> ${T('fde-security-compliance')} · ${T('be-resilience')}`, SIDE('SQL — practice problems you got wrong, redo timed') + `<br><b>Write:</b> one-page scope doc + a security answer sheet for your API` + CM(`${T('fde-communication')} — handling a pushback scenario, out loud`) + ADV('threat-model the API (STRIDE) and fix the top two risks')],
+        [`<b>Review:</b> ${QR('FDE Track')} — Start Here, Languages &amp; APIs`, `<b>Mock #1:</b> customer role-play + one decomposition case + 30 min live FastAPI coding (90 min) — log every fumble` + ADV('fix the two weakest answers and redo them out loud')],
       ]},
-      { cls: 'p3', name: 'AI / LLM Engineering (deep)', days: [
-        [`<b>LLM basics:</b> ${T('ai-prompts')} · ${T('ai-llm-integration')}`, `<b>Build:</b> /ask endpoint with streaming and JSON-schema structured output` + ADV('add retries, timeouts, token/cost logging and a model fallback')],
-        [`<b>Agents:</b> ${T('ai-agents-tools')}`, `<b>Build:</b> 2–3 read-only scoped tools calling your own API; tool errors returned as results` + ADV('expose the tools as an MCP server and use it from Claude Code')],
-        [`<b>Retrieval I:</b> ${T('ai-vector-search')}`, `<b>Build:</b> chunk + embed the client documents into pgvector` + ADV('compare two chunk sizes and add hybrid (keyword + vector) search')],
-        [`<b>Retrieval II:</b> ${T('ai-rag')}`, `<b>Build:</b> RAG answers with citations and per-user access filters` + ADV('add reranking and a "not found in documents" path')],
-        [`<b>Quality:</b> ${T('ai-evals')}`, `<b>Build:</b> 30-question golden set + LLM-as-judge; record a baseline score` + ADV('calibrate the judge on 20 hand-labelled answers; add the eval to CI')],
-        [`<b>Frameworks &amp; ML:</b> ${T('fde-llm-frameworks')} · ${T('fde-ml-fundamentals')}`, `<b>Build:</b> one multi-step flow with a human approval step` + ADV('rebuild it in LangGraph and write down what the framework helped or hurt')],
+      { cls: 'p3', name: 'LLM Apps: RAG, Tools, Agents, Evals <small>· side: data pipelines</small>', days: [
+        [`<b>LLM basics:</b> ${T('ai-prompts')} · ${T('ai-llm-integration')}`, SIDE(`${T('fde-data-pipelines')} — revision card, batch vs stream, idempotency`) + `<br><b>Build:</b> /ask endpoint with streaming and JSON-schema structured output` + CM('explain "what an LLM can and can\'t do" to a business stakeholder') + ADV('add retries, timeouts, token/cost logging and a model fallback')],
+        [`<b>Agents:</b> ${T('ai-agents-tools')}`, SIDE('pipelines — REST API → pandas → idempotent upsert into PostgreSQL, resumable') + `<br><b>Build:</b> 2–3 read-only scoped tools calling your own API; tool errors returned as results` + CM('one AI case cold ("automate support triage for X")') + ADV('expose the tools as an MCP server and use it from Claude Code')],
+        [`<b>Retrieval I:</b> ${T('ai-vector-search')}`, SIDE('pipelines — data-quality checks + a dead-letter table') + `<br><b>Build:</b> chunk + embed the client documents into pgvector` + CM('explain embeddings to a non-technical person in 90 seconds') + ADV('compare two chunk sizes and add hybrid (keyword + vector) search')],
+        [`<b>Retrieval II:</b> ${T('ai-rag')}`, SIDE('pipelines — schedule a refresh that re-ingests changed documents for RAG') + `<br><b>Build:</b> RAG answers with citations and per-user access filters` + CM('demo the RAG answer flow in 3 minutes as if to a customer') + ADV('add reranking and a "not found in documents" path')],
+        [`<b>Quality:</b> ${T('ai-evals')}`, SIDE(`${T('fde-warehouses')} — warehouse vs lake, dbt idea, one transformation`) + `<br><b>Build:</b> 30-question golden set + LLM-as-judge; record a baseline score` + CM('explain your eval score and its limits to a sceptical customer') + ADV('calibrate the judge on 20 hand-labelled answers; add the eval to CI')],
+        [`<b>Frameworks &amp; ML:</b> ${T('fde-llm-frameworks')} · ${T('fde-ml-fundamentals')}`, SIDE(`${T('fde-warehouses')} — 2 PySpark/SQL transformations`) + `<br><b>Build:</b> one multi-step flow with a human approval step` + CM('one case cold, scored') + ADV('rebuild it in LangGraph and write down what the framework helped or hurt')],
         [`<b>Review:</b> ${QR('AI / LLM Engineering')} · skim ${T('ai-conversational')}`, `<b>Mock #2:</b> AI system design — "support copilot for a bank" incl. evals and guardrails` + ADV('second prompt: "document Q&amp;A for a law firm with strict access rules"')],
       ]},
-      { cls: 'p4', name: 'Cloud, Infra &amp; Deployment', days: [
-        [`<b>Containers:</b> ${T('fde-docker-k8s')}`, `<b>Build:</b> multi-stage non-root Dockerfile + docker-compose (API + Postgres)` + ADV('write Deployment, Service, Ingress and HPA YAML and run it on kind/minikube')],
-        [`<b>AWS:</b> ${T('cloud-aws-foundations')} · ${T('cloud-rds')} · ${T('cloud-cicd')}`, `<b>Build:</b> deploy the project to AWS with GitHub Actions + OIDC` + ADV('move secrets to Secrets Manager and add CloudWatch alarms')],
-        [`<b>Azure:</b> ${T('fde-azure')}`, `<b>Practice:</b> map your AWS setup to Azure on paper (service by service)` + ADV('deploy the container to Azure Container Apps with managed identity')],
-        [`<b>GCP + IaC:</b> ${T('fde-gcp')} · ${T('fde-terraform')}`, `<b>Build:</b> Terraform for your project infra (plan on PR)` + ADV('deploy to Cloud Run and call a Vertex AI model')],
-        [`<b>Go-live:</b> ${T('fde-deployment-playbook')} · ${T('be-observability')}`, `<b>Build:</b> health checks, structured logs, a runbook and a rollback plan` + ADV('write the incident write-up for a simulated outage')],
-      ]},
-      { cls: 'p5', name: 'Breadth &amp; Advanced Rounds', days: [
-        [`<b>Data platforms:</b> ${T('fde-warehouses')} · <b>Java:</b> ${T('fde-java')}`, `<b>Practice:</b> 4 PySpark/SQL transformations from the Warehouses page` + ADV('read a small Spring Boot project and explain one request end to end')],
-        [`<b>System design:</b> ${T('bsd-framework')} · ${T('bsd-case-notifications', 'Notification System')}`, `<b>Practice:</b> design "multi-tenant AI assistant platform" on a whiteboard, 45 min` + ADV(`${T('bsd-case-rate-limiter', 'Distributed Rate Limiter')} drill-down ladder`)],
+      { cls: 'p4', name: 'Docker + Cloud Deploy <small>· side: security basics</small>', days: [
+        [`<b>Containers:</b> ${T('fde-docker-k8s')} — Docker half`, SIDE('container security — non-root user, no secrets in images, image scanning') + `<br><b>Build:</b> multi-stage non-root Dockerfile + docker-compose (API + Postgres)` + CM('explain "why containers" to a customer ops team in 2 minutes') + ADV('add healthchecks and a slim production image under 200 MB')],
+        [`<b>AWS:</b> ${T('cloud-aws-foundations')} · ${T('cloud-rds')} · ${T('cloud-cicd')}`, SIDE('IAM least privilege + GitHub Actions OIDC to AWS (no long-lived keys)') + `<br><b>Build:</b> deploy the project to AWS with GitHub Actions` + CM('write the deploy announcement + rollback note for a customer') + ADV(`move secrets to Secrets Manager and add ${T('cloud-cloudwatch')} alarms`)],
+        [`<b>Serverless + queues:</b> ${T('cloud-lambda')} · ${T('cloud-sqs')} · ${T('cloud-s3')}`, SIDE('network basics — VPC, private subnets, security groups, who can reach the database') + `<br><b>Build:</b> run your ingestion pipeline as a scheduled job (Lambda or ECS task) with an SQS dead-letter queue` + CM('explain your architecture diagram to a customer architect in 3 minutes') + ADV('put RDS in a private subnet and reach it only from the app')],
+        [`<b>Azure:</b> ${T('fde-azure')}`, SIDE(`enterprise identity — Entra ID, SAML vs OIDC (${T('api-auth-rbac')} refresh)`) + `<br><b>Practice:</b> map your AWS setup to Azure on paper, service by service` + CM('answer 5 security-questionnaire questions in writing (SOC 2, data residency)') + ADV('deploy the container to Azure Container Apps with managed identity')],
+        [`<b>Go-live:</b> ${T('fde-deployment-playbook')} · ${T('be-observability')}`, SIDE('secrets, encryption at rest/in transit, audit logging, PII handling') + `<br><b>Build:</b> health checks, structured logs, a runbook and a rollback plan` + CM('run a mock go-live call: checklist, owners, rollback trigger') + ADV('write the incident write-up for a simulated outage')],
         [`<b>Coding round prep:</b> ${QR('Languages &amp; APIs + Data')}`, `<b>Mock #3:</b> FDE coding round — 90 min Python: messy data → API → SQL report` + ADV('DSA mixed timed set in Python — 4 problems, then re-solve the hardest')],
       ]},
-      { cls: 'p6', name: 'Interview Readiness', days: [
-        [`<b>Behavioral:</b> ${T('beh-star')} · ${T('beh-stories')} · ${T('beh-company-values')}`, `<b>Write:</b> 10 STAR stories (customer, ambiguity, incident, ownership, conflict) + a one-page project case study` + ADV('tailor 3 stories each for OpenAI, Anthropic and Palantir values')],
-        [`<b>Mock #4:</b> full FDE loop — decomposition + build-a-demo + behavioral`, `<b>Practice:</b> demo your project in 5 minutes as if to a customer, with a backup plan` + ADV('have someone play a hostile stakeholder for 15 minutes')],
-        [`<b>Fix gaps</b> from all four mocks · ${QR('FDE Track, all modules')}`, `<b>Re-solve</b> the 3 hardest coding/SQL problems from scratch` + ADV('redo the weakest case from scratch, timed')],
+      { cls: 'p5', name: 'Mocks + Case Studies <small>· side: weak areas + optional skills</small>', days: [
+        [`<b>System design:</b> ${T('bsd-framework')} · ${T('bsd-case-notifications', 'Notification System')}`, SIDE(`optional skim — ${T('fde-docker-k8s')} Kubernetes half (recognise, don't master)`) + `<br><b>Practice:</b> design "multi-tenant AI assistant platform" on a whiteboard, 45 min` + ADV(`${T('bsd-case-rate-limiter', 'Distributed Rate Limiter')} drill-down ladder`)],
+        [`<b>Behavioral:</b> ${T('beh-star')} · ${T('beh-stories')} · ${T('beh-company-values')}`, SIDE(`optional skim — ${T('fde-java')} · ${T('fde-gcp')}`) + `<br><b>Write:</b> 10 STAR stories (customer, ambiguity, incident, ownership, conflict)` + ADV('tailor 3 stories each for OpenAI, Anthropic and Palantir values')],
+        [`<b>Case study:</b> write up your project — problem → discovery → build → result (one page)`, SIDE(`optional skim — ${T('fde-terraform')}`) + `<br><b>Practice:</b> demo your project in 5 minutes as if to a customer, with a backup plan` + ADV('have someone play a hostile stakeholder for 15 minutes')],
+        [`<b>Mock #4:</b> full FDE loop — decomposition + build-a-demo + behavioral`, SIDE('log every gap from all four mocks, ranked') + ADV('redo the weakest case from scratch, timed')],
+        [`<b>Fix gaps</b> from all four mocks · ${QR('FDE Track, all modules')}`, SIDE('weak areas — re-solve the 3 hardest coding/SQL problems from scratch') + ADV('one more full case cold, then compare with the model answer')],
         ['<b>Light day:</b> your 5 weakest Revision cards + rehearse the resume and project walkthrough', '<b>Rest</b> — sleep beats one more topic'],
       ]},
     ];
@@ -1012,7 +1014,7 @@
       <div class="plan">
         <div class="topic-meta topic-crumbs"><span class="crumb-tier">Study Plan</span><span class="crumb-sep" aria-hidden="true">/</span><span class="crumb-mod">Forward Deployed Engineer</span><span class="crumb-time" id="planDayLine"></span></div>
         <h1 class="topic-title">${total}-Day FDE Plan (Advanced)</h1>
-        <p class="plan-lede">A 30-day, advanced-level plan for <strong>Forward Deployed Engineer</strong> interviews. It covers every page in the FDE Track: customer discovery and cases, Python, FastAPI, SQL, integrations, data pipelines, the full AI/LLM stack (agents, MCP, RAG, evals), cloud and infra, security, and breadth topics. One project grows through it (FastAPI + PostgreSQL → integrations + pipeline → AI with RAG and evals → deployed on cloud), and four mocks cover customer role-play, AI system design, a Python coding round and a full FDE loop. Every topic name links to its page.</p>
+        <p class="plan-lede">A 30-day, advanced-level plan for <strong>Forward Deployed Engineer</strong> interviews, in dependency order: <strong>Python → FastAPI + PostgreSQL → LLM apps (RAG, tools, agents, evals) → Docker + Cloud → mocks</strong>. Each step needs the one before, so they run in sequence. Each phase pairs that <strong>main skill</strong> with one lighter <strong>side skill</strong> that has no dependency (SQL, integrations, data pipelines, security), and a short <strong>communication drill</strong> runs every day. Optional skills (Java, GCP, Kubernetes, Terraform) wait until the last phase. One project grows through the whole plan, and four mocks check each stage. Every topic name links to its page.</p>
 
         <div class="plan-board">
           <div class="plan-stats">
@@ -1027,14 +1029,14 @@
         </div>
 
         <div class="plan-method">
-          <div class="plan-m"><span class="k">Daily rhythm</span><strong>~3h core (read + build) · ~3h Advanced line</strong></div>
-          <div class="plan-m"><span class="k">Advanced level</span><strong>Do the Advanced line every day; it is what turns "knows it" into "has done it"</strong></div>
+          <div class="plan-m"><span class="k">Daily rhythm</span><strong>Main skill ~2h · Side skill ~1h · Comms 20–30 min · Advanced line ~2.5h</strong></div>
+          <div class="plan-m"><span class="k">Move on when</span><strong>You can build it without a tutorial, not when you know everything</strong></div>
           <div class="plan-m"><span class="k">Running project</span><strong>FastAPI + Postgres → integrations + pipeline → RAG + evals + MCP → cloud deploy</strong></div>
         </div>
 
         ${phasesHtml}
 
-        <div class="plan-note"><strong>How to use it:</strong> each day has a core part (about 3 hours: read the linked topics, Revision card first, then do the Build/Practice line) and an Advanced line (about 3 more hours). Advanced-level readiness in 30 days needs both, about 6 hours a day. On a 3-hour day, do the core part and move the Advanced line to a catch-up day. Tick the day when done; ticks sync to your account. The four mocks are load-bearing, so after each one, fix the gaps before moving on. Fell behind? Skip an Advanced line, never a build step or a mock.</div>
+        <div class="plan-note"><strong>How to use it:</strong> the first line of each day is the main skill (read the linked topic, Revision card first), then the Side line, the Build/Practice line, a short Comms drill and an Advanced line. Advanced-level readiness in 30 days needs about 6 hours a day. On a 3-hour day, do the main skill and the build, and move the Side and Advanced lines to a catch-up day. Never skip ahead in the main sequence: FastAPI needs Python, LLM apps need FastAPI, deploying needs a working app. Tick the day when done; ticks sync to your account. The four mocks are load-bearing, so after each one, fix the gaps before moving on. Fell behind? Skip an Advanced line, never a build step or a mock.</div>
       </div>`;
 
     const toc = document.getElementById('tocList');
